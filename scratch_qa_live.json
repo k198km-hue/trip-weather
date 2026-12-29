@@ -1,0 +1,797 @@
+[
+ {
+  "name": "[320] home 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 320 > clientWidth 320"
+ },
+ {
+  "name": "[320] home 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[320] day 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 320 > clientWidth 320"
+ },
+ {
+  "name": "[320] day 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[320] place 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 320 > clientWidth 320"
+ },
+ {
+  "name": "[320] place 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[320] place_pass 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 320 > clientWidth 320"
+ },
+ {
+  "name": "[320] place_pass 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[320] category 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 320 > clientWidth 320"
+ },
+ {
+  "name": "[320] category 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[320] indoor 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 320 > clientWidth 320"
+ },
+ {
+  "name": "[320] indoor 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[320] about 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 320 > clientWidth 320"
+ },
+ {
+  "name": "[320] about 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[320] 콘솔·페이지 오류 없음",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[360] home 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 360 > clientWidth 360"
+ },
+ {
+  "name": "[360] home 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[360] day 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 360 > clientWidth 360"
+ },
+ {
+  "name": "[360] day 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[360] place 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 360 > clientWidth 360"
+ },
+ {
+  "name": "[360] place 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[360] place_pass 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 360 > clientWidth 360"
+ },
+ {
+  "name": "[360] place_pass 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[360] category 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 360 > clientWidth 360"
+ },
+ {
+  "name": "[360] category 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[360] indoor 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 360 > clientWidth 360"
+ },
+ {
+  "name": "[360] indoor 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[360] about 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 360 > clientWidth 360"
+ },
+ {
+  "name": "[360] about 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[360] 콘솔·페이지 오류 없음",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[390] home 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 390 > clientWidth 390"
+ },
+ {
+  "name": "[390] home 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[390] day 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 390 > clientWidth 390"
+ },
+ {
+  "name": "[390] day 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[390] place 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 390 > clientWidth 390"
+ },
+ {
+  "name": "[390] place 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[390] place_pass 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 390 > clientWidth 390"
+ },
+ {
+  "name": "[390] place_pass 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[390] category 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 390 > clientWidth 390"
+ },
+ {
+  "name": "[390] category 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[390] indoor 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 390 > clientWidth 390"
+ },
+ {
+  "name": "[390] indoor 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[390] about 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 390 > clientWidth 390"
+ },
+ {
+  "name": "[390] about 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[390] 콘솔·페이지 오류 없음",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[768] home 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 768 > clientWidth 768"
+ },
+ {
+  "name": "[768] home 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[768] day 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 768 > clientWidth 768"
+ },
+ {
+  "name": "[768] day 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[768] place 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 768 > clientWidth 768"
+ },
+ {
+  "name": "[768] place 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[768] place_pass 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 768 > clientWidth 768"
+ },
+ {
+  "name": "[768] place_pass 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[768] category 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 768 > clientWidth 768"
+ },
+ {
+  "name": "[768] category 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[768] indoor 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 768 > clientWidth 768"
+ },
+ {
+  "name": "[768] indoor 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[768] about 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 768 > clientWidth 768"
+ },
+ {
+  "name": "[768] about 터치칸 44px 이상",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[768] 콘솔·페이지 오류 없음",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "[1280] home 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 1280 > clientWidth 1280"
+ },
+ {
+  "name": "[1280] day 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 1280 > clientWidth 1280"
+ },
+ {
+  "name": "[1280] place 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 1280 > clientWidth 1280"
+ },
+ {
+  "name": "[1280] place_pass 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 1280 > clientWidth 1280"
+ },
+ {
+  "name": "[1280] category 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 1280 > clientWidth 1280"
+ },
+ {
+  "name": "[1280] indoor 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 1280 > clientWidth 1280"
+ },
+ {
+  "name": "[1280] about 가로 넘침 없음",
+  "ok": true,
+  "extra": "scrollWidth 1280 > clientWidth 1280"
+ },
+ {
+  "name": "[1280] 콘솔·페이지 오류 없음",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "첫 화면 h1",
+  "ok": true,
+  "extra": "여행 전 날씨 확인하세요"
+ },
+ {
+  "name": "판정 41줄이 첫 HTML에",
+  "ok": true,
+  "extra": "41"
+ },
+ {
+  "name": "첫 화면 출처 문구",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "측정 주 표기",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "기본(토 12시 아이와) 수치 7·34",
+  "ok": true,
+  "extra": "('7', '34')"
+ },
+ {
+  "name": "일요일로 바꾸면 결과가 달라짐",
+  "ok": true,
+  "extra": "('7', '9')"
+ },
+ {
+  "name": "일요일 버튼 aria-pressed",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "힌트 카드 숫자도 상태 따라 바뀜",
+  "ok": true,
+  "extra": "('9', '9')"
+ },
+ {
+  "name": "14시로 바꾸면 결과가 달라짐",
+  "ok": true,
+  "extra": "('9', '16')"
+ },
+ {
+  "name": "혼자로 바꾸면 결과가 달라짐",
+  "ok": true,
+  "extra": "('16', '29')"
+ },
+ {
+  "name": "기준 문구가 동반에 맞게 바뀜",
+  "ok": true,
+  "extra": "혼자 기준 — 체감 -10℃ 미만 · 바람 12m/s 이상 · 강수확률 60% 이상 · 미세먼지 PM2.5 50㎍/㎥ 이상이면 겨울엔 무리"
+ },
+ {
+  "name": "히어로 눈금 임계선 문구",
+  "ok": true,
+  "extra": "혼자 기준 -10℃"
+ },
+ {
+  "name": "주소에 상태 반영",
+  "ok": true,
+  "extra": "https://k198km-hue.github.io/trip-weather/?d=1&h=14&w=solo"
+ },
+ {
+  "name": "통과한 곳이 목록 맨 위",
+  "ok": true,
+  "extra": "pass"
+ },
+ {
+  "name": "새로고침 후 선택 유지(localStorage)",
+  "ok": true,
+  "extra": "('29', '29')"
+ },
+ {
+  "name": "강릉 경포대 첫 상태: 겨울엔 무리",
+  "ok": true,
+  "extra": "겨울엔 무리"
+ },
+ {
+  "name": "혼자로 바꾸면 가도 좋음으로 바뀜",
+  "ok": true,
+  "extra": "가도 좋음"
+ },
+ {
+  "name": "통과 사유 문구",
+  "ok": true,
+  "extra": "기준(체감·바람·강수·미세먼지) 안에 듭니다."
+ },
+ {
+  "name": "가족에게 보내기(복사) 동작",
+  "ok": true,
+  "extra": "문장을 복사했습니다: 토요일 12시 강릉 경포대해수욕장, 체감 -5.1℃라 혼자 가도 괜찮아. 해변 1위 (2026-12-27 주 기준). 출처: Open-Meteo.com · GenRank.com"
+ },
+ {
+  "name": "복사된 문장에 출처·측정 주",
+  "ok": true,
+  "extra": "토요일 12시 강릉 경포대해수욕장, 체감 -5.1℃라 혼자 가도 괜찮아. 해변 1위 (2026-12-27 주 기준). 출처: Open-Meteo.com · GenRank.com"
+ },
+ {
+  "name": ".ics 다운로드",
+  "ok": true,
+  "extra": "trip-weather-2027-01-02-12시-강릉-경포대해수욕장.ics"
+ },
+ {
+  "name": ".ics 내용",
+  "ok": true,
+  "extra": "BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//여행 전 날씨 확인하세요//trip-weather//KO\nCALSCALE:GREGORIAN\nBEGIN:VEVENT\nUID:20270102T12000"
+ },
+ {
+  "name": "정한 곳 띠 노출",
+  "ok": true,
+  "extra": "정한 곳\n강릉 경포대해수욕장\n1/2 토 12시 · 혼자 · 가도 좋음\n지우기"
+ },
+ {
+  "name": "길찾기 링크(카카오·네이버)",
+  "ok": true,
+  "extra": "('https://map.kakao.com/link/search/%EA%B0%95%EB%A6%89%20%EA%B2%BD%ED%8F%AC%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5', 'https://map.naver.com/p/search/%EA%B0%95%EB%A6%89%20%EA%B2%BD%ED%8F%AC%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5')"
+ },
+ {
+  "name": "장소 페이지에 토·일 시간표",
+  "ok": true,
+  "extra": "(2, 8)"
+ },
+ {
+  "name": "가도 좋은 곳 TOP 3 표시",
+  "ok": true,
+  "extra": "3"
+ },
+ {
+  "name": "TOP 3 = 세렝게티 · Isla Pasion · 제주 협재 (체감 21.9·20.8·0.3℃)",
+  "ok": true,
+  "extra": "(['세렝게티 국립공원', 'Isla Pasion', '제주 협재해수욕장'], ['21.9℃', '20.8℃', '0.3℃'])"
+ },
+ {
+  "name": "TOP 3 항목에 저장·.ics·카카오맵·네이버지도",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "저장 목록 빈 상태 안내",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "저장 → localStorage·목록 표시",
+  "ok": true,
+  "extra": "[{'slug': '세렝게티-국립공원', 'name': '세렝게티 국립공원', 'url': '/p/%EC%84%B8%EB%A0%9D%EA%B2%8C%ED%8B%B0-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90/'}]"
+ },
+ {
+  "name": "저장 버튼이 ‘저장됨’으로 바뀜",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "행 [저장] 버튼도 저장",
+  "ok": true,
+  "extra": "[{'slug': '세렝게티-국립공원', 'name': '세렝게티 국립공원', 'url': '/p/%EC%84%B8%EB%A0%9D%EA%B2%8C%ED%8B%B0-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90/'}, {'slug': '설악산', 'name': '설악산', 'url': '/p/%EC%84%A4%EC%95%85%EC%82%B0/'}]"
+ },
+ {
+  "name": "새로고침 후 저장 목록 유지",
+  "ok": true,
+  "extra": "2"
+ },
+ {
+  "name": "저장 목록 비우기",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "매주 금요일 반복 .ics (RRULE·VALARM·출처)",
+  "ok": true,
+  "extra": "200"
+ },
+ {
+  "name": "재확인 .ics 링크가 첫 화면에",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "행마다 .ics·카카오맵·네이버지도",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "첫 화면 행 .ics 다운로드(토 12시)",
+  "ok": true,
+  "extra": "trip-weather-2027-01-02-12시-설악산.ics"
+ },
+ {
+  "name": "상태를 바꾸면 행 .ics도 일·혼자로 바뀜",
+  "ok": true,
+  "extra": "trip-weather-2027-01-03-12시-설악산.ics"
+ },
+ {
+  "name": "행 .ics 후 안내 문구",
+  "ok": true,
+  "extra": "「설악산」 일정 파일(.ics)을 저장했습니다 — 1/3 일 12시 · 혼자. 캘린더 앱에서 열어 주세요."
+ },
+ {
+  "name": "알림 버튼 초기 문구",
+  "ok": true,
+  "extra": "브라우저 알림 켜기"
+ },
+ {
+  "name": "브라우저 알림 켜기 동작",
+  "ok": true,
+  "extra": "('브라우저 알림 켜짐', '알림을 켰습니다. 매주 금요일 15시 이후 이 사이트를 열면 이번 주말 재확인 알림이 뜹니다.')"
+ },
+ {
+  "name": "검색 칸·버튼이 첫 화면에",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "빈 검색어는 검색하지 않음",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "엔터로 검색 → 후보 2곳",
+  "ok": true,
+  "extra": "2"
+ },
+ {
+  "name": "후보 이름·지역 표시",
+  "ok": true,
+  "extra": "태백\n강원특별자치도 · 대한민국 (37.16, 128.99)\n이곳 추가"
+ },
+ {
+  "name": "후보 추가 → ‘내가 추가한 곳’에 표시(태백·겨울엔 무리)",
+  "ok": true,
+  "extra": "('태백', '겨울엔 무리', '체감 -8.0℃ — 아이와 기준 -5℃ 미만')"
+ },
+ {
+  "name": "추가 결과 안내",
+  "ok": true,
+  "extra": "‘태백’을(를) 내가 추가한 곳에 추가했습니다 — 1/2 토 12시 · 아이와: 겨울엔 무리."
+ },
+ {
+  "name": "후보 목록 닫힘",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "추가한 곳 개수 1",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "추가한 곳에 카카오맵·네이버지도 길찾기",
+  "ok": true,
+  "extra": "('https://map.kakao.com/link/search/%ED%83%9C%EB%B0%B1', 'https://map.naver.com/p/search/%ED%83%9C%EB%B0%B1')"
+ },
+ {
+  "name": "동반을 혼자로 바꾸면 추가한 곳 판정도 바뀜(가도 좋음)",
+  "ok": true,
+  "extra": "가도 좋음"
+ },
+ {
+  "name": "날짜를 일요일로 바꾸면 추가한 곳 판정도 바뀜(가도 좋음)",
+  "ok": true,
+  "extra": "가도 좋음"
+ },
+ {
+  "name": "추가한 곳 .ics 다운로드",
+  "ok": true,
+  "extra": "('trip-weather-2027-01-03-12시-custom-37.1641-128.9856.ics', 'BEGIN:VCALENDAR\\r\\nVERSION:2.0\\r\\nPRODID:-//여행 전 날씨 확인하세요//trip-weather//KO\\r\\nCALSCALE:GREGORIAN\\r\\nBEGIN:VEVENT\\r\\nUID:20270103T120000-custom-37.1641-128.9856@trip-weather\\r\\nDTSTAMP:20261229T060429Z\\r\\nDTSTART;T')"
+ },
+ {
+  "name": "추가한 곳 .ics 안내 문구",
+  "ok": true,
+  "extra": "「태백」 일정 파일(.ics)을 저장했습니다 — 1/3 일 12시 · 아이와. 캘린더 앱에서 열어 주세요."
+ },
+ {
+  "name": "새로고침 후 추가한 곳 유지(localStorage)",
+  "ok": true,
+  "extra": "1"
+ },
+ {
+  "name": "빼기 → 목록에서 삭제·localStorage 비움",
+  "ok": true,
+  "extra": "‘태백’을(를) 내가 추가한 곳에서 뺐습니다."
+ },
+ {
+  "name": "검색 기능 콘솔·페이지 오류 없음",
+  "ok": true,
+  "extra": "[]"
+ },
+ {
+  "name": "home: title·description·canonical·og:title·og:description·og:image",
+  "ok": true,
+  "extra": "('여행 전 날씨 확인하세요 — 이번 주말 여행지·나들이 41곳 날씨 판정', \"이번 주말 여행지·나들이 명소 41곳, 실제 체감온도·강수확률·미세먼지로 '가도 좋음 / 겨울엔 무리'를 1초 만에 확인하세요.\", 'https://k198km-hue.github.io/trip-weather/', 'https://k198km-hue.github.io/trip-weather/og/home.png', '여행 전 날씨 확인하세요 — 이번 주말 여행지·나들이 41곳 날씨 판정', \"이번 주말 여행지·나들이 명소 41곳, 실제 체감온도·강수확률"
+ },
+ {
+  "name": "home: og:image 200",
+  "ok": true,
+  "extra": "200"
+ },
+ {
+  "name": "day: title·description·canonical·og:title·og:description·og:image",
+  "ok": true,
+  "extra": "('1월 2일 토요일 나들이 날씨 — 여행 전 날씨 확인하세요', '1월 2일 토요일 여행지·나들이 명소 41곳 중 7곳 가도 좋음, 34곳 겨울엔 무리. 체감온도·강수확률·미세먼지로 확인. 출처: Open-Meteo.com · GenRank.com', 'https://k198km-hue.github.io/trip-weather/d/2027-01-02/', 'https://k198km-hue.github.io/trip-weather/og/day-2027-01-02.png', '1월 2일 토요일 나들이 날씨 — 여행 전 날씨 확인하세"
+ },
+ {
+  "name": "day: og:image 200",
+  "ok": true,
+  "extra": "200"
+ },
+ {
+  "name": "place: title·description·canonical·og:title·og:description·og:image",
+  "ok": true,
+  "extra": "('설악산 — 등산 1위 · 이번 주말 날씨 판정 | 여행 전 날씨 확인하세요', '설악산 등산 1위 (GenRank.com 2026-12-27 주 기준). 1월 2일 토 12시 아이와 기준: 겨울엔 무리. 체감온도·강수확률·미세먼지로 확인. 출처: Open-Meteo.com · GenRank.com', 'https://k198km-hue.github.io/trip-weather/p/%EC%84%A4%EC%95%85%EC%82%B0/', 'https://k198km-hue.github.io/trip-weather/og/place-4"
+ },
+ {
+  "name": "place: og:image 200",
+  "ok": true,
+  "extra": "200"
+ },
+ {
+  "name": "category: title·description·canonical·og:title·og:description·og:image",
+  "ok": true,
+  "extra": "('해변 — 이번 주말 날씨 판정 | 여행 전 날씨 확인하세요', 'GenRank.com 2026-12-27 주 기준 해변 인기 명소 상위 5곳과 이번 주말 날씨 판정. 출처: Open-Meteo.com · GenRank.com', 'https://k198km-hue.github.io/trip-weather/c/places-travel-beaches/', 'https://k198km-hue.github.io/trip-weather/og/cat-places-travel-beaches.png', '해변 — 이번 주말 날씨 판정 | 여행"
+ },
+ {
+  "name": "category: og:image 200",
+  "ok": true,
+  "extra": "200"
+ },
+ {
+  "name": "indoor: title·description·canonical·og:title·og:description·og:image",
+  "ok": true,
+  "extra": "('실내 대안 — 비·추위·미세먼지 나쁜 날 갈 곳 | 여행 전 날씨 확인하세요', '비·추위·미세먼지가 나쁜 날 갈 실내 대안. GenRank.com 2026-12-27 주 기준 박물관·문화 명소, 사우나·목욕 시설, 카페 인기 순위와 아쿠아리움. 출처: Open-Meteo.com · GenRank.com', 'https://k198km-hue.github.io/trip-weather/indoor/', 'https://k198km-hue.github.io/trip-weather/og/indoor.png', '실내 대안 — 비·추위"
+ },
+ {
+  "name": "indoor: og:image 200",
+  "ok": true,
+  "extra": "200"
+ },
+ {
+  "name": "about: title·description·canonical·og:title·og:description·og:image",
+  "ok": true,
+  "extra": "('기준과 한계 — 여행 전 날씨 확인하세요', '판정 기준(체감·바람·강수·미세먼지 임계값), 데이터 출처(Open-Meteo.com, GenRank.com, OpenStreetMap contributors), 다시 갱신되는 때, 한계.', 'https://k198km-hue.github.io/trip-weather/about/', 'https://k198km-hue.github.io/trip-weather/og/about.png', '기준과 한계 — 여행 전 날씨 확인하세요', '판정 기준(체감·바람·강수·미세먼지 임계값), 데"
+ },
+ {
+  "name": "about: og:image 200",
+  "ok": true,
+  "extra": "200"
+ },
+ {
+  "name": "페이지마다 title이 다름",
+  "ok": true,
+  "extra": "['여행 전 날씨 확인하세요 — 이번 주말 여행지·나들이 41곳 날씨 판정', '1월 2일 토요일 나들이 날씨 — 여행 전 날씨 확인하세요', '설악산 — 등산 1위 · 이번 주말 날씨 판정 | 여행 전 날씨 확인하세요', '해변 — 이번 주말 날씨 판정 | 여행 전 날씨 확인하세요', '실내 대안 — 비·추위·미세먼지 나쁜 날 갈 곳 | 여행 전 날씨 확인하세요', '기준과 한계 — 여행 전 날씨 확인하세요']"
+ },
+ {
+  "name": "페이지마다 canonical이 다름",
+  "ok": true,
+  "extra": "['https://k198km-hue.github.io/trip-weather/', 'https://k198km-hue.github.io/trip-weather/d/2027-01-02/', 'https://k198km-hue.github.io/trip-weather/p/%EC%84%A4%EC%95%85%EC%82%B0/', 'https://k198km-hue.github.io/trip-weather/c/places-travel-beaches/', 'https://k198km-hue.github.io/trip-weather/indoo"
+ },
+ {
+  "name": "sitemap.xml 200",
+  "ok": true,
+  "extra": "200"
+ },
+ {
+  "name": "robots.txt 200·허용",
+  "ok": true,
+  "extra": "200"
+ },
+ {
+  "name": "404.html 존재·출처 표기",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "재확인 클릭 → 로딩(스피너·스켈레톤·aria-busy)",
+  "ok": true,
+  "extra": "(True, True, 'true', True, 'Open-Meteo에서 예보를 다시 받는 중… (5초가 지나면 느림 안내, 15초가 지나면 멈춥니다)')"
+ },
+ {
+  "name": "5초 지나면 느린 응답 안내",
+  "ok": true,
+  "extra": "('응답이 평소보다 느립니다(5초 경과). 계속 기다리는 중입니다…', True)"
+ },
+ {
+  "name": "요청 실패 → 오류 안내 + [다시 시도]",
+  "ok": true,
+  "extra": "(True, '날씨 예보를 다시 받지 못했습니다. 네트워크 연결이나 Open-Meteo 응답을 확인해 주세요. 아래 판정은 2026-12-29 11:40 KST 예보 기준입니다.')"
+ },
+ {
+  "name": "다시 시도 → 정상 갱신·오류 사라짐·수치 유지(7·34)",
+  "ok": true,
+  "extra": "('방금 Open-Meteo에서 다시 받았습니다 (15:04 KST). 이 설정에서 판정이 바뀐 곳: 0곳.', True, ('7', '34'))"
+ },
+ {
+  "name": "검색 클릭 → 로딩(스피너·‘검색 중’)·버튼 잠금",
+  "ok": true,
+  "extra": "(True, True, '‘태백’ 검색 중… (Open-Meteo 지명 검색)', '')"
+ },
+ {
+  "name": "검색 5초 지나면 느린 응답 안내",
+  "ok": true,
+  "extra": "('응답이 평소보다 느립니다(5초 경과). 계속 기다리는 중입니다…', True)"
+ },
+ {
+  "name": "검색 결과 후보 표시(태백·태백산)",
+  "ok": true,
+  "extra": "(True, 2, ['태백', '태백산'])"
+ },
+ {
+  "name": "한글 지명 결과 없음 → OpenStreetMap 지명 검색으로 후보 표시(태백·강원특별자치도)",
+  "ok": true,
+  "extra": "(True, 1, '태백\\n강원특별자치도 · 대한민국 (37.18, 128.98)\\n이곳 추가')"
+ },
+ {
+  "name": "검색 결과 없음 안내",
+  "ok": true,
+  "extra": "‘없는곳xyz’ 검색 결과가 없습니다. 다른 이름으로 검색해 보세요(예: 태백, 가평, 춘천)."
+ },
+ {
+  "name": "검색 실패 → 오류 안내 + [다시 시도]",
+  "ok": true,
+  "extra": "(True, '장소 검색을 하지 못했습니다. 네트워크 연결을 확인하고 다시 시도해 주세요.')"
+ },
+ {
+  "name": "다시 시도 → 오류 사라지고 후보 표시",
+  "ok": true,
+  "extra": "(True, 2)"
+ },
+ {
+  "name": "예보 받기 실패 → 오류 안내",
+  "ok": true,
+  "extra": "‘태백’의 예보를 받지 못했습니다. 네트워크 연결을 확인하고 다시 시도해 주세요."
+ },
+ {
+  "name": "추가 클릭 → 예보 받는 중 로딩",
+  "ok": true,
+  "extra": "(True, '‘태백’ 이번 주말 예보를 받는 중… (Open-Meteo)')"
+ },
+ {
+  "name": "예보 응답 5초 초과 → 느림 안내",
+  "ok": true,
+  "extra": "응답이 평소보다 느립니다(5초 경과). 계속 기다리는 중입니다…"
+ },
+ {
+  "name": "다시 시도 → 예보 받아 ‘내가 추가한 곳’에 추가",
+  "ok": true,
+  "extra": "('‘태백’을(를) 내가 추가한 곳에 추가했습니다 — 1/2 토 12시 · 아이와: 겨울엔 무리.', 1)"
+ },
+ {
+  "name": "localStorage에 저장(tripweather_custom)",
+  "ok": true,
+  "extra": "태백"
+ }
+]
