@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T11:40:08+09:00",
+ "fetched_at": "2026-12-29T15:17:01+09:00",
  "source": "Open-Meteo.com (forecast + air-quality)",
  "license": "Weather data by Open-Meteo.com (CC BY 4.0)",
  "timezone": "Asia/Seoul",
@@ -184,7 +184,7 @@
      "temp": -6.7,
      "apparent": -12.4,
      "wind": 4.2,
-     "precip": 5,
+     "precip": 4,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -193,7 +193,7 @@
      "temp": -6.6,
      "apparent": -12.1,
      "wind": 4.1,
-     "precip": 8,
+     "precip": 6,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -202,7 +202,7 @@
      "temp": -6.7,
      "apparent": -12.2,
      "wind": 4.2,
-     "precip": 12,
+     "precip": 7,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -211,7 +211,7 @@
      "temp": -6.9,
      "apparent": -12.4,
      "wind": 4.3,
-     "precip": 17,
+     "precip": 8,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -220,7 +220,7 @@
      "temp": -7.0,
      "apparent": -12.5,
      "wind": 4.4,
-     "precip": 20,
+     "precip": 10,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -247,7 +247,7 @@
      "temp": -8.1,
      "apparent": -12.2,
      "wind": 1.3,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 54.0,
      "aqi": 70
@@ -256,7 +256,7 @@
      "temp": -7.4,
      "apparent": -11.6,
      "wind": 1.5,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 54.5,
      "aqi": 73
@@ -283,7 +283,7 @@
      "temp": -3.3,
      "apparent": -8.1,
      "wind": 2.4,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": 19.9,
      "aqi": 81
@@ -292,7 +292,7 @@
      "temp": -2.4,
      "apparent": -7.7,
      "wind": 3.2,
-     "precip": 2,
+     "precip": 1,
      "code": 1,
      "pm25": 15.3,
      "aqi": 81
@@ -301,7 +301,7 @@
      "temp": -1.9,
      "apparent": -7.8,
      "wind": 4.4,
-     "precip": 2,
+     "precip": 1,
      "code": 1,
      "pm25": 12.0,
      "aqi": 82
@@ -319,7 +319,7 @@
      "temp": -2.5,
      "apparent": -8.7,
      "wind": 5.1,
-     "precip": 1,
+     "precip": 2,
      "code": 1,
      "pm25": 8.3,
      "aqi": 83
@@ -346,7 +346,7 @@
      "temp": -9.8,
      "apparent": -13.5,
      "wind": 0.1,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -355,7 +355,7 @@
      "temp": -8.8,
      "apparent": -12.8,
      "wind": 0.5,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -364,7 +364,7 @@
      "temp": -7.0,
      "apparent": -11.1,
      "wind": 0.7,
-     "precip": 4,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -373,7 +373,7 @@
      "temp": -4.8,
      "apparent": -8.8,
      "wind": 0.7,
-     "precip": 7,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -382,7 +382,7 @@
      "temp": -2.9,
      "apparent": -6.9,
      "wind": 0.7,
-     "precip": 10,
+     "precip": 0,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -391,7 +391,7 @@
      "temp": -1.6,
      "apparent": -5.8,
      "wind": 1.4,
-     "precip": 11,
+     "precip": 2,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -400,7 +400,7 @@
      "temp": -0.7,
      "apparent": -5.4,
      "wind": 2.6,
-     "precip": 12,
+     "precip": 5,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -409,7 +409,7 @@
      "temp": -0.1,
      "apparent": -5.1,
      "wind": 3.6,
-     "precip": 14,
+     "precip": 8,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -418,7 +418,7 @@
      "temp": -0.0,
      "apparent": -5.0,
      "wind": 3.9,
-     "precip": 18,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -427,7 +427,7 @@
      "temp": -0.3,
      "apparent": -5.1,
      "wind": 3.7,
-     "precip": 24,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -436,7 +436,7 @@
      "temp": -0.5,
      "apparent": -5.0,
      "wind": 3.4,
-     "precip": 27,
+     "precip": 10,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -517,7 +517,7 @@
      "temp": -6.9,
      "apparent": -13.2,
      "wind": 4.7,
-     "precip": 1,
+     "precip": 2,
      "code": 1,
      "pm25": 9.6,
      "aqi": 82
@@ -544,7 +544,7 @@
      "temp": -9.0,
      "apparent": -15.4,
      "wind": 5.1,
-     "precip": 2,
+     "precip": 1,
      "code": 0,
      "pm25": 6.1,
      "aqi": 83
@@ -553,7 +553,7 @@
      "temp": -10.1,
      "apparent": -16.3,
      "wind": 4.6,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": 6.4,
      "aqi": 83
@@ -562,7 +562,7 @@
      "temp": -14.8,
      "apparent": -19.0,
      "wind": 0.6,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -571,7 +571,7 @@
      "temp": -13.7,
      "apparent": -18.2,
      "wind": 1.0,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -580,7 +580,7 @@
      "temp": -12.0,
      "apparent": -16.5,
      "wind": 1.0,
-     "precip": 3,
+     "precip": 2,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -589,7 +589,7 @@
      "temp": -9.9,
      "apparent": -14.2,
      "wind": 0.9,
-     "precip": 5,
+     "precip": 4,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -598,7 +598,7 @@
      "temp": -8.1,
      "apparent": -12.4,
      "wind": 0.9,
-     "precip": 8,
+     "precip": 6,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -607,7 +607,7 @@
      "temp": -6.8,
      "apparent": -11.4,
      "wind": 1.6,
-     "precip": 12,
+     "precip": 7,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -616,7 +616,7 @@
      "temp": -5.7,
      "apparent": -10.8,
      "wind": 2.8,
-     "precip": 17,
+     "precip": 7,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -625,7 +625,7 @@
      "temp": -5.1,
      "apparent": -10.5,
      "wind": 3.7,
-     "precip": 20,
+     "precip": 8,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -634,7 +634,7 @@
      "temp": -5.2,
      "apparent": -10.5,
      "wind": 3.8,
-     "precip": 18,
+     "precip": 10,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -643,7 +643,7 @@
      "temp": -5.6,
      "apparent": -10.7,
      "wind": 3.5,
-     "precip": 13,
+     "precip": 12,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -652,7 +652,7 @@
      "temp": -5.9,
      "apparent": -10.7,
      "wind": 3.0,
-     "precip": 10,
+     "precip": 14,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -679,7 +679,7 @@
      "temp": -8.4,
      "apparent": -13.7,
      "wind": 4.1,
-     "precip": 28,
+     "precip": 50,
      "code": 71,
      "pm25": 16.8,
      "aqi": 41
@@ -688,7 +688,7 @@
      "temp": -8.4,
      "apparent": -13.6,
      "wind": 3.9,
-     "precip": 24,
+     "precip": 47,
      "code": 71,
      "pm25": 15.8,
      "aqi": 43
@@ -697,7 +697,7 @@
      "temp": -7.8,
      "apparent": -13.2,
      "wind": 4.1,
-     "precip": 22,
+     "precip": 43,
      "code": 3,
      "pm25": 13.1,
      "aqi": 45
@@ -706,7 +706,7 @@
      "temp": -7.0,
      "apparent": -12.6,
      "wind": 4.4,
-     "precip": 22,
+     "precip": 38,
      "code": 3,
      "pm25": 15.7,
      "aqi": 47
@@ -715,7 +715,7 @@
      "temp": -6.4,
      "apparent": -12.1,
      "wind": 4.6,
-     "precip": 25,
+     "precip": 37,
      "code": 3,
      "pm25": 19.4,
      "aqi": 50
@@ -724,7 +724,7 @@
      "temp": -6.1,
      "apparent": -11.5,
      "wind": 4.2,
-     "precip": 33,
+     "precip": 46,
      "code": 71,
      "pm25": 18.8,
      "aqi": 51
@@ -733,7 +733,7 @@
      "temp": -6.0,
      "apparent": -11.1,
      "wind": 3.7,
-     "precip": 45,
+     "precip": 59,
      "code": 71,
      "pm25": 18.1,
      "aqi": 52
@@ -742,7 +742,7 @@
      "temp": -6.1,
      "apparent": -11.0,
      "wind": 3.5,
-     "precip": 53,
+     "precip": 67,
      "code": 71,
      "pm25": 12.7,
      "aqi": 53
@@ -751,7 +751,7 @@
      "temp": -6.6,
      "apparent": -11.9,
      "wind": 4.3,
-     "precip": 56,
+     "precip": 66,
      "code": 73,
      "pm25": 8.1,
      "aqi": 54
@@ -760,7 +760,7 @@
      "temp": -7.3,
      "apparent": -13.3,
      "wind": 5.4,
-     "precip": 57,
+     "precip": 61,
      "code": 73,
      "pm25": 6.1,
      "aqi": 54
@@ -769,7 +769,7 @@
      "temp": -8.0,
      "apparent": -14.4,
      "wind": 6.2,
-     "precip": 55,
+     "precip": 53,
      "code": 73,
      "pm25": 5.8,
      "aqi": 55
@@ -778,7 +778,7 @@
      "temp": -12.2,
      "apparent": -17.4,
      "wind": 3.0,
-     "precip": 3,
+     "precip": 2,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -787,7 +787,7 @@
      "temp": -11.4,
      "apparent": -16.3,
      "wind": 2.3,
-     "precip": 4,
+     "precip": 2,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -796,7 +796,7 @@
      "temp": -9.8,
      "apparent": -14.6,
      "wind": 2.2,
-     "precip": 3,
+     "precip": 1,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -805,7 +805,7 @@
      "temp": -7.8,
      "apparent": -12.6,
      "wind": 2.3,
-     "precip": 3,
+     "precip": 1,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -814,7 +814,7 @@
      "temp": -6.3,
      "apparent": -11.2,
      "wind": 2.7,
-     "precip": 2,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -823,7 +823,7 @@
      "temp": -5.6,
      "apparent": -10.8,
      "wind": 3.5,
-     "precip": 2,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -832,7 +832,7 @@
      "temp": -5.3,
      "apparent": -11.1,
      "wind": 4.7,
-     "precip": 2,
+     "precip": 1,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -841,7 +841,7 @@
      "temp": -5.3,
      "apparent": -11.3,
      "wind": 5.4,
-     "precip": 4,
+     "precip": 2,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -850,7 +850,7 @@
      "temp": -5.5,
      "apparent": -11.3,
      "wind": 5.1,
-     "precip": 8,
+     "precip": 5,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -859,7 +859,7 @@
      "temp": -6.0,
      "apparent": -11.4,
      "wind": 4.3,
-     "precip": 13,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -868,7 +868,7 @@
      "temp": -6.3,
      "apparent": -11.3,
      "wind": 3.8,
-     "precip": 16,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -895,7 +895,7 @@
      "temp": -10.8,
      "apparent": -15.8,
      "wind": 3.0,
-     "precip": 4,
+     "precip": 9,
      "code": 71,
      "pm25": 11.0,
      "aqi": 44
@@ -904,7 +904,7 @@
      "temp": -10.3,
      "apparent": -15.3,
      "wind": 3.0,
-     "precip": 4,
+     "precip": 6,
      "code": 71,
      "pm25": 11.8,
      "aqi": 45
@@ -913,7 +913,7 @@
      "temp": -9.7,
      "apparent": -14.9,
      "wind": 3.4,
-     "precip": 3,
+     "precip": 6,
      "code": 71,
      "pm25": 12.3,
      "aqi": 46
@@ -922,7 +922,7 @@
      "temp": -8.9,
      "apparent": -14.5,
      "wind": 4.0,
-     "precip": 1,
+     "precip": 7,
      "code": 71,
      "pm25": 13.3,
      "aqi": 47
@@ -931,7 +931,7 @@
      "temp": -8.4,
      "apparent": -14.2,
      "wind": 4.5,
-     "precip": 2,
+     "precip": 8,
      "code": 71,
      "pm25": 14.5,
      "aqi": 49
@@ -940,7 +940,7 @@
      "temp": -8.2,
      "apparent": -14.1,
      "wind": 4.6,
-     "precip": 6,
+     "precip": 9,
      "code": 71,
      "pm25": 14.9,
      "aqi": 50
@@ -949,7 +949,7 @@
      "temp": -8.3,
      "apparent": -14.0,
      "wind": 4.5,
-     "precip": 12,
+     "precip": 11,
      "code": 71,
      "pm25": 14.9,
      "aqi": 51
@@ -958,7 +958,7 @@
      "temp": -8.4,
      "apparent": -14.1,
      "wind": 4.3,
-     "precip": 16,
+     "precip": 12,
      "code": 71,
      "pm25": 15.3,
      "aqi": 52
@@ -967,7 +967,7 @@
      "temp": -8.7,
      "apparent": -14.3,
      "wind": 4.1,
-     "precip": 15,
+     "precip": 13,
      "code": 71,
      "pm25": 15.9,
      "aqi": 52
@@ -976,7 +976,7 @@
      "temp": -9.2,
      "apparent": -14.6,
      "wind": 3.8,
-     "precip": 11,
+     "precip": 15,
      "code": 71,
      "pm25": 16.7,
      "aqi": 53
@@ -985,7 +985,7 @@
      "temp": -9.5,
      "apparent": -14.8,
      "wind": 3.6,
-     "precip": 10,
+     "precip": 16,
      "code": 71,
      "pm25": 16.8,
      "aqi": 54
@@ -994,7 +994,7 @@
      "temp": -10.3,
      "apparent": -14.9,
      "wind": 2.2,
-     "precip": 13,
+     "precip": 7,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -1003,7 +1003,7 @@
      "temp": -9.6,
      "apparent": -14.2,
      "wind": 2.2,
-     "precip": 10,
+     "precip": 4,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -1012,7 +1012,7 @@
      "temp": -9.1,
      "apparent": -13.7,
      "wind": 2.3,
-     "precip": 8,
+     "precip": 2,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1021,7 +1021,7 @@
      "temp": -8.5,
      "apparent": -13.3,
      "wind": 2.6,
-     "precip": 7,
+     "precip": 1,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1030,7 +1030,7 @@
      "temp": -8.1,
      "apparent": -13.0,
      "wind": 2.8,
-     "precip": 6,
+     "precip": 0,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1039,7 +1039,7 @@
      "temp": -7.7,
      "apparent": -12.6,
      "wind": 2.8,
-     "precip": 6,
+     "precip": 0,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1048,7 +1048,7 @@
      "temp": -7.4,
      "apparent": -12.1,
      "wind": 2.6,
-     "precip": 6,
+     "precip": 0,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1057,7 +1057,7 @@
      "temp": -7.5,
      "apparent": -12.0,
      "wind": 2.3,
-     "precip": 6,
+     "precip": 0,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1066,7 +1066,7 @@
      "temp": -8.1,
      "apparent": -12.2,
      "wind": 1.6,
-     "precip": 6,
+     "precip": 1,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1075,7 +1075,7 @@
      "temp": -8.9,
      "apparent": -12.7,
      "wind": 0.9,
-     "precip": 6,
+     "precip": 1,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1084,7 +1084,7 @@
      "temp": -9.7,
      "apparent": -13.2,
      "wind": 0.4,
-     "precip": 6,
+     "precip": 2,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1108,199 +1108,199 @@
    "lon": -110.56069,
    "hourly": {
     "2027-01-02T08:00": {
-     "temp": -1.2,
-     "apparent": -5.8,
-     "wind": 4.1,
-     "precip": 27,
+     "temp": -4.1,
+     "apparent": -7.6,
+     "wind": 1.4,
+     "precip": 18,
      "code": 3,
      "pm25": 1.4,
      "aqi": 45
     },
     "2027-01-02T09:00": {
-     "temp": -2.3,
-     "apparent": -6.6,
-     "wind": 3.3,
-     "precip": 27,
+     "temp": -8.4,
+     "apparent": -12.4,
+     "wind": 1.5,
+     "precip": 18,
      "code": 3,
      "pm25": 1.5,
      "aqi": 46
     },
     "2027-01-02T10:00": {
-     "temp": -5.5,
-     "apparent": -9.2,
-     "wind": 1.5,
-     "precip": 18,
+     "temp": -11.3,
+     "apparent": -15.4,
+     "wind": 1.3,
+     "precip": 15,
      "code": 3,
      "pm25": 1.5,
      "aqi": 46
     },
     "2027-01-02T11:00": {
-     "temp": -6.9,
-     "apparent": -10.8,
-     "wind": 1.8,
-     "precip": 18,
+     "temp": -12.7,
+     "apparent": -17.3,
+     "wind": 2.2,
+     "precip": 15,
      "code": 3,
      "pm25": 1.6,
      "aqi": 46
     },
     "2027-01-02T12:00": {
-     "temp": -8.9,
-     "apparent": -13.0,
-     "wind": 1.8,
-     "precip": 18,
-     "code": 3,
+     "temp": -14.0,
+     "apparent": -18.5,
+     "wind": 2.0,
+     "precip": 15,
+     "code": 2,
      "pm25": 1.8,
      "aqi": 47
     },
     "2027-01-02T13:00": {
-     "temp": -7.1,
-     "apparent": -11.1,
-     "wind": 1.9,
-     "precip": 18,
+     "temp": -14.5,
+     "apparent": -19.2,
+     "wind": 2.2,
+     "precip": 15,
      "code": 3,
      "pm25": 1.9,
      "aqi": 46
     },
     "2027-01-02T14:00": {
-     "temp": -6.9,
-     "apparent": -11.0,
-     "wind": 2.1,
-     "precip": 18,
+     "temp": -14.1,
+     "apparent": -18.8,
+     "wind": 2.3,
+     "precip": 15,
      "code": 3,
      "pm25": 2.0,
      "aqi": 46
     },
     "2027-01-02T15:00": {
-     "temp": -6.7,
-     "apparent": -10.6,
-     "wind": 1.8,
-     "precip": 18,
-     "code": 3,
+     "temp": -14.5,
+     "apparent": -19.3,
+     "wind": 2.2,
+     "precip": 15,
+     "code": 2,
      "pm25": 2.0,
      "aqi": 45
     },
     "2027-01-02T16:00": {
-     "temp": -5.5,
-     "apparent": -9.2,
-     "wind": 1.8,
-     "precip": 13,
-     "code": 71,
+     "temp": -14.6,
+     "apparent": -19.3,
+     "wind": 2.2,
+     "precip": 11,
+     "code": 3,
      "pm25": 2.1,
      "aqi": 45
     },
     "2027-01-02T17:00": {
-     "temp": -5.9,
-     "apparent": -9.5,
-     "wind": 1.5,
-     "precip": 13,
-     "code": 73,
+     "temp": -13.9,
+     "apparent": -18.6,
+     "wind": 2.2,
+     "precip": 11,
+     "code": 3,
      "pm25": 2.2,
      "aqi": 44
     },
     "2027-01-02T18:00": {
-     "temp": -5.9,
-     "apparent": -9.5,
-     "wind": 1.3,
-     "precip": 13,
-     "code": 71,
+     "temp": -13.0,
+     "apparent": -17.6,
+     "wind": 2.1,
+     "precip": 11,
+     "code": 3,
      "pm25": 2.1,
      "aqi": 44
     },
     "2027-01-03T08:00": {
-     "temp": -0.7,
-     "apparent": -3.6,
-     "wind": 1.1,
-     "precip": 33,
-     "code": 71,
+     "temp": -1.5,
+     "apparent": -6.9,
+     "wind": 5.5,
+     "precip": 32,
+     "code": 85,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T09:00": {
-     "temp": -1.6,
-     "apparent": -5.1,
-     "wind": 2.1,
-     "precip": 33,
-     "code": 71,
+     "temp": -2.7,
+     "apparent": -7.8,
+     "wind": 4.8,
+     "precip": 32,
+     "code": 45,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T10:00": {
-     "temp": -1.9,
-     "apparent": -5.6,
-     "wind": 2.4,
-     "precip": 49,
-     "code": 73,
+     "temp": -3.2,
+     "apparent": -8.4,
+     "wind": 4.8,
+     "precip": 56,
+     "code": 71,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T11:00": {
-     "temp": -2.2,
-     "apparent": -5.8,
-     "wind": 2.3,
-     "precip": 49,
-     "code": 73,
+     "temp": -3.5,
+     "apparent": -8.6,
+     "wind": 4.5,
+     "precip": 56,
+     "code": 71,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T12:00": {
-     "temp": -2.9,
-     "apparent": -6.6,
-     "wind": 2.2,
-     "precip": 49,
-     "code": 73,
+     "temp": -3.8,
+     "apparent": -8.7,
+     "wind": 4.3,
+     "precip": 56,
+     "code": 71,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T13:00": {
-     "temp": -4.5,
-     "apparent": -8.4,
-     "wind": 2.2,
-     "precip": 49,
+     "temp": -3.9,
+     "apparent": -8.7,
+     "wind": 4.0,
+     "precip": 56,
      "code": 71,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T14:00": {
-     "temp": -6.6,
-     "apparent": -10.7,
-     "wind": 2.2,
-     "precip": 49,
+     "temp": -4.0,
+     "apparent": -8.6,
+     "wind": 3.5,
+     "precip": 56,
      "code": 71,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T15:00": {
-     "temp": -8.4,
-     "apparent": -12.7,
-     "wind": 2.4,
-     "precip": 49,
+     "temp": -4.1,
+     "apparent": -8.6,
+     "wind": 3.5,
+     "precip": 56,
      "code": 71,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T16:00": {
-     "temp": -9.5,
-     "apparent": -14.0,
-     "wind": 2.5,
-     "precip": 37,
+     "temp": -4.2,
+     "apparent": -8.9,
+     "wind": 3.8,
+     "precip": 39,
      "code": 71,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T17:00": {
-     "temp": -10.4,
-     "apparent": -15.0,
-     "wind": 2.5,
-     "precip": 37,
+     "temp": -4.3,
+     "apparent": -9.4,
+     "wind": 4.3,
+     "precip": 39,
      "code": 71,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T18:00": {
-     "temp": -11.5,
-     "apparent": -16.1,
-     "wind": 2.3,
-     "precip": 37,
+     "temp": -4.5,
+     "apparent": -9.8,
+     "wind": 4.8,
+     "precip": 39,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1308,12 +1308,12 @@
    },
    "daily": {
     "2027-01-02": {
-     "tmax": 0.2,
-     "tmin": -12.6
+     "tmax": -1.9,
+     "tmin": -14.6
     },
     "2027-01-03": {
-     "tmax": 1.2,
-     "tmin": -19.2
+     "tmax": -0.1,
+     "tmin": -11.8
     }
    },
    "status": "ok"
@@ -1480,7 +1480,7 @@
      "temp": -0.4,
      "apparent": -4.6,
      "wind": 1.3,
-     "precip": 5,
+     "precip": 4,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -1489,7 +1489,7 @@
      "temp": -0.3,
      "apparent": -4.4,
      "wind": 1.6,
-     "precip": 8,
+     "precip": 6,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -1498,7 +1498,7 @@
      "temp": -0.5,
      "apparent": -4.6,
      "wind": 1.6,
-     "precip": 12,
+     "precip": 7,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1507,7 +1507,7 @@
      "temp": -1.0,
      "apparent": -5.0,
      "wind": 1.5,
-     "precip": 17,
+     "precip": 8,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1516,7 +1516,7 @@
      "temp": -1.4,
      "apparent": -5.3,
      "wind": 1.4,
-     "precip": 20,
+     "precip": 10,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -1543,7 +1543,7 @@
      "temp": -8.6,
      "apparent": -13.9,
      "wind": 4.1,
-     "precip": 14,
+     "precip": 18,
      "code": 71,
      "pm25": 14.4,
      "aqi": 36
@@ -1552,7 +1552,7 @@
      "temp": -8.3,
      "apparent": -13.5,
      "wind": 3.9,
-     "precip": 12,
+     "precip": 20,
      "code": 71,
      "pm25": 16.8,
      "aqi": 38
@@ -1561,7 +1561,7 @@
      "temp": -8.0,
      "apparent": -13.2,
      "wind": 3.9,
-     "precip": 17,
+     "precip": 21,
      "code": 71,
      "pm25": 17.4,
      "aqi": 40
@@ -1570,7 +1570,7 @@
      "temp": -7.7,
      "apparent": -12.8,
      "wind": 3.9,
-     "precip": 25,
+     "precip": 23,
      "code": 71,
      "pm25": 15.9,
      "aqi": 43
@@ -1579,7 +1579,7 @@
      "temp": -7.3,
      "apparent": -12.6,
      "wind": 4.1,
-     "precip": 31,
+     "precip": 27,
      "code": 71,
      "pm25": 15.5,
      "aqi": 45
@@ -1588,7 +1588,7 @@
      "temp": -6.9,
      "apparent": -12.3,
      "wind": 4.6,
-     "precip": 33,
+     "precip": 37,
      "code": 73,
      "pm25": 15.7,
      "aqi": 48
@@ -1597,7 +1597,7 @@
      "temp": -6.4,
      "apparent": -12.2,
      "wind": 5.1,
-     "precip": 34,
+     "precip": 50,
      "code": 73,
      "pm25": 15.9,
      "aqi": 50
@@ -1606,7 +1606,7 @@
      "temp": -6.3,
      "apparent": -12.2,
      "wind": 5.4,
-     "precip": 35,
+     "precip": 59,
      "code": 73,
      "pm25": 16.3,
      "aqi": 51
@@ -1615,7 +1615,7 @@
      "temp": -6.9,
      "apparent": -12.7,
      "wind": 5.1,
-     "precip": 38,
+     "precip": 63,
      "code": 73,
      "pm25": 14.3,
      "aqi": 52
@@ -1624,7 +1624,7 @@
      "temp": -7.9,
      "apparent": -13.4,
      "wind": 4.5,
-     "precip": 41,
+     "precip": 64,
      "code": 73,
      "pm25": 11.0,
      "aqi": 53
@@ -1633,7 +1633,7 @@
      "temp": -8.8,
      "apparent": -14.1,
      "wind": 4.1,
-     "precip": 43,
+     "precip": 61,
      "code": 73,
      "pm25": 8.6,
      "aqi": 54
@@ -1642,7 +1642,7 @@
      "temp": -11.6,
      "apparent": -16.1,
      "wind": 1.6,
-     "precip": 3,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -1651,7 +1651,7 @@
      "temp": -10.8,
      "apparent": -15.2,
      "wind": 1.4,
-     "precip": 2,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -1660,7 +1660,7 @@
      "temp": -9.6,
      "apparent": -13.9,
      "wind": 1.5,
-     "precip": 1,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -1687,7 +1687,7 @@
      "temp": -6.5,
      "apparent": -11.6,
      "wind": 3.6,
-     "precip": 1,
+     "precip": 0,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -1696,7 +1696,7 @@
      "temp": -6.3,
      "apparent": -11.8,
      "wind": 4.2,
-     "precip": 3,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -1705,7 +1705,7 @@
      "temp": -6.3,
      "apparent": -11.9,
      "wind": 4.5,
-     "precip": 4,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -1714,7 +1714,7 @@
      "temp": -6.7,
      "apparent": -12.0,
      "wind": 4.2,
-     "precip": 4,
+     "precip": 0,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -1723,7 +1723,7 @@
      "temp": -7.2,
      "apparent": -12.1,
      "wind": 3.3,
-     "precip": 3,
+     "precip": 1,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -1759,7 +1759,7 @@
      "temp": -12.5,
      "apparent": -16.6,
      "wind": 1.1,
-     "precip": 0,
+     "precip": 2,
      "code": 45,
      "pm25": 1.8,
      "aqi": 42
@@ -1768,7 +1768,7 @@
      "temp": -13.2,
      "apparent": -17.0,
      "wind": 0.7,
-     "precip": 0,
+     "precip": 2,
      "code": 45,
      "pm25": 1.8,
      "aqi": 42
@@ -1777,7 +1777,7 @@
      "temp": -14.0,
      "apparent": -17.9,
      "wind": 0.5,
-     "precip": 0,
+     "precip": 2,
      "code": 45,
      "pm25": 1.7,
      "aqi": 42
@@ -1786,7 +1786,7 @@
      "temp": -15.0,
      "apparent": -19.0,
      "wind": 0.7,
-     "precip": 1,
+     "precip": 2,
      "code": 45,
      "pm25": 1.7,
      "aqi": 42
@@ -1804,7 +1804,7 @@
      "temp": -16.7,
      "apparent": -20.9,
      "wind": 0.9,
-     "precip": 6,
+     "precip": 3,
      "code": 45,
      "pm25": 1.5,
      "aqi": 42
@@ -1813,7 +1813,7 @@
      "temp": -17.5,
      "apparent": -21.8,
      "wind": 0.9,
-     "precip": 10,
+     "precip": 4,
      "code": 45,
      "pm25": 1.5,
      "aqi": 42
@@ -1822,7 +1822,7 @@
      "temp": -17.7,
      "apparent": -22.0,
      "wind": 1.0,
-     "precip": 14,
+     "precip": 6,
      "code": 45,
      "pm25": 1.7,
      "aqi": 42
@@ -1831,7 +1831,7 @@
      "temp": -17.1,
      "apparent": -21.5,
      "wind": 1.0,
-     "precip": 15,
+     "precip": 8,
      "code": 3,
      "pm25": 1.8,
      "aqi": 42
@@ -1840,7 +1840,7 @@
      "temp": -15.9,
      "apparent": -20.4,
      "wind": 1.1,
-     "precip": 16,
+     "precip": 10,
      "code": 3,
      "pm25": 1.9,
      "aqi": 42
@@ -1849,7 +1849,7 @@
      "temp": -14.7,
      "apparent": -19.2,
      "wind": 1.1,
-     "precip": 16,
+     "precip": 12,
      "code": 3,
      "pm25": 2.0,
      "aqi": 42
@@ -1858,7 +1858,7 @@
      "temp": -12.1,
      "apparent": -16.2,
      "wind": 1.2,
-     "precip": 14,
+     "precip": 7,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -1867,7 +1867,7 @@
      "temp": -13.6,
      "apparent": -17.6,
      "wind": 1.0,
-     "precip": 12,
+     "precip": 4,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -1876,7 +1876,7 @@
      "temp": -14.2,
      "apparent": -18.2,
      "wind": 0.8,
-     "precip": 9,
+     "precip": 5,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -1885,7 +1885,7 @@
      "temp": -14.6,
      "apparent": -18.6,
      "wind": 0.7,
-     "precip": 6,
+     "precip": 8,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -1894,7 +1894,7 @@
      "temp": -14.8,
      "apparent": -18.8,
      "wind": 0.7,
-     "precip": 4,
+     "precip": 10,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -1903,7 +1903,7 @@
      "temp": -15.1,
      "apparent": -19.1,
      "wind": 0.8,
-     "precip": 4,
+     "precip": 10,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -1912,7 +1912,7 @@
      "temp": -15.3,
      "apparent": -19.4,
      "wind": 0.9,
-     "precip": 4,
+     "precip": 9,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -1921,7 +1921,7 @@
      "temp": -15.5,
      "apparent": -19.7,
      "wind": 1.1,
-     "precip": 4,
+     "precip": 8,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -1930,7 +1930,7 @@
      "temp": -15.8,
      "apparent": -20.1,
      "wind": 1.1,
-     "precip": 3,
+     "precip": 7,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -1939,7 +1939,7 @@
      "temp": -16.1,
      "apparent": -20.4,
      "wind": 1.1,
-     "precip": 1,
+     "precip": 5,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -1948,7 +1948,7 @@
      "temp": -16.4,
      "apparent": -20.7,
      "wind": 1.0,
-     "precip": 0,
+     "precip": 4,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -1975,7 +1975,7 @@
      "temp": 20.5,
      "apparent": 23.4,
      "wind": 0.3,
-     "precip": 30,
+     "precip": 47,
      "code": 80,
      "pm25": 4.0,
      "aqi": 25
@@ -1984,7 +1984,7 @@
      "temp": 19.8,
      "apparent": 22.3,
      "wind": 0.9,
-     "precip": 27,
+     "precip": 49,
      "code": 80,
      "pm25": 3.9,
      "aqi": 23
@@ -1993,7 +1993,7 @@
      "temp": 19.4,
      "apparent": 21.9,
      "wind": 1.1,
-     "precip": 21,
+     "precip": 43,
      "code": 51,
      "pm25": 3.5,
      "aqi": 22
@@ -2002,7 +2002,7 @@
      "temp": 19.4,
      "apparent": 21.9,
      "wind": 1.1,
-     "precip": 14,
+     "precip": 34,
      "code": 51,
      "pm25": 2.9,
      "aqi": 21
@@ -2011,7 +2011,7 @@
      "temp": 19.8,
      "apparent": 22.0,
      "wind": 1.5,
-     "precip": 8,
+     "precip": 25,
      "code": 51,
      "pm25": 2.2,
      "aqi": 20
@@ -2020,7 +2020,7 @@
      "temp": 20.8,
      "apparent": 22.1,
      "wind": 2.9,
-     "precip": 5,
+     "precip": 16,
      "code": 2,
      "pm25": 1.7,
      "aqi": 19
@@ -2029,7 +2029,7 @@
      "temp": 22.1,
      "apparent": 22.3,
      "wind": 4.7,
-     "precip": 3,
+     "precip": 8,
      "code": 2,
      "pm25": 1.4,
      "aqi": 18
@@ -2056,7 +2056,7 @@
      "temp": 27.7,
      "apparent": 28.3,
      "wind": 5.0,
-     "precip": 0,
+     "precip": 2,
      "code": 51,
      "pm25": 1.5,
      "aqi": 17
@@ -2065,7 +2065,7 @@
      "temp": 29.4,
      "apparent": 30.6,
      "wind": 4.5,
-     "precip": 2,
+     "precip": 6,
      "code": 51,
      "pm25": 1.4,
      "aqi": 18
@@ -2074,7 +2074,7 @@
      "temp": 22.2,
      "apparent": 21.4,
      "wind": 6.1,
-     "precip": 19,
+     "precip": 20,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2083,7 +2083,7 @@
      "temp": 22.1,
      "apparent": 20.9,
      "wind": 6.5,
-     "precip": 10,
+     "precip": 16,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2092,7 +2092,7 @@
      "temp": 21.7,
      "apparent": 20.8,
      "wind": 5.8,
-     "precip": 5,
+     "precip": 11,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2101,7 +2101,7 @@
      "temp": 21.1,
      "apparent": 20.9,
      "wind": 4.5,
-     "precip": 2,
+     "precip": 6,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2110,7 +2110,7 @@
      "temp": 21.1,
      "apparent": 21.3,
      "wind": 3.9,
-     "precip": 0,
+     "precip": 2,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2137,7 +2137,7 @@
      "temp": 24.8,
      "apparent": 23.3,
      "wind": 6.6,
-     "precip": 0,
+     "precip": 2,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2146,7 +2146,7 @@
      "temp": 25.8,
      "apparent": 24.2,
      "wind": 7.2,
-     "precip": 5,
+     "precip": 7,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -2164,7 +2164,7 @@
      "temp": 27.6,
      "apparent": 26.9,
      "wind": 7.8,
-     "precip": 24,
+     "precip": 22,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -2335,7 +2335,7 @@
      "temp": 1.8,
      "apparent": -1.8,
      "wind": 0.2,
-     "precip": 1,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -2344,7 +2344,7 @@
      "temp": 2.2,
      "apparent": -1.7,
      "wind": 0.8,
-     "precip": 2,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -2353,7 +2353,7 @@
      "temp": 2.2,
      "apparent": -1.8,
      "wind": 1.1,
-     "precip": 2,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -2362,7 +2362,7 @@
      "temp": 1.6,
      "apparent": -2.3,
      "wind": 1.1,
-     "precip": 1,
+     "precip": 0,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2407,7 +2407,7 @@
      "temp": 5.5,
      "apparent": -0.5,
      "wind": 7.0,
-     "precip": 35,
+     "precip": 28,
      "code": 3,
      "pm25": 11.0,
      "aqi": 44
@@ -2416,7 +2416,7 @@
      "temp": 5.9,
      "apparent": -0.1,
      "wind": 6.8,
-     "precip": 33,
+     "precip": 29,
      "code": 3,
      "pm25": 11.8,
      "aqi": 45
@@ -2425,7 +2425,7 @@
      "temp": 6.1,
      "apparent": 0.2,
      "wind": 6.8,
-     "precip": 29,
+     "precip": 25,
      "code": 3,
      "pm25": 12.3,
      "aqi": 46
@@ -2434,7 +2434,7 @@
      "temp": 6.4,
      "apparent": 0.3,
      "wind": 6.9,
-     "precip": 24,
+     "precip": 20,
      "code": 3,
      "pm25": 13.3,
      "aqi": 47
@@ -2443,7 +2443,7 @@
      "temp": 6.6,
      "apparent": 0.5,
      "wind": 7.0,
-     "precip": 20,
+     "precip": 16,
      "code": 3,
      "pm25": 14.5,
      "aqi": 49
@@ -2452,7 +2452,7 @@
      "temp": 6.8,
      "apparent": 0.7,
      "wind": 7.1,
-     "precip": 18,
+     "precip": 16,
      "code": 3,
      "pm25": 14.9,
      "aqi": 50
@@ -2461,7 +2461,7 @@
      "temp": 7.1,
      "apparent": 0.9,
      "wind": 7.3,
-     "precip": 16,
+     "precip": 17,
      "code": 3,
      "pm25": 14.9,
      "aqi": 51
@@ -2470,7 +2470,7 @@
      "temp": 7.2,
      "apparent": 0.9,
      "wind": 7.5,
-     "precip": 16,
+     "precip": 18,
      "code": 3,
      "pm25": 15.3,
      "aqi": 52
@@ -2479,7 +2479,7 @@
      "temp": 7.2,
      "apparent": 0.9,
      "wind": 7.7,
-     "precip": 17,
+     "precip": 19,
      "code": 3,
      "pm25": 15.9,
      "aqi": 52
@@ -2488,7 +2488,7 @@
      "temp": 7.2,
      "apparent": 0.7,
      "wind": 7.8,
-     "precip": 18,
+     "precip": 19,
      "code": 3,
      "pm25": 16.7,
      "aqi": 53
@@ -2506,7 +2506,7 @@
      "temp": 6.0,
      "apparent": 0.4,
      "wind": 6.1,
-     "precip": 25,
+     "precip": 16,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2515,7 +2515,7 @@
      "temp": 6.2,
      "apparent": 0.7,
      "wind": 5.9,
-     "precip": 18,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2524,7 +2524,7 @@
      "temp": 6.5,
      "apparent": 1.2,
      "wind": 5.6,
-     "precip": 17,
+     "precip": 11,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2533,7 +2533,7 @@
      "temp": 6.9,
      "apparent": 1.8,
      "wind": 5.3,
-     "precip": 19,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2542,7 +2542,7 @@
      "temp": 7.2,
      "apparent": 2.2,
      "wind": 5.2,
-     "precip": 20,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2551,7 +2551,7 @@
      "temp": 7.4,
      "apparent": 2.5,
      "wind": 5.2,
-     "precip": 20,
+     "precip": 12,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -2560,7 +2560,7 @@
      "temp": 7.6,
      "apparent": 2.7,
      "wind": 5.3,
-     "precip": 19,
+     "precip": 12,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -2569,7 +2569,7 @@
      "temp": 7.8,
      "apparent": 2.9,
      "wind": 5.4,
-     "precip": 18,
+     "precip": 12,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -2578,7 +2578,7 @@
      "temp": 8.0,
      "apparent": 3.0,
      "wind": 5.4,
-     "precip": 17,
+     "precip": 14,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2587,7 +2587,7 @@
      "temp": 8.2,
      "apparent": 3.1,
      "wind": 5.4,
-     "precip": 16,
+     "precip": 17,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2596,7 +2596,7 @@
      "temp": 8.4,
      "apparent": 3.3,
      "wind": 5.4,
-     "precip": 14,
+     "precip": 18,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2623,7 +2623,7 @@
      "temp": 4.4,
      "apparent": -2.0,
      "wind": 7.9,
-     "precip": 43,
+     "precip": 25,
      "code": 3,
      "pm25": 10.6,
      "aqi": 36
@@ -2632,7 +2632,7 @@
      "temp": 4.7,
      "apparent": -1.6,
      "wind": 7.8,
-     "precip": 39,
+     "precip": 27,
      "code": 3,
      "pm25": 10.5,
      "aqi": 37
@@ -2641,7 +2641,7 @@
      "temp": 5.2,
      "apparent": -1.3,
      "wind": 7.9,
-     "precip": 36,
+     "precip": 27,
      "code": 3,
      "pm25": 11.1,
      "aqi": 38
@@ -2650,7 +2650,7 @@
      "temp": 5.6,
      "apparent": -1.0,
      "wind": 8.3,
-     "precip": 33,
+     "precip": 27,
      "code": 3,
      "pm25": 11.5,
      "aqi": 39
@@ -2659,7 +2659,7 @@
      "temp": 6.0,
      "apparent": -0.8,
      "wind": 8.6,
-     "precip": 31,
+     "precip": 25,
      "code": 2,
      "pm25": 11.8,
      "aqi": 40
@@ -2668,7 +2668,7 @@
      "temp": 6.2,
      "apparent": -0.7,
      "wind": 8.8,
-     "precip": 29,
+     "precip": 21,
      "code": 3,
      "pm25": 12.1,
      "aqi": 41
@@ -2677,7 +2677,7 @@
      "temp": 6.2,
      "apparent": -0.8,
      "wind": 8.9,
-     "precip": 28,
+     "precip": 15,
      "code": 3,
      "pm25": 12.7,
      "aqi": 43
@@ -2686,7 +2686,7 @@
      "temp": 6.3,
      "apparent": -0.8,
      "wind": 9.0,
-     "precip": 27,
+     "precip": 12,
      "code": 3,
      "pm25": 14.0,
      "aqi": 45
@@ -2695,7 +2695,7 @@
      "temp": 6.3,
      "apparent": -0.8,
      "wind": 9.1,
-     "precip": 26,
+     "precip": 13,
      "code": 3,
      "pm25": 15.0,
      "aqi": 47
@@ -2704,7 +2704,7 @@
      "temp": 6.3,
      "apparent": -0.8,
      "wind": 9.2,
-     "precip": 24,
+     "precip": 17,
      "code": 3,
      "pm25": 15.8,
      "aqi": 49
@@ -2713,7 +2713,7 @@
      "temp": 6.2,
      "apparent": -0.9,
      "wind": 9.2,
-     "precip": 24,
+     "precip": 20,
      "code": 3,
      "pm25": 15.5,
      "aqi": 51
@@ -2722,7 +2722,7 @@
      "temp": 5.0,
      "apparent": -1.0,
      "wind": 7.0,
-     "precip": 25,
+     "precip": 30,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2731,7 +2731,7 @@
      "temp": 5.4,
      "apparent": -0.6,
      "wind": 6.8,
-     "precip": 25,
+     "precip": 33,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2740,7 +2740,7 @@
      "temp": 5.7,
      "apparent": -0.1,
      "wind": 6.7,
-     "precip": 23,
+     "precip": 32,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2749,7 +2749,7 @@
      "temp": 6.0,
      "apparent": 0.2,
      "wind": 6.6,
-     "precip": 21,
+     "precip": 29,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2758,7 +2758,7 @@
      "temp": 6.3,
      "apparent": 0.6,
      "wind": 6.5,
-     "precip": 18,
+     "precip": 27,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2767,7 +2767,7 @@
      "temp": 6.5,
      "apparent": 0.9,
      "wind": 6.4,
-     "precip": 14,
+     "precip": 26,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2776,7 +2776,7 @@
      "temp": 6.7,
      "apparent": 1.3,
      "wind": 6.3,
-     "precip": 10,
+     "precip": 25,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2785,7 +2785,7 @@
      "temp": 6.8,
      "apparent": 1.6,
      "wind": 6.0,
-     "precip": 8,
+     "precip": 24,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2794,7 +2794,7 @@
      "temp": 6.7,
      "apparent": 1.9,
      "wind": 5.4,
-     "precip": 12,
+     "precip": 23,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2803,7 +2803,7 @@
      "temp": 6.5,
      "apparent": 2.0,
      "wind": 4.8,
-     "precip": 19,
+     "precip": 23,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2812,7 +2812,7 @@
      "temp": 6.4,
      "apparent": 2.1,
      "wind": 4.4,
-     "precip": 24,
+     "precip": 22,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -2839,7 +2839,7 @@
      "temp": 21.7,
      "apparent": 22.6,
      "wind": 2.1,
-     "precip": 0,
+     "precip": 1,
      "code": 0,
      "pm25": 9.7,
      "aqi": 52
@@ -2938,7 +2938,7 @@
      "temp": 23.9,
      "apparent": 24.9,
      "wind": 3.6,
-     "precip": 5,
+     "precip": 8,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -2956,7 +2956,7 @@
      "temp": 22.1,
      "apparent": 23.2,
      "wind": 3.6,
-     "precip": 3,
+     "precip": 2,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -3271,7 +3271,7 @@
      "temp": -10.1,
      "apparent": -14.0,
      "wind": 0.8,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 56.1,
      "aqi": 69
@@ -3280,7 +3280,7 @@
      "temp": -9.4,
      "apparent": -13.4,
      "wind": 0.8,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 56.3,
      "aqi": 73
@@ -3307,7 +3307,7 @@
      "temp": -5.0,
      "apparent": -9.7,
      "wind": 2.0,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": 15.9,
      "aqi": 81
@@ -3316,7 +3316,7 @@
      "temp": -4.1,
      "apparent": -9.4,
      "wind": 3.1,
-     "precip": 2,
+     "precip": 1,
      "code": 1,
      "pm25": 11.9,
      "aqi": 82
@@ -3325,7 +3325,7 @@
      "temp": -3.6,
      "apparent": -9.5,
      "wind": 4.4,
-     "precip": 2,
+     "precip": 1,
      "code": 2,
      "pm25": 9.6,
      "aqi": 82
@@ -3343,7 +3343,7 @@
      "temp": -4.2,
      "apparent": -10.5,
      "wind": 5.2,
-     "precip": 1,
+     "precip": 2,
      "code": 2,
      "pm25": 6.4,
      "aqi": 83
@@ -3370,7 +3370,7 @@
      "temp": -11.7,
      "apparent": -15.9,
      "wind": 0.7,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -3379,7 +3379,7 @@
      "temp": -10.8,
      "apparent": -15.3,
      "wind": 1.3,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -3388,7 +3388,7 @@
      "temp": -9.0,
      "apparent": -13.5,
      "wind": 1.4,
-     "precip": 4,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -3397,7 +3397,7 @@
      "temp": -6.7,
      "apparent": -11.0,
      "wind": 1.2,
-     "precip": 7,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -3406,7 +3406,7 @@
      "temp": -4.7,
      "apparent": -8.8,
      "wind": 0.8,
-     "precip": 10,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -3415,7 +3415,7 @@
      "temp": -3.4,
      "apparent": -7.4,
      "wind": 0.8,
-     "precip": 11,
+     "precip": 2,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3424,7 +3424,7 @@
      "temp": -2.4,
      "apparent": -7.0,
      "wind": 2.3,
-     "precip": 12,
+     "precip": 5,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3433,7 +3433,7 @@
      "temp": -1.9,
      "apparent": -6.8,
      "wind": 3.4,
-     "precip": 14,
+     "precip": 8,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3442,7 +3442,7 @@
      "temp": -1.9,
      "apparent": -6.9,
      "wind": 3.8,
-     "precip": 18,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3451,7 +3451,7 @@
      "temp": -2.3,
      "apparent": -7.3,
      "wind": 3.9,
-     "precip": 24,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3460,7 +3460,7 @@
      "temp": -2.6,
      "apparent": -7.3,
      "wind": 3.6,
-     "precip": 27,
+     "precip": 10,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3487,7 +3487,7 @@
      "temp": -7.7,
      "apparent": -11.7,
      "wind": 1.0,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 54.0,
      "aqi": 70
@@ -3496,7 +3496,7 @@
      "temp": -7.0,
      "apparent": -11.0,
      "wind": 1.1,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 54.5,
      "aqi": 73
@@ -3523,7 +3523,7 @@
      "temp": -3.0,
      "apparent": -7.7,
      "wind": 2.2,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": 19.9,
      "aqi": 81
@@ -3532,7 +3532,7 @@
      "temp": -2.2,
      "apparent": -7.4,
      "wind": 3.1,
-     "precip": 2,
+     "precip": 1,
      "code": 0,
      "pm25": 15.3,
      "aqi": 81
@@ -3541,7 +3541,7 @@
      "temp": -1.8,
      "apparent": -7.5,
      "wind": 4.3,
-     "precip": 2,
+     "precip": 1,
      "code": 1,
      "pm25": 12.0,
      "aqi": 82
@@ -3559,7 +3559,7 @@
      "temp": -2.3,
      "apparent": -8.4,
      "wind": 5.0,
-     "precip": 1,
+     "precip": 2,
      "code": 1,
      "pm25": 8.3,
      "aqi": 83
@@ -3586,7 +3586,7 @@
      "temp": -9.6,
      "apparent": -13.4,
      "wind": 0.2,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -3595,7 +3595,7 @@
      "temp": -8.7,
      "apparent": -12.8,
      "wind": 0.8,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -3604,7 +3604,7 @@
      "temp": -6.7,
      "apparent": -10.9,
      "wind": 0.8,
-     "precip": 4,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -3613,7 +3613,7 @@
      "temp": -4.2,
      "apparent": -8.3,
      "wind": 0.8,
-     "precip": 7,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -3622,7 +3622,7 @@
      "temp": -2.2,
      "apparent": -6.0,
      "wind": 0.5,
-     "precip": 10,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -3631,7 +3631,7 @@
      "temp": -1.0,
      "apparent": -4.9,
      "wind": 0.9,
-     "precip": 11,
+     "precip": 2,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -3640,7 +3640,7 @@
      "temp": -0.3,
      "apparent": -4.8,
      "wind": 2.4,
-     "precip": 12,
+     "precip": 5,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3649,7 +3649,7 @@
      "temp": 0.0,
      "apparent": -4.9,
      "wind": 3.5,
-     "precip": 14,
+     "precip": 8,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3658,7 +3658,7 @@
      "temp": -0.0,
      "apparent": -5.0,
      "wind": 4.0,
-     "precip": 18,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3667,7 +3667,7 @@
      "temp": -0.4,
      "apparent": -5.4,
      "wind": 4.2,
-     "precip": 24,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3676,7 +3676,7 @@
      "temp": -0.5,
      "apparent": -5.3,
      "wind": 4.0,
-     "precip": 27,
+     "precip": 10,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3700,118 +3700,118 @@
    "lon": 2.2945,
    "hourly": {
     "2027-01-02T08:00": {
-     "temp": 4.5,
-     "apparent": 0.9,
-     "wind": 3.5,
-     "precip": 65,
-     "code": 2,
+     "temp": 5.9,
+     "apparent": 2.8,
+     "wind": 2.7,
+     "precip": 62,
+     "code": 3,
      "pm25": 1.5,
      "aqi": 34
     },
     "2027-01-02T09:00": {
-     "temp": 4.1,
-     "apparent": 0.8,
-     "wind": 2.9,
-     "precip": 60,
-     "code": 2,
+     "temp": 5.8,
+     "apparent": 3.2,
+     "wind": 2.0,
+     "precip": 58,
+     "code": 3,
      "pm25": 1.3,
      "aqi": 34
     },
     "2027-01-02T10:00": {
-     "temp": 3.8,
-     "apparent": 0.8,
-     "wind": 2.5,
-     "precip": 55,
-     "code": 2,
+     "temp": 5.6,
+     "apparent": 3.4,
+     "wind": 1.4,
+     "precip": 56,
+     "code": 3,
      "pm25": 1.7,
      "aqi": 34
     },
     "2027-01-02T11:00": {
-     "temp": 3.6,
-     "apparent": 0.7,
-     "wind": 2.3,
-     "precip": 50,
-     "code": 2,
+     "temp": 5.5,
+     "apparent": 3.4,
+     "wind": 1.1,
+     "precip": 55,
+     "code": 3,
      "pm25": 4.0,
      "aqi": 35
     },
     "2027-01-02T12:00": {
-     "temp": 3.4,
-     "apparent": 0.6,
-     "wind": 2.1,
-     "precip": 45,
-     "code": 2,
+     "temp": 5.4,
+     "apparent": 3.2,
+     "wind": 1.2,
+     "precip": 56,
+     "code": 3,
      "pm25": 6.4,
      "aqi": 35
     },
     "2027-01-02T13:00": {
-     "temp": 3.1,
-     "apparent": 0.3,
-     "wind": 1.8,
-     "precip": 40,
+     "temp": 5.3,
+     "apparent": 3.1,
+     "wind": 1.3,
+     "precip": 56,
      "code": 3,
      "pm25": 10.1,
      "aqi": 35
     },
     "2027-01-02T14:00": {
-     "temp": 2.7,
-     "apparent": -0.0,
-     "wind": 1.6,
-     "precip": 36,
+     "temp": 5.2,
+     "apparent": 3.2,
+     "wind": 1.1,
+     "precip": 56,
      "code": 3,
      "pm25": 12.0,
      "aqi": 35
     },
     "2027-01-02T15:00": {
-     "temp": 2.4,
-     "apparent": -0.2,
-     "wind": 1.4,
-     "precip": 33,
+     "temp": 5.2,
+     "apparent": 3.1,
+     "wind": 1.1,
+     "precip": 55,
      "code": 3,
      "pm25": 9.4,
      "aqi": 35
     },
     "2027-01-02T16:00": {
-     "temp": 2.1,
-     "apparent": -0.4,
-     "wind": 1.1,
-     "precip": 31,
-     "code": 45,
+     "temp": 5.1,
+     "apparent": 3.0,
+     "wind": 1.2,
+     "precip": 53,
+     "code": 61,
      "pm25": 4.4,
      "aqi": 35
     },
     "2027-01-02T17:00": {
-     "temp": 1.8,
-     "apparent": -0.5,
-     "wind": 0.8,
-     "precip": 31,
-     "code": 45,
+     "temp": 5.1,
+     "apparent": 3.0,
+     "wind": 1.3,
+     "precip": 49,
+     "code": 61,
      "pm25": 3.1,
      "aqi": 35
     },
     "2027-01-02T18:00": {
-     "temp": 2.0,
-     "apparent": -0.2,
-     "wind": 0.7,
-     "precip": 31,
-     "code": 45,
+     "temp": 5.1,
+     "apparent": 3.1,
+     "wind": 1.1,
+     "precip": 46,
+     "code": 61,
      "pm25": 3.9,
      "aqi": 34
     },
     "2027-01-03T08:00": {
-     "temp": 9.2,
-     "apparent": 6.0,
-     "wind": 4.6,
-     "precip": 54,
+     "temp": 6.8,
+     "apparent": 3.6,
+     "wind": 3.8,
+     "precip": 36,
      "code": 61,
      "pm25": null,
      "aqi": null
     },
     "2027-01-03T09:00": {
-     "temp": 8.3,
-     "apparent": 4.5,
-     "wind": 5.2,
-     "precip": 53,
+     "temp": 7.3,
+     "apparent": 3.5,
+     "wind": 4.8,
+     "precip": 35,
      "code": 61,
      "pm25": null,
      "aqi": null
@@ -3820,7 +3820,7 @@
      "temp": 6.8,
      "apparent": 3.0,
      "wind": 4.5,
-     "precip": 52,
+     "precip": 34,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3829,7 +3829,7 @@
      "temp": 4.9,
      "apparent": 1.0,
      "wind": 4.2,
-     "precip": 50,
+     "precip": 33,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3838,7 +3838,7 @@
      "temp": 3.6,
      "apparent": -0.8,
      "wind": 4.7,
-     "precip": 48,
+     "precip": 32,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3847,7 +3847,7 @@
      "temp": 3.4,
      "apparent": -1.0,
      "wind": 4.8,
-     "precip": 46,
+     "precip": 31,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3856,7 +3856,7 @@
      "temp": 3.8,
      "apparent": -0.5,
      "wind": 4.6,
-     "precip": 43,
+     "precip": 29,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3865,7 +3865,7 @@
      "temp": 4.2,
      "apparent": 0.0,
      "wind": 4.5,
-     "precip": 41,
+     "precip": 27,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3874,7 +3874,7 @@
      "temp": 4.4,
      "apparent": 0.1,
      "wind": 4.7,
-     "precip": 39,
+     "precip": 26,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3883,7 +3883,7 @@
      "temp": 4.6,
      "apparent": 0.2,
      "wind": 4.9,
-     "precip": 36,
+     "precip": 24,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3892,7 +3892,7 @@
      "temp": 4.9,
      "apparent": 0.3,
      "wind": 5.1,
-     "precip": 34,
+     "precip": 23,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -3900,11 +3900,11 @@
    },
    "daily": {
     "2027-01-02": {
-     "tmax": 8.4,
-     "tmin": 1.8
+     "tmax": 10.8,
+     "tmin": 5.1
     },
     "2027-01-03": {
-     "tmax": 10.6,
+     "tmax": 8.3,
      "tmin": 3.4
     }
    },
@@ -3937,7 +3937,7 @@
      "temp": -6.2,
      "apparent": -9.7,
      "wind": 0.2,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": 45.3,
      "aqi": 77
@@ -3946,7 +3946,7 @@
      "temp": -4.3,
      "apparent": -8.3,
      "wind": 1.0,
-     "precip": 3,
+     "precip": 0,
      "code": 0,
      "pm25": 27.7,
      "aqi": 80
@@ -3955,7 +3955,7 @@
      "temp": -2.8,
      "apparent": -7.3,
      "wind": 1.8,
-     "precip": 4,
+     "precip": 0,
      "code": 1,
      "pm25": 15.9,
      "aqi": 81
@@ -3964,7 +3964,7 @@
      "temp": -2.0,
      "apparent": -7.1,
      "wind": 2.9,
-     "precip": 4,
+     "precip": 2,
      "code": 1,
      "pm25": 11.9,
      "aqi": 82
@@ -3973,7 +3973,7 @@
      "temp": -1.7,
      "apparent": -7.3,
      "wind": 4.2,
-     "precip": 4,
+     "precip": 5,
      "code": 2,
      "pm25": 9.6,
      "aqi": 82
@@ -3982,7 +3982,7 @@
      "temp": -1.8,
      "apparent": -7.8,
      "wind": 4.9,
-     "precip": 4,
+     "precip": 6,
      "code": 2,
      "pm25": 7.9,
      "aqi": 83
@@ -3991,7 +3991,7 @@
      "temp": -2.6,
      "apparent": -8.5,
      "wind": 4.8,
-     "precip": 3,
+     "precip": 5,
      "code": 1,
      "pm25": 6.4,
      "aqi": 83
@@ -4000,7 +4000,7 @@
      "temp": -3.9,
      "apparent": -9.6,
      "wind": 4.3,
-     "precip": 1,
+     "precip": 2,
      "code": 1,
      "pm25": 6.1,
      "aqi": 83
@@ -4018,7 +4018,7 @@
      "temp": -10.2,
      "apparent": -14.7,
      "wind": 1.7,
-     "precip": 3,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -4027,7 +4027,7 @@
      "temp": -9.3,
      "apparent": -14.1,
      "wind": 2.3,
-     "precip": 4,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -4036,7 +4036,7 @@
      "temp": -7.4,
      "apparent": -12.2,
      "wind": 2.3,
-     "precip": 5,
+     "precip": 2,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -4045,7 +4045,7 @@
      "temp": -5.0,
      "apparent": -9.6,
      "wind": 1.8,
-     "precip": 6,
+     "precip": 5,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -4063,7 +4063,7 @@
      "temp": -1.7,
      "apparent": -5.8,
      "wind": 1.3,
-     "precip": 11,
+     "precip": 10,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -4072,7 +4072,7 @@
      "temp": -0.7,
      "apparent": -5.2,
      "wind": 2.6,
-     "precip": 14,
+     "precip": 11,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4081,7 +4081,7 @@
      "temp": -0.1,
      "apparent": -4.9,
      "wind": 3.5,
-     "precip": 18,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4090,7 +4090,7 @@
      "temp": 0.1,
      "apparent": -4.5,
      "wind": 3.6,
-     "precip": 22,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4099,7 +4099,7 @@
      "temp": -0.1,
      "apparent": -4.4,
      "wind": 3.3,
-     "precip": 27,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4108,7 +4108,7 @@
      "temp": -0.2,
      "apparent": -4.3,
      "wind": 2.9,
-     "precip": 29,
+     "precip": 12,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -4135,7 +4135,7 @@
      "temp": 4.1,
      "apparent": -2.9,
      "wind": 8.6,
-     "precip": 43,
+     "precip": 25,
      "code": 3,
      "pm25": 10.6,
      "aqi": 36
@@ -4144,7 +4144,7 @@
      "temp": 4.4,
      "apparent": -2.4,
      "wind": 8.4,
-     "precip": 39,
+     "precip": 27,
      "code": 3,
      "pm25": 10.5,
      "aqi": 37
@@ -4153,7 +4153,7 @@
      "temp": 4.9,
      "apparent": -2.1,
      "wind": 8.6,
-     "precip": 36,
+     "precip": 27,
      "code": 3,
      "pm25": 11.1,
      "aqi": 38
@@ -4162,7 +4162,7 @@
      "temp": 5.4,
      "apparent": -1.8,
      "wind": 9.1,
-     "precip": 33,
+     "precip": 27,
      "code": 2,
      "pm25": 11.5,
      "aqi": 39
@@ -4171,7 +4171,7 @@
      "temp": 5.8,
      "apparent": -1.6,
      "wind": 9.4,
-     "precip": 31,
+     "precip": 25,
      "code": 2,
      "pm25": 11.8,
      "aqi": 40
@@ -4180,7 +4180,7 @@
      "temp": 6.0,
      "apparent": -1.6,
      "wind": 9.6,
-     "precip": 29,
+     "precip": 21,
      "code": 2,
      "pm25": 12.1,
      "aqi": 41
@@ -4189,7 +4189,7 @@
      "temp": 6.0,
      "apparent": -1.7,
      "wind": 9.8,
-     "precip": 28,
+     "precip": 15,
      "code": 3,
      "pm25": 12.7,
      "aqi": 43
@@ -4198,7 +4198,7 @@
      "temp": 5.9,
      "apparent": -1.8,
      "wind": 9.9,
-     "precip": 27,
+     "precip": 12,
      "code": 3,
      "pm25": 14.0,
      "aqi": 45
@@ -4207,7 +4207,7 @@
      "temp": 5.9,
      "apparent": -1.8,
      "wind": 9.8,
-     "precip": 26,
+     "precip": 13,
      "code": 3,
      "pm25": 15.0,
      "aqi": 47
@@ -4216,7 +4216,7 @@
      "temp": 5.9,
      "apparent": -1.7,
      "wind": 9.8,
-     "precip": 24,
+     "precip": 17,
      "code": 3,
      "pm25": 15.8,
      "aqi": 49
@@ -4225,7 +4225,7 @@
      "temp": 5.8,
      "apparent": -1.8,
      "wind": 9.8,
-     "precip": 24,
+     "precip": 20,
      "code": 3,
      "pm25": 15.5,
      "aqi": 51
@@ -4234,7 +4234,7 @@
      "temp": 4.6,
      "apparent": -1.8,
      "wind": 7.5,
-     "precip": 25,
+     "precip": 30,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4243,7 +4243,7 @@
      "temp": 5.0,
      "apparent": -1.3,
      "wind": 7.2,
-     "precip": 25,
+     "precip": 33,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4252,7 +4252,7 @@
      "temp": 5.3,
      "apparent": -0.9,
      "wind": 7.0,
-     "precip": 23,
+     "precip": 32,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4261,7 +4261,7 @@
      "temp": 5.6,
      "apparent": -0.5,
      "wind": 6.9,
-     "precip": 21,
+     "precip": 29,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4270,7 +4270,7 @@
      "temp": 5.9,
      "apparent": -0.2,
      "wind": 6.8,
-     "precip": 18,
+     "precip": 27,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4279,7 +4279,7 @@
      "temp": 6.2,
      "apparent": 0.1,
      "wind": 6.8,
-     "precip": 14,
+     "precip": 26,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4288,7 +4288,7 @@
      "temp": 6.4,
      "apparent": 0.5,
      "wind": 6.8,
-     "precip": 10,
+     "precip": 25,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4297,7 +4297,7 @@
      "temp": 6.5,
      "apparent": 0.8,
      "wind": 6.5,
-     "precip": 8,
+     "precip": 24,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4306,7 +4306,7 @@
      "temp": 6.4,
      "apparent": 1.1,
      "wind": 5.8,
-     "precip": 12,
+     "precip": 23,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4315,7 +4315,7 @@
      "temp": 6.2,
      "apparent": 1.4,
      "wind": 5.0,
-     "precip": 19,
+     "precip": 23,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4324,7 +4324,7 @@
      "temp": 6.0,
      "apparent": 1.6,
      "wind": 4.4,
-     "precip": 24,
+     "precip": 22,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4423,7 +4423,7 @@
      "temp": 2.2,
      "apparent": -4.1,
      "wind": 6.3,
-     "precip": 1,
+     "precip": 0,
      "code": 2,
      "pm25": 14.0,
      "aqi": 47
@@ -4432,7 +4432,7 @@
      "temp": 1.1,
      "apparent": -4.9,
      "wind": 5.8,
-     "precip": 1,
+     "precip": 0,
      "code": 2,
      "pm25": 12.7,
      "aqi": 49
@@ -4441,7 +4441,7 @@
      "temp": 0.0,
      "apparent": -5.9,
      "wind": 5.6,
-     "precip": 2,
+     "precip": 0,
      "code": 1,
      "pm25": 10.6,
      "aqi": 50
@@ -4450,7 +4450,7 @@
      "temp": -5.0,
      "apparent": -10.8,
      "wind": 4.4,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -4459,7 +4459,7 @@
      "temp": -4.3,
      "apparent": -9.9,
      "wind": 4.0,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -4468,7 +4468,7 @@
      "temp": -2.9,
      "apparent": -8.6,
      "wind": 4.0,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -4477,7 +4477,7 @@
      "temp": -1.1,
      "apparent": -7.0,
      "wind": 4.2,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -4567,7 +4567,7 @@
      "temp": -8.8,
      "apparent": -12.6,
      "wind": 0.8,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 56.1,
      "aqi": 69
@@ -4576,7 +4576,7 @@
      "temp": -8.1,
      "apparent": -12.0,
      "wind": 0.8,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 56.3,
      "aqi": 73
@@ -4603,7 +4603,7 @@
      "temp": -3.7,
      "apparent": -8.3,
      "wind": 2.0,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": 15.9,
      "aqi": 81
@@ -4612,7 +4612,7 @@
      "temp": -2.8,
      "apparent": -8.0,
      "wind": 3.1,
-     "precip": 2,
+     "precip": 1,
      "code": 1,
      "pm25": 11.9,
      "aqi": 82
@@ -4621,7 +4621,7 @@
      "temp": -2.3,
      "apparent": -8.1,
      "wind": 4.4,
-     "precip": 2,
+     "precip": 1,
      "code": 2,
      "pm25": 9.6,
      "aqi": 82
@@ -4639,7 +4639,7 @@
      "temp": -2.9,
      "apparent": -9.1,
      "wind": 5.2,
-     "precip": 1,
+     "precip": 2,
      "code": 2,
      "pm25": 6.4,
      "aqi": 83
@@ -4666,7 +4666,7 @@
      "temp": -10.4,
      "apparent": -14.5,
      "wind": 0.7,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -4675,7 +4675,7 @@
      "temp": -9.5,
      "apparent": -13.9,
      "wind": 1.3,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -4684,7 +4684,7 @@
      "temp": -7.7,
      "apparent": -12.2,
      "wind": 1.4,
-     "precip": 4,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -4693,7 +4693,7 @@
      "temp": -5.4,
      "apparent": -9.7,
      "wind": 1.2,
-     "precip": 7,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -4702,7 +4702,7 @@
      "temp": -3.4,
      "apparent": -7.4,
      "wind": 0.8,
-     "precip": 10,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -4711,7 +4711,7 @@
      "temp": -2.1,
      "apparent": -6.0,
      "wind": 0.8,
-     "precip": 11,
+     "precip": 2,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4720,7 +4720,7 @@
      "temp": -1.1,
      "apparent": -5.6,
      "wind": 2.3,
-     "precip": 12,
+     "precip": 5,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4729,7 +4729,7 @@
      "temp": -0.6,
      "apparent": -5.4,
      "wind": 3.4,
-     "precip": 14,
+     "precip": 8,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4738,7 +4738,7 @@
      "temp": -0.6,
      "apparent": -5.4,
      "wind": 3.8,
-     "precip": 18,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4747,7 +4747,7 @@
      "temp": -1.0,
      "apparent": -5.8,
      "wind": 3.9,
-     "precip": 24,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4756,7 +4756,7 @@
      "temp": -1.3,
      "apparent": -5.9,
      "wind": 3.6,
-     "precip": 27,
+     "precip": 10,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -4783,7 +4783,7 @@
      "temp": 16.7,
      "apparent": 18.5,
      "wind": 0.2,
-     "precip": 73,
+     "precip": 64,
      "code": 51,
      "pm25": 0.8,
      "aqi": 14
@@ -4792,7 +4792,7 @@
      "temp": 16.4,
      "apparent": 18.1,
      "wind": 0.4,
-     "precip": 65,
+     "precip": 55,
      "code": 51,
      "pm25": 1.1,
      "aqi": 13
@@ -4801,7 +4801,7 @@
      "temp": 16.3,
      "apparent": 17.8,
      "wind": 0.5,
-     "precip": 63,
+     "precip": 54,
      "code": 51,
      "pm25": 1.4,
      "aqi": 12
@@ -4810,7 +4810,7 @@
      "temp": 16.3,
      "apparent": 17.7,
      "wind": 0.4,
-     "precip": 64,
+     "precip": 58,
      "code": 51,
      "pm25": 2.0,
      "aqi": 11
@@ -4819,7 +4819,7 @@
      "temp": 16.4,
      "apparent": 17.6,
      "wind": 0.4,
-     "precip": 65,
+     "precip": 59,
      "code": 51,
      "pm25": 2.3,
      "aqi": 10
@@ -4828,7 +4828,7 @@
      "temp": 16.5,
      "apparent": 17.6,
      "wind": 0.3,
-     "precip": 64,
+     "precip": 56,
      "code": 3,
      "pm25": 2.7,
      "aqi": 9
@@ -4837,7 +4837,7 @@
      "temp": 16.6,
      "apparent": 17.6,
      "wind": 0.2,
-     "precip": 62,
+     "precip": 51,
      "code": 3,
      "pm25": 2.7,
      "aqi": 7
@@ -4846,7 +4846,7 @@
      "temp": 16.6,
      "apparent": 17.5,
      "wind": 0.2,
-     "precip": 61,
+     "precip": 47,
      "code": 3,
      "pm25": 2.5,
      "aqi": 7
@@ -4855,7 +4855,7 @@
      "temp": 16.4,
      "apparent": 17.2,
      "wind": 0.1,
-     "precip": 62,
+     "precip": 46,
      "code": 3,
      "pm25": 2.4,
      "aqi": 6
@@ -4864,7 +4864,7 @@
      "temp": 16.1,
      "apparent": 16.8,
      "wind": 0.1,
-     "precip": 63,
+     "precip": 47,
      "code": 3,
      "pm25": 2.0,
      "aqi": 6
@@ -4873,7 +4873,7 @@
      "temp": 16.0,
      "apparent": 16.8,
      "wind": 0.1,
-     "precip": 63,
+     "precip": 47,
      "code": 3,
      "pm25": 1.8,
      "aqi": 6
@@ -4882,7 +4882,7 @@
      "temp": 18.9,
      "apparent": 20.9,
      "wind": 0.3,
-     "precip": 84,
+     "precip": 78,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -4891,7 +4891,7 @@
      "temp": 17.9,
      "apparent": 20.0,
      "wind": 0.1,
-     "precip": 86,
+     "precip": 78,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -4900,7 +4900,7 @@
      "temp": 17.5,
      "apparent": 19.8,
      "wind": 0.0,
-     "precip": 88,
+     "precip": 79,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -4909,7 +4909,7 @@
      "temp": 17.5,
      "apparent": 19.6,
      "wind": 0.3,
-     "precip": 89,
+     "precip": 82,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -4918,7 +4918,7 @@
      "temp": 17.5,
      "apparent": 19.4,
      "wind": 0.5,
-     "precip": 90,
+     "precip": 84,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -4927,7 +4927,7 @@
      "temp": 17.2,
      "apparent": 19.2,
      "wind": 0.5,
-     "precip": 90,
+     "precip": 87,
      "code": 53,
      "pm25": null,
      "aqi": null
@@ -4936,7 +4936,7 @@
      "temp": 17.0,
      "apparent": 18.9,
      "wind": 0.4,
-     "precip": 88,
+     "precip": 90,
      "code": 53,
      "pm25": null,
      "aqi": null
@@ -4945,7 +4945,7 @@
      "temp": 16.7,
      "apparent": 18.7,
      "wind": 0.3,
-     "precip": 86,
+     "precip": 92,
      "code": 53,
      "pm25": null,
      "aqi": null
@@ -4954,7 +4954,7 @@
      "temp": 16.5,
      "apparent": 18.4,
      "wind": 0.2,
-     "precip": 83,
+     "precip": 92,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -4963,7 +4963,7 @@
      "temp": 16.3,
      "apparent": 18.2,
      "wind": 0.3,
-     "precip": 79,
+     "precip": 90,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -4972,7 +4972,7 @@
      "temp": 16.4,
      "apparent": 18.3,
      "wind": 0.3,
-     "precip": 73,
+     "precip": 86,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -4999,7 +4999,7 @@
      "temp": -7.2,
      "apparent": -10.9,
      "wind": 0.7,
-     "precip": 0,
+     "precip": 1,
      "code": 0,
      "pm25": 43.2,
      "aqi": 65
@@ -5017,7 +5017,7 @@
      "temp": -5.3,
      "apparent": -9.2,
      "wind": 0.8,
-     "precip": 2,
+     "precip": 0,
      "code": 1,
      "pm25": 32.4,
      "aqi": 70
@@ -5026,7 +5026,7 @@
      "temp": -3.5,
      "apparent": -7.8,
      "wind": 1.6,
-     "precip": 4,
+     "precip": 0,
      "code": 1,
      "pm25": 21.5,
      "aqi": 72
@@ -5035,7 +5035,7 @@
      "temp": -2.1,
      "apparent": -6.9,
      "wind": 2.5,
-     "precip": 6,
+     "precip": 0,
      "code": 1,
      "pm25": 18.5,
      "aqi": 73
@@ -5044,7 +5044,7 @@
      "temp": -1.6,
      "apparent": -7.0,
      "wind": 3.7,
-     "precip": 6,
+     "precip": 3,
      "code": 1,
      "pm25": 16.3,
      "aqi": 74
@@ -5053,7 +5053,7 @@
      "temp": -1.6,
      "apparent": -7.7,
      "wind": 5.0,
-     "precip": 5,
+     "precip": 6,
      "code": 0,
      "pm25": 12.6,
      "aqi": 74
@@ -5062,7 +5062,7 @@
      "temp": -1.9,
      "apparent": -8.3,
      "wind": 5.8,
-     "precip": 4,
+     "precip": 8,
      "code": 0,
      "pm25": 9.9,
      "aqi": 75
@@ -5071,7 +5071,7 @@
      "temp": -2.5,
      "apparent": -8.9,
      "wind": 5.7,
-     "precip": 3,
+     "precip": 6,
      "code": 0,
      "pm25": 8.8,
      "aqi": 75
@@ -5089,7 +5089,7 @@
      "temp": -4.3,
      "apparent": -10.1,
      "wind": 4.5,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": 8.9,
      "aqi": 75
@@ -5098,7 +5098,7 @@
      "temp": -9.1,
      "apparent": -13.3,
      "wind": 0.8,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -5107,7 +5107,7 @@
      "temp": -8.0,
      "apparent": -12.1,
      "wind": 0.8,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -5116,7 +5116,7 @@
      "temp": -5.9,
      "apparent": -10.1,
      "wind": 0.9,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -5143,7 +5143,7 @@
      "temp": -0.4,
      "apparent": -5.4,
      "wind": 2.8,
-     "precip": 2,
+     "precip": 1,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -5152,7 +5152,7 @@
      "temp": -0.1,
      "apparent": -5.1,
      "wind": 3.4,
-     "precip": 5,
+     "precip": 2,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -5161,7 +5161,7 @@
      "temp": -0.0,
      "apparent": -5.1,
      "wind": 3.8,
-     "precip": 10,
+     "precip": 4,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5170,7 +5170,7 @@
      "temp": -0.3,
      "apparent": -5.3,
      "wind": 4.0,
-     "precip": 17,
+     "precip": 6,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5179,7 +5179,7 @@
      "temp": -0.9,
      "apparent": -5.9,
      "wind": 4.2,
-     "precip": 26,
+     "precip": 8,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5188,7 +5188,7 @@
      "temp": -1.2,
      "apparent": -6.0,
      "wind": 3.8,
-     "precip": 31,
+     "precip": 10,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5215,7 +5215,7 @@
      "temp": 4.3,
      "apparent": -2.0,
      "wind": 7.6,
-     "precip": 39,
+     "precip": 25,
      "code": 3,
      "pm25": 10.9,
      "aqi": 41
@@ -5224,7 +5224,7 @@
      "temp": 4.6,
      "apparent": -1.7,
      "wind": 7.6,
-     "precip": 33,
+     "precip": 20,
      "code": 3,
      "pm25": 11.4,
      "aqi": 42
@@ -5233,7 +5233,7 @@
      "temp": 4.8,
      "apparent": -1.5,
      "wind": 7.7,
-     "precip": 31,
+     "precip": 19,
      "code": 3,
      "pm25": 12.3,
      "aqi": 42
@@ -5242,7 +5242,7 @@
      "temp": 5.1,
      "apparent": -1.3,
      "wind": 7.8,
-     "precip": 31,
+     "precip": 19,
      "code": 3,
      "pm25": 12.9,
      "aqi": 44
@@ -5251,7 +5251,7 @@
      "temp": 5.3,
      "apparent": -1.2,
      "wind": 8.1,
-     "precip": 31,
+     "precip": 20,
      "code": 2,
      "pm25": 13.6,
      "aqi": 45
@@ -5260,7 +5260,7 @@
      "temp": 5.5,
      "apparent": -1.2,
      "wind": 8.3,
-     "precip": 29,
+     "precip": 22,
      "code": 3,
      "pm25": 13.7,
      "aqi": 47
@@ -5269,7 +5269,7 @@
      "temp": 5.6,
      "apparent": -1.2,
      "wind": 8.6,
-     "precip": 26,
+     "precip": 24,
      "code": 3,
      "pm25": 14.2,
      "aqi": 49
@@ -5278,7 +5278,7 @@
      "temp": 5.8,
      "apparent": -1.1,
      "wind": 8.8,
-     "precip": 24,
+     "precip": 25,
      "code": 3,
      "pm25": 15.3,
      "aqi": 50
@@ -5287,7 +5287,7 @@
      "temp": 5.9,
      "apparent": -1.1,
      "wind": 8.9,
-     "precip": 21,
+     "precip": 24,
      "code": 3,
      "pm25": 16.2,
      "aqi": 51
@@ -5296,7 +5296,7 @@
      "temp": 5.9,
      "apparent": -1.2,
      "wind": 9.1,
-     "precip": 18,
+     "precip": 21,
      "code": 3,
      "pm25": 16.8,
      "aqi": 52
@@ -5305,7 +5305,7 @@
      "temp": 5.9,
      "apparent": -1.2,
      "wind": 9.2,
-     "precip": 18,
+     "precip": 22,
      "code": 3,
      "pm25": 16.6,
      "aqi": 53
@@ -5314,7 +5314,7 @@
      "temp": 4.7,
      "apparent": -1.2,
      "wind": 6.8,
-     "precip": 38,
+     "precip": 37,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5323,7 +5323,7 @@
      "temp": 4.9,
      "apparent": -0.9,
      "wind": 6.6,
-     "precip": 33,
+     "precip": 37,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5332,7 +5332,7 @@
      "temp": 5.2,
      "apparent": -0.6,
      "wind": 6.5,
-     "precip": 25,
+     "precip": 33,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5341,7 +5341,7 @@
      "temp": 5.5,
      "apparent": -0.3,
      "wind": 6.5,
-     "precip": 17,
+     "precip": 28,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5350,7 +5350,7 @@
      "temp": 5.7,
      "apparent": 0.1,
      "wind": 6.4,
-     "precip": 12,
+     "precip": 25,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5359,7 +5359,7 @@
      "temp": 5.9,
      "apparent": 0.4,
      "wind": 6.3,
-     "precip": 14,
+     "precip": 26,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5368,7 +5368,7 @@
      "temp": 6.0,
      "apparent": 0.7,
      "wind": 5.9,
-     "precip": 21,
+     "precip": 28,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5377,7 +5377,7 @@
      "temp": 6.1,
      "apparent": 1.1,
      "wind": 5.7,
-     "precip": 25,
+     "precip": 29,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -5386,7 +5386,7 @@
      "temp": 6.3,
      "apparent": 1.4,
      "wind": 5.5,
-     "precip": 25,
+     "precip": 27,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -5395,7 +5395,7 @@
      "temp": 6.6,
      "apparent": 1.7,
      "wind": 5.4,
-     "precip": 22,
+     "precip": 24,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -5404,7 +5404,7 @@
      "temp": 6.8,
      "apparent": 1.8,
      "wind": 5.4,
-     "precip": 20,
+     "precip": 22,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -5431,7 +5431,7 @@
      "temp": 26.9,
      "apparent": 29.6,
      "wind": 6.5,
-     "precip": 93,
+     "precip": 94,
      "code": 55,
      "pm25": 3.4,
      "aqi": 31
@@ -5440,7 +5440,7 @@
      "temp": 26.7,
      "apparent": 29.2,
      "wind": 6.6,
-     "precip": 92,
+     "precip": 94,
      "code": 55,
      "pm25": 3.0,
      "aqi": 31
@@ -5449,7 +5449,7 @@
      "temp": 26.7,
      "apparent": 29.0,
      "wind": 7.0,
-     "precip": 89,
+     "precip": 95,
      "code": 80,
      "pm25": 3.2,
      "aqi": 32
@@ -5458,7 +5458,7 @@
      "temp": 26.9,
      "apparent": 28.9,
      "wind": 7.8,
-     "precip": 85,
+     "precip": 95,
      "code": 80,
      "pm25": 3.3,
      "aqi": 32
@@ -5467,7 +5467,7 @@
      "temp": 27.0,
      "apparent": 28.7,
      "wind": 8.4,
-     "precip": 82,
+     "precip": 94,
      "code": 80,
      "pm25": 3.4,
      "aqi": 32
@@ -5476,7 +5476,7 @@
      "temp": 26.9,
      "apparent": 28.5,
      "wind": 8.6,
-     "precip": 81,
+     "precip": 90,
      "code": 80,
      "pm25": 3.5,
      "aqi": 32
@@ -5485,7 +5485,7 @@
      "temp": 26.8,
      "apparent": 28.3,
      "wind": 8.6,
-     "precip": 82,
+     "precip": 85,
      "code": 80,
      "pm25": 3.8,
      "aqi": 33
@@ -5512,7 +5512,7 @@
      "temp": 27.4,
      "apparent": 29.1,
      "wind": 8.9,
-     "precip": 79,
+     "precip": 82,
      "code": 80,
      "pm25": 3.9,
      "aqi": 34
@@ -5521,7 +5521,7 @@
      "temp": 27.6,
      "apparent": 29.2,
      "wind": 9.0,
-     "precip": 78,
+     "precip": 84,
      "code": 80,
      "pm25": 3.9,
      "aqi": 34
@@ -5530,7 +5530,7 @@
      "temp": 27.6,
      "apparent": 29.1,
      "wind": 8.3,
-     "precip": 81,
+     "precip": 62,
      "code": 53,
      "pm25": null,
      "aqi": null
@@ -5539,7 +5539,7 @@
      "temp": 27.5,
      "apparent": 29.2,
      "wind": 8.1,
-     "precip": 84,
+     "precip": 59,
      "code": 53,
      "pm25": null,
      "aqi": null
@@ -5548,7 +5548,7 @@
      "temp": 27.4,
      "apparent": 29.2,
      "wind": 7.8,
-     "precip": 84,
+     "precip": 57,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -5557,7 +5557,7 @@
      "temp": 27.3,
      "apparent": 29.4,
      "wind": 7.3,
-     "precip": 83,
+     "precip": 56,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -5566,7 +5566,7 @@
      "temp": 27.2,
      "apparent": 29.5,
      "wind": 6.9,
-     "precip": 82,
+     "precip": 57,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -5575,7 +5575,7 @@
      "temp": 27.1,
      "apparent": 29.7,
      "wind": 6.6,
-     "precip": 81,
+     "precip": 60,
      "code": 55,
      "pm25": null,
      "aqi": null
@@ -5584,7 +5584,7 @@
      "temp": 27.0,
      "apparent": 29.8,
      "wind": 6.4,
-     "precip": 80,
+     "precip": 63,
      "code": 55,
      "pm25": null,
      "aqi": null
@@ -5593,7 +5593,7 @@
      "temp": 26.9,
      "apparent": 29.8,
      "wind": 6.3,
-     "precip": 80,
+     "precip": 67,
      "code": 55,
      "pm25": null,
      "aqi": null
@@ -5602,7 +5602,7 @@
      "temp": 26.9,
      "apparent": 29.6,
      "wind": 6.5,
-     "precip": 81,
+     "precip": 70,
      "code": 55,
      "pm25": null,
      "aqi": null
@@ -5611,7 +5611,7 @@
      "temp": 26.9,
      "apparent": 29.2,
      "wind": 6.9,
-     "precip": 83,
+     "precip": 73,
      "code": 55,
      "pm25": null,
      "aqi": null
@@ -5620,7 +5620,7 @@
      "temp": 26.8,
      "apparent": 29.0,
      "wind": 7.1,
-     "precip": 84,
+     "precip": 75,
      "code": 55,
      "pm25": null,
      "aqi": null
@@ -5647,7 +5647,7 @@
      "temp": -4.2,
      "apparent": -13.3,
      "wind": 11.3,
-     "precip": 88,
+     "precip": 91,
      "code": 85,
      "pm25": 4.8,
      "aqi": 36
@@ -5665,7 +5665,7 @@
      "temp": -3.9,
      "apparent": -12.7,
      "wind": 10.7,
-     "precip": 89,
+     "precip": 86,
      "code": 85,
      "pm25": 5.0,
      "aqi": 36
@@ -5674,7 +5674,7 @@
      "temp": -3.7,
      "apparent": -12.5,
      "wind": 10.7,
-     "precip": 86,
+     "precip": 81,
      "code": 85,
      "pm25": 5.7,
      "aqi": 36
@@ -5683,7 +5683,7 @@
      "temp": -3.6,
      "apparent": -12.4,
      "wind": 10.7,
-     "precip": 84,
+     "precip": 76,
      "code": 85,
      "pm25": 6.8,
      "aqi": 35
@@ -5692,7 +5692,7 @@
      "temp": -3.5,
      "apparent": -12.4,
      "wind": 10.6,
-     "precip": 82,
+     "precip": 72,
      "code": 71,
      "pm25": 7.9,
      "aqi": 35
@@ -5701,7 +5701,7 @@
      "temp": -3.6,
      "apparent": -12.4,
      "wind": 10.5,
-     "precip": 81,
+     "precip": 69,
      "code": 71,
      "pm25": 8.6,
      "aqi": 35
@@ -5710,7 +5710,7 @@
      "temp": -3.6,
      "apparent": -12.4,
      "wind": 10.5,
-     "precip": 80,
+     "precip": 69,
      "code": 71,
      "pm25": 9.3,
      "aqi": 35
@@ -5719,7 +5719,7 @@
      "temp": -3.6,
      "apparent": -12.3,
      "wind": 10.4,
-     "precip": 80,
+     "precip": 73,
      "code": 71,
      "pm25": 10.0,
      "aqi": 35
@@ -5737,7 +5737,7 @@
      "temp": -3.5,
      "apparent": -12.1,
      "wind": 10.2,
-     "precip": 82,
+     "precip": 86,
      "code": 71,
      "pm25": 10.3,
      "aqi": 33
@@ -5746,7 +5746,7 @@
      "temp": -4.4,
      "apparent": -11.3,
      "wind": 6.9,
-     "precip": 34,
+     "precip": 54,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -5755,7 +5755,7 @@
      "temp": -4.2,
      "apparent": -11.1,
      "wind": 7.0,
-     "precip": 25,
+     "precip": 43,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -5764,7 +5764,7 @@
      "temp": -3.9,
      "apparent": -11.1,
      "wind": 7.4,
-     "precip": 21,
+     "precip": 33,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -5773,7 +5773,7 @@
      "temp": -3.6,
      "apparent": -11.1,
      "wind": 8.1,
-     "precip": 20,
+     "precip": 24,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -5782,7 +5782,7 @@
      "temp": -3.2,
      "apparent": -11.1,
      "wind": 8.6,
-     "precip": 20,
+     "precip": 18,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -5791,7 +5791,7 @@
      "temp": -2.8,
      "apparent": -10.9,
      "wind": 9.1,
-     "precip": 20,
+     "precip": 15,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -5800,7 +5800,7 @@
      "temp": -2.4,
      "apparent": -10.6,
      "wind": 9.4,
-     "precip": 22,
+     "precip": 16,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -5809,7 +5809,7 @@
      "temp": -2.1,
      "apparent": -10.2,
      "wind": 9.3,
-     "precip": 24,
+     "precip": 18,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -5818,7 +5818,7 @@
      "temp": -2.1,
      "apparent": -9.8,
      "wind": 8.6,
-     "precip": 27,
+     "precip": 23,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -5827,7 +5827,7 @@
      "temp": -2.2,
      "apparent": -9.5,
      "wind": 7.8,
-     "precip": 32,
+     "precip": 30,
      "code": 71,
      "pm25": null,
      "aqi": null
@@ -5863,7 +5863,7 @@
      "temp": 19.4,
      "apparent": 22.0,
      "wind": 1.3,
-     "precip": 17,
+     "precip": 31,
      "code": 51,
      "pm25": 19.7,
      "aqi": 66
@@ -5872,7 +5872,7 @@
      "temp": 20.1,
      "apparent": 23.0,
      "wind": 1.1,
-     "precip": 20,
+     "precip": 29,
      "code": 51,
      "pm25": 20.8,
      "aqi": 66
@@ -5881,7 +5881,7 @@
      "temp": 20.7,
      "apparent": 23.8,
      "wind": 1.0,
-     "precip": 33,
+     "precip": 43,
      "code": 51,
      "pm25": 12.9,
      "aqi": 66
@@ -5890,7 +5890,7 @@
      "temp": 21.3,
      "apparent": 24.6,
      "wind": 0.9,
-     "precip": 52,
+     "precip": 66,
      "code": 51,
      "pm25": 11.2,
      "aqi": 66
@@ -5899,7 +5899,7 @@
      "temp": 21.6,
      "apparent": 25.0,
      "wind": 0.9,
-     "precip": 69,
+     "precip": 84,
      "code": 51,
      "pm25": 9.7,
      "aqi": 66
@@ -5908,7 +5908,7 @@
      "temp": 21.5,
      "apparent": 25.0,
      "wind": 0.8,
-     "precip": 81,
+     "precip": 92,
      "code": 80,
      "pm25": 8.6,
      "aqi": 66
@@ -5917,7 +5917,7 @@
      "temp": 21.1,
      "apparent": 24.7,
      "wind": 0.8,
-     "precip": 90,
+     "precip": 96,
      "code": 80,
      "pm25": 7.8,
      "aqi": 66
@@ -5926,7 +5926,7 @@
      "temp": 20.8,
      "apparent": 24.4,
      "wind": 0.8,
-     "precip": 96,
+     "precip": 98,
      "code": 80,
      "pm25": 7.4,
      "aqi": 66
@@ -5953,7 +5953,7 @@
      "temp": 20.3,
      "apparent": 23.6,
      "wind": 1.2,
-     "precip": 98,
+     "precip": 100,
      "code": 81,
      "pm25": 11.8,
      "aqi": 66
@@ -5962,7 +5962,7 @@
      "temp": 19.0,
      "apparent": 21.6,
      "wind": 1.1,
-     "precip": 13,
+     "precip": 28,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -5971,7 +5971,7 @@
      "temp": 19.9,
      "apparent": 22.8,
      "wind": 1.1,
-     "precip": 14,
+     "precip": 31,
      "code": 45,
      "pm25": null,
      "aqi": null
@@ -5980,7 +5980,7 @@
      "temp": 21.2,
      "apparent": 24.4,
      "wind": 0.8,
-     "precip": 31,
+     "precip": 45,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -5989,7 +5989,7 @@
      "temp": 22.7,
      "apparent": 26.1,
      "wind": 0.4,
-     "precip": 57,
+     "precip": 65,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -5998,7 +5998,7 @@
      "temp": 23.5,
      "apparent": 27.5,
      "wind": 0.4,
-     "precip": 78,
+     "precip": 82,
      "code": 51,
      "pm25": null,
      "aqi": null
@@ -6007,7 +6007,7 @@
      "temp": 23.1,
      "apparent": 27.6,
      "wind": 0.2,
-     "precip": 89,
+     "precip": 91,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -6016,7 +6016,7 @@
      "temp": 22.0,
      "apparent": 26.2,
      "wind": 0.5,
-     "precip": 94,
+     "precip": 97,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -6025,7 +6025,7 @@
      "temp": 21.1,
      "apparent": 24.9,
      "wind": 0.8,
-     "precip": 98,
+     "precip": 100,
      "code": 80,
      "pm25": null,
      "aqi": null
@@ -6079,7 +6079,7 @@
      "temp": 5.0,
      "apparent": -2.6,
      "wind": 9.8,
-     "precip": 43,
+     "precip": 25,
      "code": 3,
      "pm25": 10.6,
      "aqi": 36
@@ -6088,7 +6088,7 @@
      "temp": 5.4,
      "apparent": -2.1,
      "wind": 9.6,
-     "precip": 39,
+     "precip": 27,
      "code": 3,
      "pm25": 10.5,
      "aqi": 37
@@ -6097,7 +6097,7 @@
      "temp": 5.8,
      "apparent": -1.7,
      "wind": 9.7,
-     "precip": 36,
+     "precip": 27,
      "code": 3,
      "pm25": 11.1,
      "aqi": 38
@@ -6106,7 +6106,7 @@
      "temp": 6.3,
      "apparent": -1.4,
      "wind": 10.1,
-     "precip": 33,
+     "precip": 27,
      "code": 3,
      "pm25": 11.5,
      "aqi": 39
@@ -6115,7 +6115,7 @@
      "temp": 6.6,
      "apparent": -1.3,
      "wind": 10.4,
-     "precip": 31,
+     "precip": 25,
      "code": 2,
      "pm25": 11.8,
      "aqi": 40
@@ -6124,7 +6124,7 @@
      "temp": 6.7,
      "apparent": -1.3,
      "wind": 10.5,
-     "precip": 29,
+     "precip": 21,
      "code": 3,
      "pm25": 12.1,
      "aqi": 41
@@ -6133,7 +6133,7 @@
      "temp": 6.7,
      "apparent": -1.4,
      "wind": 10.7,
-     "precip": 28,
+     "precip": 15,
      "code": 3,
      "pm25": 12.7,
      "aqi": 43
@@ -6142,7 +6142,7 @@
      "temp": 6.6,
      "apparent": -1.6,
      "wind": 10.9,
-     "precip": 27,
+     "precip": 12,
      "code": 3,
      "pm25": 14.0,
      "aqi": 45
@@ -6151,7 +6151,7 @@
      "temp": 6.6,
      "apparent": -1.6,
      "wind": 10.8,
-     "precip": 26,
+     "precip": 13,
      "code": 3,
      "pm25": 15.0,
      "aqi": 47
@@ -6160,7 +6160,7 @@
      "temp": 6.6,
      "apparent": -1.6,
      "wind": 10.8,
-     "precip": 24,
+     "precip": 17,
      "code": 2,
      "pm25": 15.8,
      "aqi": 49
@@ -6169,7 +6169,7 @@
      "temp": 6.5,
      "apparent": -1.6,
      "wind": 10.8,
-     "precip": 24,
+     "precip": 20,
      "code": 2,
      "pm25": 15.5,
      "aqi": 51
@@ -6178,7 +6178,7 @@
      "temp": 5.4,
      "apparent": -1.4,
      "wind": 8.2,
-     "precip": 25,
+     "precip": 30,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6187,7 +6187,7 @@
      "temp": 5.7,
      "apparent": -0.9,
      "wind": 7.9,
-     "precip": 25,
+     "precip": 33,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6196,7 +6196,7 @@
      "temp": 6.0,
      "apparent": -0.6,
      "wind": 7.7,
-     "precip": 23,
+     "precip": 32,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6205,7 +6205,7 @@
      "temp": 6.2,
      "apparent": -0.3,
      "wind": 7.6,
-     "precip": 21,
+     "precip": 29,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6214,7 +6214,7 @@
      "temp": 6.5,
      "apparent": -0.0,
      "wind": 7.6,
-     "precip": 18,
+     "precip": 27,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6223,7 +6223,7 @@
      "temp": 6.7,
      "apparent": 0.3,
      "wind": 7.6,
-     "precip": 14,
+     "precip": 26,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6232,7 +6232,7 @@
      "temp": 7.0,
      "apparent": 0.6,
      "wind": 7.5,
-     "precip": 10,
+     "precip": 25,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6241,7 +6241,7 @@
      "temp": 7.1,
      "apparent": 1.0,
      "wind": 7.3,
-     "precip": 8,
+     "precip": 24,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6250,7 +6250,7 @@
      "temp": 7.1,
      "apparent": 1.3,
      "wind": 6.7,
-     "precip": 12,
+     "precip": 23,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6259,7 +6259,7 @@
      "temp": 7.0,
      "apparent": 1.7,
      "wind": 6.0,
-     "precip": 19,
+     "precip": 23,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6268,7 +6268,7 @@
      "temp": 6.9,
      "apparent": 2.0,
      "wind": 5.4,
-     "precip": 24,
+     "precip": 22,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6421,7 +6421,7 @@
      "temp": -0.3,
      "apparent": -4.8,
      "wind": 1.5,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -6430,7 +6430,7 @@
      "temp": 1.4,
      "apparent": -3.0,
      "wind": 1.5,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -6439,7 +6439,7 @@
      "temp": 2.2,
      "apparent": -2.0,
      "wind": 1.2,
-     "precip": 4,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -6448,7 +6448,7 @@
      "temp": 2.5,
      "apparent": -1.4,
      "wind": 0.8,
-     "precip": 6,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -6457,7 +6457,7 @@
      "temp": 2.3,
      "apparent": -1.5,
      "wind": 0.7,
-     "precip": 8,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -6466,7 +6466,7 @@
      "temp": 1.6,
      "apparent": -2.0,
      "wind": 0.6,
-     "precip": 11,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -6475,7 +6475,7 @@
      "temp": 0.5,
      "apparent": -3.0,
      "wind": 0.5,
-     "precip": 14,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -6484,7 +6484,7 @@
      "temp": -0.2,
      "apparent": -3.9,
      "wind": 0.8,
-     "precip": 16,
+     "precip": 0,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6511,7 +6511,7 @@
      "temp": 1.2,
      "apparent": -4.6,
      "wind": 6.2,
-     "precip": 30,
+     "precip": 40,
      "code": 71,
      "pm25": 16.7,
      "aqi": 39
@@ -6520,7 +6520,7 @@
      "temp": 1.0,
      "apparent": -4.3,
      "wind": 5.6,
-     "precip": 31,
+     "precip": 47,
      "code": 71,
      "pm25": 17.2,
      "aqi": 42
@@ -6529,7 +6529,7 @@
      "temp": 1.6,
      "apparent": -3.8,
      "wind": 5.8,
-     "precip": 32,
+     "precip": 47,
      "code": 85,
      "pm25": 17.3,
      "aqi": 44
@@ -6538,7 +6538,7 @@
      "temp": 2.5,
      "apparent": -3.3,
      "wind": 6.4,
-     "precip": 32,
+     "precip": 44,
      "code": 85,
      "pm25": 17.5,
      "aqi": 48
@@ -6547,7 +6547,7 @@
      "temp": 3.1,
      "apparent": -3.1,
      "wind": 7.0,
-     "precip": 33,
+     "precip": 43,
      "code": 85,
      "pm25": 17.8,
      "aqi": 50
@@ -6556,7 +6556,7 @@
      "temp": 2.8,
      "apparent": -3.4,
      "wind": 7.2,
-     "precip": 33,
+     "precip": 47,
      "code": 71,
      "pm25": 17.8,
      "aqi": 51
@@ -6565,7 +6565,7 @@
      "temp": 2.2,
      "apparent": -4.1,
      "wind": 7.5,
-     "precip": 34,
+     "precip": 52,
      "code": 71,
      "pm25": 15.6,
      "aqi": 53
@@ -6574,7 +6574,7 @@
      "temp": 1.6,
      "apparent": -4.7,
      "wind": 7.6,
-     "precip": 35,
+     "precip": 57,
      "code": 71,
      "pm25": 11.1,
      "aqi": 54
@@ -6583,7 +6583,7 @@
      "temp": 1.4,
      "apparent": -5.1,
      "wind": 7.8,
-     "precip": 39,
+     "precip": 60,
      "code": 85,
      "pm25": 7.4,
      "aqi": 54
@@ -6592,7 +6592,7 @@
      "temp": 1.4,
      "apparent": -5.4,
      "wind": 8.0,
-     "precip": 43,
+     "precip": 62,
      "code": 85,
      "pm25": 5.5,
      "aqi": 54
@@ -6601,7 +6601,7 @@
      "temp": 1.3,
      "apparent": -5.5,
      "wind": 8.0,
-     "precip": 47,
+     "precip": 61,
      "code": 85,
      "pm25": 4.9,
      "aqi": 54
@@ -6610,7 +6610,7 @@
      "temp": -3.1,
      "apparent": -7.6,
      "wind": 2.8,
-     "precip": 32,
+     "precip": 37,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6628,7 +6628,7 @@
      "temp": -2.1,
      "apparent": -6.5,
      "wind": 2.5,
-     "precip": 24,
+     "precip": 23,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6637,7 +6637,7 @@
      "temp": -1.4,
      "apparent": -5.8,
      "wind": 2.6,
-     "precip": 17,
+     "precip": 18,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6646,7 +6646,7 @@
      "temp": -0.6,
      "apparent": -5.0,
      "wind": 2.7,
-     "precip": 12,
+     "precip": 14,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6655,7 +6655,7 @@
      "temp": 0.6,
      "apparent": -3.6,
      "wind": 2.5,
-     "precip": 10,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6664,7 +6664,7 @@
      "temp": 1.9,
      "apparent": -2.1,
      "wind": 2.5,
-     "precip": 9,
+     "precip": 11,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6673,7 +6673,7 @@
      "temp": 2.9,
      "apparent": -1.0,
      "wind": 2.8,
-     "precip": 8,
+     "precip": 10,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6682,7 +6682,7 @@
      "temp": 3.6,
      "apparent": -0.5,
      "wind": 3.3,
-     "precip": 7,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6691,7 +6691,7 @@
      "temp": 4.1,
      "apparent": -0.6,
      "wind": 4.2,
-     "precip": 5,
+     "precip": 7,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6700,7 +6700,7 @@
      "temp": 4.5,
      "apparent": -0.7,
      "wind": 5.2,
-     "precip": 4,
+     "precip": 6,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6826,7 +6826,7 @@
      "temp": -10.3,
      "apparent": -14.5,
      "wind": 1.0,
-     "precip": 3,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -6835,7 +6835,7 @@
      "temp": -9.1,
      "apparent": -13.2,
      "wind": 0.8,
-     "precip": 4,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -6844,7 +6844,7 @@
      "temp": -6.9,
      "apparent": -11.0,
      "wind": 0.8,
-     "precip": 5,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -6853,7 +6853,7 @@
      "temp": -4.1,
      "apparent": -8.3,
      "wind": 1.0,
-     "precip": 6,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -6862,7 +6862,7 @@
      "temp": -2.0,
      "apparent": -6.3,
      "wind": 1.4,
-     "precip": 8,
+     "precip": 0,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6871,7 +6871,7 @@
      "temp": -0.9,
      "apparent": -5.5,
      "wind": 1.9,
-     "precip": 12,
+     "precip": 1,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6880,7 +6880,7 @@
      "temp": -0.4,
      "apparent": -5.3,
      "wind": 2.6,
-     "precip": 17,
+     "precip": 4,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6889,7 +6889,7 @@
      "temp": -0.3,
      "apparent": -5.2,
      "wind": 3.0,
-     "precip": 20,
+     "precip": 6,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6898,7 +6898,7 @@
      "temp": -0.4,
      "apparent": -5.1,
      "wind": 2.9,
-     "precip": 18,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -6907,7 +6907,7 @@
      "temp": -0.9,
      "apparent": -5.3,
      "wind": 2.7,
-     "precip": 14,
+     "precip": 12,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -6916,7 +6916,7 @@
      "temp": -1.2,
      "apparent": -5.4,
      "wind": 2.6,
-     "precip": 10,
+     "precip": 14,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -7060,7 +7060,7 @@
      "temp": -3.3,
      "apparent": -9.0,
      "wind": 3.5,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7069,7 +7069,7 @@
      "temp": -1.2,
      "apparent": -6.8,
      "wind": 3.4,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7078,7 +7078,7 @@
      "temp": 0.5,
      "apparent": -5.0,
      "wind": 3.3,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7087,7 +7087,7 @@
      "temp": 1.5,
      "apparent": -4.0,
      "wind": 3.6,
-     "precip": 1,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -7114,7 +7114,7 @@
      "temp": 1.8,
      "apparent": -3.2,
      "wind": 3.1,
-     "precip": 2,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -7123,7 +7123,7 @@
      "temp": 0.7,
      "apparent": -3.6,
      "wind": 2.0,
-     "precip": 4,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -7132,7 +7132,7 @@
      "temp": -0.0,
      "apparent": -4.1,
      "wind": 1.8,
-     "precip": 6,
+     "precip": 0,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7177,7 +7177,7 @@
      "temp": -6.8,
      "apparent": -10.3,
      "wind": 0.2,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": 45.3,
      "aqi": 77
@@ -7186,7 +7186,7 @@
      "temp": -4.9,
      "apparent": -8.9,
      "wind": 1.0,
-     "precip": 3,
+     "precip": 0,
      "code": 0,
      "pm25": 27.7,
      "aqi": 80
@@ -7195,7 +7195,7 @@
      "temp": -3.4,
      "apparent": -7.9,
      "wind": 1.8,
-     "precip": 4,
+     "precip": 0,
      "code": 1,
      "pm25": 15.9,
      "aqi": 81
@@ -7204,7 +7204,7 @@
      "temp": -2.6,
      "apparent": -7.7,
      "wind": 2.9,
-     "precip": 4,
+     "precip": 2,
      "code": 1,
      "pm25": 11.9,
      "aqi": 82
@@ -7213,7 +7213,7 @@
      "temp": -2.3,
      "apparent": -7.9,
      "wind": 4.2,
-     "precip": 4,
+     "precip": 5,
      "code": 2,
      "pm25": 9.6,
      "aqi": 82
@@ -7222,7 +7222,7 @@
      "temp": -2.4,
      "apparent": -8.4,
      "wind": 4.9,
-     "precip": 4,
+     "precip": 6,
      "code": 2,
      "pm25": 7.9,
      "aqi": 83
@@ -7231,7 +7231,7 @@
      "temp": -3.2,
      "apparent": -9.1,
      "wind": 4.8,
-     "precip": 3,
+     "precip": 5,
      "code": 1,
      "pm25": 6.4,
      "aqi": 83
@@ -7240,7 +7240,7 @@
      "temp": -4.5,
      "apparent": -10.2,
      "wind": 4.3,
-     "precip": 1,
+     "precip": 2,
      "code": 1,
      "pm25": 6.1,
      "aqi": 83
@@ -7258,7 +7258,7 @@
      "temp": -10.8,
      "apparent": -15.3,
      "wind": 1.7,
-     "precip": 3,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7267,7 +7267,7 @@
      "temp": -9.9,
      "apparent": -14.7,
      "wind": 2.3,
-     "precip": 4,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7276,7 +7276,7 @@
      "temp": -8.0,
      "apparent": -12.9,
      "wind": 2.3,
-     "precip": 5,
+     "precip": 2,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -7285,7 +7285,7 @@
      "temp": -5.6,
      "apparent": -10.2,
      "wind": 1.8,
-     "precip": 6,
+     "precip": 5,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -7303,7 +7303,7 @@
      "temp": -2.3,
      "apparent": -6.4,
      "wind": 1.3,
-     "precip": 11,
+     "precip": 10,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -7312,7 +7312,7 @@
      "temp": -1.3,
      "apparent": -5.9,
      "wind": 2.6,
-     "precip": 14,
+     "precip": 11,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7321,7 +7321,7 @@
      "temp": -0.7,
      "apparent": -5.5,
      "wind": 3.5,
-     "precip": 18,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7330,7 +7330,7 @@
      "temp": -0.5,
      "apparent": -5.2,
      "wind": 3.6,
-     "precip": 22,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7339,7 +7339,7 @@
      "temp": -0.7,
      "apparent": -5.1,
      "wind": 3.3,
-     "precip": 27,
+     "precip": 12,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7348,7 +7348,7 @@
      "temp": -0.8,
      "apparent": -5.0,
      "wind": 2.9,
-     "precip": 29,
+     "precip": 12,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -7375,7 +7375,7 @@
      "temp": -7.3,
      "apparent": -11.6,
      "wind": 1.4,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": 43.2,
      "aqi": 65
@@ -7393,7 +7393,7 @@
      "temp": -5.7,
      "apparent": -10.2,
      "wind": 1.8,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": 32.4,
      "aqi": 70
@@ -7402,7 +7402,7 @@
      "temp": -3.9,
      "apparent": -8.7,
      "wind": 2.5,
-     "precip": 3,
+     "precip": 0,
      "code": 0,
      "pm25": 21.5,
      "aqi": 72
@@ -7411,7 +7411,7 @@
      "temp": -2.6,
      "apparent": -7.8,
      "wind": 3.3,
-     "precip": 4,
+     "precip": 0,
      "code": 0,
      "pm25": 18.5,
      "aqi": 73
@@ -7420,7 +7420,7 @@
      "temp": -2.0,
      "apparent": -7.8,
      "wind": 4.3,
-     "precip": 4,
+     "precip": 3,
      "code": 0,
      "pm25": 16.3,
      "aqi": 74
@@ -7429,7 +7429,7 @@
      "temp": -2.0,
      "apparent": -8.3,
      "wind": 5.5,
-     "precip": 4,
+     "precip": 6,
      "code": 0,
      "pm25": 12.6,
      "aqi": 74
@@ -7438,7 +7438,7 @@
      "temp": -2.3,
      "apparent": -8.9,
      "wind": 6.2,
-     "precip": 4,
+     "precip": 8,
      "code": 0,
      "pm25": 9.9,
      "aqi": 75
@@ -7447,7 +7447,7 @@
      "temp": -3.1,
      "apparent": -9.5,
      "wind": 5.8,
-     "precip": 3,
+     "precip": 6,
      "code": 0,
      "pm25": 8.8,
      "aqi": 75
@@ -7456,7 +7456,7 @@
      "temp": -4.2,
      "apparent": -10.2,
      "wind": 4.9,
-     "precip": 1,
+     "precip": 3,
      "code": 0,
      "pm25": 8.5,
      "aqi": 75
@@ -7474,7 +7474,7 @@
      "temp": -10.0,
      "apparent": -14.2,
      "wind": 0.9,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7483,7 +7483,7 @@
      "temp": -8.9,
      "apparent": -13.2,
      "wind": 1.0,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7492,7 +7492,7 @@
      "temp": -6.6,
      "apparent": -10.8,
      "wind": 0.9,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7519,7 +7519,7 @@
      "temp": -0.9,
      "apparent": -5.4,
      "wind": 2.0,
-     "precip": 2,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -7528,7 +7528,7 @@
      "temp": -1.0,
      "apparent": -6.0,
      "wind": 3.2,
-     "precip": 5,
+     "precip": 1,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -7537,7 +7537,7 @@
      "temp": -1.2,
      "apparent": -6.5,
      "wind": 4.0,
-     "precip": 10,
+     "precip": 2,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -7546,7 +7546,7 @@
      "temp": -1.4,
      "apparent": -6.6,
      "wind": 4.2,
-     "precip": 18,
+     "precip": 4,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7555,7 +7555,7 @@
      "temp": -1.7,
      "apparent": -6.7,
      "wind": 4.0,
-     "precip": 26,
+     "precip": 6,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7564,7 +7564,7 @@
      "temp": -2.0,
      "apparent": -6.7,
      "wind": 3.7,
-     "precip": 31,
+     "precip": 8,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7591,7 +7591,7 @@
      "temp": -7.5,
      "apparent": -11.7,
      "wind": 1.4,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": 43.2,
      "aqi": 65
@@ -7609,7 +7609,7 @@
      "temp": -5.8,
      "apparent": -10.4,
      "wind": 1.8,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": 32.4,
      "aqi": 70
@@ -7618,7 +7618,7 @@
      "temp": -4.0,
      "apparent": -8.9,
      "wind": 2.5,
-     "precip": 3,
+     "precip": 0,
      "code": 0,
      "pm25": 21.5,
      "aqi": 72
@@ -7627,7 +7627,7 @@
      "temp": -2.7,
      "apparent": -8.0,
      "wind": 3.3,
-     "precip": 4,
+     "precip": 0,
      "code": 0,
      "pm25": 18.5,
      "aqi": 73
@@ -7636,7 +7636,7 @@
      "temp": -2.2,
      "apparent": -8.0,
      "wind": 4.3,
-     "precip": 4,
+     "precip": 3,
      "code": 0,
      "pm25": 16.3,
      "aqi": 74
@@ -7645,7 +7645,7 @@
      "temp": -2.1,
      "apparent": -8.5,
      "wind": 5.5,
-     "precip": 4,
+     "precip": 6,
      "code": 0,
      "pm25": 12.6,
      "aqi": 74
@@ -7654,7 +7654,7 @@
      "temp": -2.4,
      "apparent": -9.1,
      "wind": 6.2,
-     "precip": 4,
+     "precip": 8,
      "code": 0,
      "pm25": 9.9,
      "aqi": 75
@@ -7663,7 +7663,7 @@
      "temp": -3.2,
      "apparent": -9.7,
      "wind": 5.8,
-     "precip": 3,
+     "precip": 6,
      "code": 0,
      "pm25": 8.8,
      "aqi": 75
@@ -7672,7 +7672,7 @@
      "temp": -4.4,
      "apparent": -10.4,
      "wind": 4.9,
-     "precip": 1,
+     "precip": 3,
      "code": 0,
      "pm25": 8.5,
      "aqi": 75
@@ -7690,7 +7690,7 @@
      "temp": -10.2,
      "apparent": -14.4,
      "wind": 0.9,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7699,7 +7699,7 @@
      "temp": -9.1,
      "apparent": -13.3,
      "wind": 1.0,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7708,7 +7708,7 @@
      "temp": -6.8,
      "apparent": -11.0,
      "wind": 0.9,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7735,7 +7735,7 @@
      "temp": -1.1,
      "apparent": -5.6,
      "wind": 2.0,
-     "precip": 2,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -7744,7 +7744,7 @@
      "temp": -1.1,
      "apparent": -6.1,
      "wind": 3.2,
-     "precip": 5,
+     "precip": 1,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -7753,7 +7753,7 @@
      "temp": -1.3,
      "apparent": -6.6,
      "wind": 4.0,
-     "precip": 10,
+     "precip": 2,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -7762,7 +7762,7 @@
      "temp": -1.5,
      "apparent": -6.7,
      "wind": 4.2,
-     "precip": 18,
+     "precip": 4,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7771,7 +7771,7 @@
      "temp": -1.9,
      "apparent": -6.9,
      "wind": 4.0,
-     "precip": 26,
+     "precip": 6,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7780,7 +7780,7 @@
      "temp": -2.1,
      "apparent": -6.9,
      "wind": 3.7,
-     "precip": 31,
+     "precip": 8,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7807,7 +7807,7 @@
      "temp": -7.4,
      "apparent": -11.5,
      "wind": 1.2,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 54.0,
      "aqi": 70
@@ -7816,7 +7816,7 @@
      "temp": -6.7,
      "apparent": -10.9,
      "wind": 1.4,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 54.5,
      "aqi": 73
@@ -7843,7 +7843,7 @@
      "temp": -2.8,
      "apparent": -7.7,
      "wind": 2.6,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": 19.9,
      "aqi": 81
@@ -7852,7 +7852,7 @@
      "temp": -2.1,
      "apparent": -7.5,
      "wind": 3.5,
-     "precip": 2,
+     "precip": 1,
      "code": 0,
      "pm25": 15.3,
      "aqi": 81
@@ -7861,7 +7861,7 @@
      "temp": -1.7,
      "apparent": -7.5,
      "wind": 4.4,
-     "precip": 2,
+     "precip": 1,
      "code": 0,
      "pm25": 12.0,
      "aqi": 82
@@ -7879,7 +7879,7 @@
      "temp": -2.4,
      "apparent": -8.5,
      "wind": 5.0,
-     "precip": 1,
+     "precip": 2,
      "code": 0,
      "pm25": 8.3,
      "aqi": 83
@@ -7906,7 +7906,7 @@
      "temp": -9.5,
      "apparent": -13.4,
      "wind": 0.4,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7915,7 +7915,7 @@
      "temp": -8.5,
      "apparent": -12.6,
      "wind": 0.8,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -7924,7 +7924,7 @@
      "temp": -6.5,
      "apparent": -10.7,
      "wind": 0.9,
-     "precip": 4,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -7933,7 +7933,7 @@
      "temp": -4.0,
      "apparent": -8.1,
      "wind": 0.9,
-     "precip": 7,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -7942,7 +7942,7 @@
      "temp": -2.0,
      "apparent": -6.0,
      "wind": 0.8,
-     "precip": 10,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -7951,7 +7951,7 @@
      "temp": -0.9,
      "apparent": -5.1,
      "wind": 1.4,
-     "precip": 11,
+     "precip": 2,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -7960,7 +7960,7 @@
      "temp": -0.2,
      "apparent": -5.0,
      "wind": 2.7,
-     "precip": 12,
+     "precip": 5,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7969,7 +7969,7 @@
      "temp": 0.1,
      "apparent": -5.0,
      "wind": 3.8,
-     "precip": 14,
+     "precip": 8,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7978,7 +7978,7 @@
      "temp": 0.1,
      "apparent": -5.0,
      "wind": 4.0,
-     "precip": 18,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7987,7 +7987,7 @@
      "temp": -0.2,
      "apparent": -5.1,
      "wind": 4.0,
-     "precip": 24,
+     "precip": 9,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -7996,7 +7996,7 @@
      "temp": -0.4,
      "apparent": -5.1,
      "wind": 3.6,
-     "precip": 27,
+     "precip": 10,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8167,7 +8167,7 @@
      "temp": 0.5,
      "apparent": -4.0,
      "wind": 1.6,
-     "precip": 1,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -8176,7 +8176,7 @@
      "temp": 1.0,
      "apparent": -3.2,
      "wind": 1.4,
-     "precip": 2,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -8185,7 +8185,7 @@
      "temp": 1.2,
      "apparent": -3.0,
      "wind": 1.4,
-     "precip": 2,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -8194,7 +8194,7 @@
      "temp": 0.8,
      "apparent": -3.1,
      "wind": 1.2,
-     "precip": 1,
+     "precip": 0,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8239,7 +8239,7 @@
      "temp": -8.6,
      "apparent": -12.8,
      "wind": 1.4,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": 43.2,
      "aqi": 65
@@ -8257,7 +8257,7 @@
      "temp": -6.7,
      "apparent": -11.3,
      "wind": 1.9,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": 32.4,
      "aqi": 70
@@ -8266,7 +8266,7 @@
      "temp": -4.9,
      "apparent": -9.9,
      "wind": 2.7,
-     "precip": 3,
+     "precip": 0,
      "code": 0,
      "pm25": 21.5,
      "aqi": 72
@@ -8275,7 +8275,7 @@
      "temp": -3.5,
      "apparent": -9.0,
      "wind": 3.6,
-     "precip": 4,
+     "precip": 0,
      "code": 0,
      "pm25": 18.5,
      "aqi": 73
@@ -8284,7 +8284,7 @@
      "temp": -2.9,
      "apparent": -8.9,
      "wind": 4.5,
-     "precip": 4,
+     "precip": 3,
      "code": 0,
      "pm25": 16.3,
      "aqi": 74
@@ -8293,7 +8293,7 @@
      "temp": -2.8,
      "apparent": -9.2,
      "wind": 5.5,
-     "precip": 4,
+     "precip": 6,
      "code": 0,
      "pm25": 12.6,
      "aqi": 74
@@ -8302,7 +8302,7 @@
      "temp": -3.0,
      "apparent": -9.7,
      "wind": 5.9,
-     "precip": 4,
+     "precip": 8,
      "code": 0,
      "pm25": 9.9,
      "aqi": 75
@@ -8311,7 +8311,7 @@
      "temp": -3.9,
      "apparent": -10.3,
      "wind": 5.6,
-     "precip": 3,
+     "precip": 6,
      "code": 0,
      "pm25": 8.8,
      "aqi": 75
@@ -8320,7 +8320,7 @@
      "temp": -5.1,
      "apparent": -11.2,
      "wind": 4.9,
-     "precip": 1,
+     "precip": 3,
      "code": 0,
      "pm25": 8.5,
      "aqi": 75
@@ -8338,7 +8338,7 @@
      "temp": -11.3,
      "apparent": -15.5,
      "wind": 0.8,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -8347,7 +8347,7 @@
      "temp": -10.2,
      "apparent": -14.5,
      "wind": 0.9,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -8356,7 +8356,7 @@
      "temp": -7.8,
      "apparent": -12.1,
      "wind": 1.0,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -8383,7 +8383,7 @@
      "temp": -1.7,
      "apparent": -6.2,
      "wind": 1.7,
-     "precip": 2,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -8392,7 +8392,7 @@
      "temp": -1.6,
      "apparent": -6.6,
      "wind": 3.0,
-     "precip": 5,
+     "precip": 1,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -8401,7 +8401,7 @@
      "temp": -1.7,
      "apparent": -7.1,
      "wind": 4.0,
-     "precip": 10,
+     "precip": 2,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -8410,7 +8410,7 @@
      "temp": -2.1,
      "apparent": -7.4,
      "wind": 4.2,
-     "precip": 18,
+     "precip": 4,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8419,7 +8419,7 @@
      "temp": -2.7,
      "apparent": -7.8,
      "wind": 4.0,
-     "precip": 26,
+     "precip": 6,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8428,7 +8428,7 @@
      "temp": -3.1,
      "apparent": -8.0,
      "wind": 3.8,
-     "precip": 31,
+     "precip": 8,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8500,7 +8500,7 @@
      "temp": -6.1,
      "apparent": -13.7,
      "wind": 7.7,
-     "precip": 1,
+     "precip": 0,
      "code": 1,
      "pm25": 12.7,
      "aqi": 43
@@ -8509,7 +8509,7 @@
      "temp": -5.9,
      "apparent": -13.6,
      "wind": 7.7,
-     "precip": 3,
+     "precip": 0,
      "code": 1,
      "pm25": 12.8,
      "aqi": 44
@@ -8518,7 +8518,7 @@
      "temp": -6.2,
      "apparent": -13.8,
      "wind": 7.5,
-     "precip": 4,
+     "precip": 0,
      "code": 0,
      "pm25": 12.4,
      "aqi": 46
@@ -8527,7 +8527,7 @@
      "temp": -7.0,
      "apparent": -14.3,
      "wind": 7.2,
-     "precip": 5,
+     "precip": 1,
      "code": 0,
      "pm25": 11.4,
      "aqi": 47
@@ -8536,7 +8536,7 @@
      "temp": -8.1,
      "apparent": -15.1,
      "wind": 6.5,
-     "precip": 6,
+     "precip": 2,
      "code": 0,
      "pm25": 10.0,
      "aqi": 48
@@ -8545,7 +8545,7 @@
      "temp": -9.2,
      "apparent": -16.0,
      "wind": 6.1,
-     "precip": 6,
+     "precip": 2,
      "code": 0,
      "pm25": 9.1,
      "aqi": 49
@@ -8554,7 +8554,7 @@
      "temp": -14.3,
      "apparent": -18.9,
      "wind": 1.6,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -8563,7 +8563,7 @@
      "temp": -13.1,
      "apparent": -17.8,
      "wind": 1.6,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -8572,7 +8572,7 @@
      "temp": -11.2,
      "apparent": -16.0,
      "wind": 1.8,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -8581,7 +8581,7 @@
      "temp": -8.9,
      "apparent": -14.0,
      "wind": 2.4,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -8590,7 +8590,7 @@
      "temp": -7.0,
      "apparent": -12.4,
      "wind": 3.2,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -8599,7 +8599,7 @@
      "temp": -5.6,
      "apparent": -11.4,
      "wind": 4.2,
-     "precip": 2,
+     "precip": 1,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -8608,7 +8608,7 @@
      "temp": -4.5,
      "apparent": -10.9,
      "wind": 5.2,
-     "precip": 3,
+     "precip": 1,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -8617,7 +8617,7 @@
      "temp": -4.1,
      "apparent": -10.7,
      "wind": 5.9,
-     "precip": 4,
+     "precip": 2,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8626,7 +8626,7 @@
      "temp": -4.7,
      "apparent": -11.1,
      "wind": 5.8,
-     "precip": 8,
+     "precip": 2,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8635,7 +8635,7 @@
      "temp": -5.9,
      "apparent": -12.0,
      "wind": 5.3,
-     "precip": 12,
+     "precip": 3,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8644,7 +8644,7 @@
      "temp": -6.8,
      "apparent": -12.5,
      "wind": 4.9,
-     "precip": 16,
+     "precip": 4,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8671,7 +8671,7 @@
      "temp": -7.5,
      "apparent": -11.1,
      "wind": 0.5,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": 54.0,
      "aqi": 70
@@ -8725,7 +8725,7 @@
      "temp": -1.7,
      "apparent": -7.4,
      "wind": 4.3,
-     "precip": 1,
+     "precip": 2,
      "code": 0,
      "pm25": 12.0,
      "aqi": 82
@@ -8734,7 +8734,7 @@
      "temp": -1.7,
      "apparent": -7.8,
      "wind": 4.9,
-     "precip": 0,
+     "precip": 2,
      "code": 0,
      "pm25": 9.8,
      "aqi": 82
@@ -8743,7 +8743,7 @@
      "temp": -2.4,
      "apparent": -8.4,
      "wind": 4.8,
-     "precip": 0,
+     "precip": 1,
      "code": 0,
      "pm25": 8.3,
      "aqi": 83
@@ -8752,7 +8752,7 @@
      "temp": -3.5,
      "apparent": -9.3,
      "wind": 4.4,
-     "precip": 0,
+     "precip": 1,
      "code": 0,
      "pm25": 7.7,
      "aqi": 83
@@ -8770,7 +8770,7 @@
      "temp": -9.7,
      "apparent": -13.8,
      "wind": 0.8,
-     "precip": 1,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -8779,7 +8779,7 @@
      "temp": -8.8,
      "apparent": -13.0,
      "wind": 1.3,
-     "precip": 2,
+     "precip": 0,
      "code": 0,
      "pm25": null,
      "aqi": null
@@ -8788,7 +8788,7 @@
      "temp": -6.9,
      "apparent": -11.1,
      "wind": 1.2,
-     "precip": 2,
+     "precip": 0,
      "code": 1,
      "pm25": null,
      "aqi": null
@@ -8797,7 +8797,7 @@
      "temp": -4.4,
      "apparent": -8.5,
      "wind": 0.7,
-     "precip": 3,
+     "precip": 0,
      "code": 2,
      "pm25": null,
      "aqi": null
@@ -8806,7 +8806,7 @@
      "temp": -2.4,
      "apparent": -6.4,
      "wind": 0.7,
-     "precip": 4,
+     "precip": 0,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8815,7 +8815,7 @@
      "temp": -1.1,
      "apparent": -5.4,
      "wind": 1.6,
-     "precip": 6,
+     "precip": 1,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8824,7 +8824,7 @@
      "temp": -0.2,
      "apparent": -5.0,
      "wind": 2.9,
-     "precip": 9,
+     "precip": 3,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8833,7 +8833,7 @@
      "temp": 0.3,
      "apparent": -4.7,
      "wind": 3.7,
-     "precip": 12,
+     "precip": 4,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8842,7 +8842,7 @@
      "temp": 0.1,
      "apparent": -4.7,
      "wind": 3.6,
-     "precip": 15,
+     "precip": 4,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8851,7 +8851,7 @@
      "temp": -0.4,
      "apparent": -4.9,
      "wind": 3.3,
-     "precip": 17,
+     "precip": 3,
      "code": 3,
      "pm25": null,
      "aqi": null
@@ -8860,7 +8860,7 @@
      "temp": -0.8,
      "apparent": -5.1,
      "wind": 3.0,
-     "precip": 18,
+     "precip": 4,
      "code": 3,
      "pm25": null,
      "aqi": null
