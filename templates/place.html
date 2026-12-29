@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+{% from "_macros.html" import controls with context %}
+{% block bodyclass %}page-place{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="위치">
+  <a href="{{ root }}">이번 주말</a><span> / </span>
+  {% for r in place.ranks %}<a href="{{ root }}c/{{ r.category }}/">{{ cat_by_key.get(r.category, {}).get('name', r.category) }}</a>{% if not loop.last %} · {% endif %}{% endfor %}<span> / </span><span aria-current="page">{{ place.name }}</span>
+</nav>
+
+<header class="place-head">
+  <p class="kicker">{{ place.rank_txt }} · GenRank.com {{ snap.week_start }} 주 측정</p>
+  <h1>{{ place.name }}</h1>
+  <p class="lede" id="place-lede">이번 주말 <span id="pd-when">{{ days[default_day].md }} {{ days[default_day].dow }} {{ slots[default_slot] }}시</span>, <span id="pd-who">아이와</span> <strong id="pd-lede-label">{{ default_label }}</strong>입니다.</p>
+</header>
+
+<section class="board place-board" aria-label="이 장소 날씨 판정">
+  {{ controls(days, 'home', default_day, root) }}
+  {% if place.no_weather %}
+  <p class="nodata">{% if not place.has_coords %}위치를 찾지 못해 날씨를 확인할 수 없음 — 이 장소는 좌표를 찾지 못해 날씨 판정을 하지 않습니다.{% else %}이 장소의 날씨 예보를 받지 못했습니다. 예보가 다시 들어오면 판정이 바뀝니다.{% endif %}</p>
+  {% endif %}
+  <div class="verdict-detail" id="pd-detail">
+    <div class="pd-gaugewrap">
+      <div class="gauge gauge-big" id="pdGauge">
+        <div class="g-track">
+          <div class="g-cold" id="pdCold" style="width: {{ default_thr_pct }}%"></div>
+          <div class="g-thr" id="pdThr" style="left: {{ default_thr_pct }}%"></div>
+          <span class="g-dot {{ 'pass' if default_ok is true else ('fail' if default_ok is false else 'unknown') }}" id="pdDot" style="left: {{ default_texts.dot_pct if default_texts.dot_pct is not none else 50 }}%"></span>
+        </div>
+        <div class="g-ticks" aria-hidden="true">
+          <span style="left:0%">−20</span><span style="left:20%">−10</span><span style="left:40%">0</span><span style="left:60%">10</span><span style="left:80%">20</span><span style="left:100%">30℃</span>
+        </div>
+        <div class="g-thrlabel" id="pdThrLabel" style="left: {{ default_thr_pct }}%">{{ default_thr_label }}</div>
+      </div>
+      <p class="pd-numbers" id="pd-numbers">체감 {{ default_texts.temp_txt }} · 바람 {{ default_texts.wind_txt }} · 강수 {{ default_texts.precip_txt }} · 미세먼지 {{ default_texts.pm_txt }} · 하늘 {{ default_texts.wx_txt }}</p>
+    </div>
+    <div class="pd-verdict">
+      <p class="pd-badge"><span class="badge {{ 'pass' if default_ok is true else ('fail' if default_ok is false else 'unknown') }}" id="pd-badge">{{ default_label }}</span></p>
+      <ul class="reasons" id="pd-reasons">
+        {% for reason in default_reasons %}<li>{{ reason }}</li>{% endfor %}
+        {% if default_ok is true %}<li class="ok">기준(체감·바람·강수·미세먼지) 안에 듭니다.</li>{% endif %}
+      </ul>
+      <p class="pmmiss" id="pd-pmmiss"{% if not default_texts.pm_txt.startswith('확인') %} hidden{% endif %}>미세먼지 예보가 없어 이 항목은 판정에서 뺐습니다.</p>
+      <p class="criteria"><span id="criteria-line">{{ criteria_default }}</span>. <a href="{{ root }}about/#criteria">기준표 보기</a></p>
+    </div>
+  </div>
+
+  <div class="actions" id="actions">
+    <button type="button" class="tap btn-primary" id="btn-ics">이날로 정하기 (.ics 저장)</button>
+    <button type="button" class="tap" id="btn-save" aria-pressed="false">내가 정한 곳에 저장</button>
+    <button type="button" class="tap" id="btn-copy">가족에게 보내기 (문장 복사)</button>
+    <a class="tap btn-ghost" href="weather.ics" id="link-ics" download>기본 설정 .ics 파일</a>
+    <a class="tap btn-ghost" id="link-kakao" href="https://map.kakao.com/link/search/{{ place.name | urlencode }}" rel="noopener" target="_blank">카카오맵 길찾기</a>
+    <a class="tap btn-ghost" id="link-naver" href="https://map.naver.com/p/search/{{ place.name | urlencode }}" rel="noopener" target="_blank">네이버지도 길찾기</a>
+    <p class="action-status" id="action-status" role="status"></p>
+  </div>
+
+  <h2 class="h2">시간별 날씨와 판정</h2>
+  {% for t in tables %}
+  <div class="daytable">
+    <h3 class="h3">{{ t.day.label }} <span class="h3-sub">GenRank.com {{ snap.week_start }} 주 기준</span></h3>
+    <table class="hours">
+      <thead>
+        <tr><th scope="col">시각</th><th scope="col">체감</th><th scope="col">바람</th><th scope="col">강수</th><th scope="col">미세먼지</th><th scope="col">하늘</th><th scope="col">혼자</th><th scope="col">아이와</th><th scope="col">어르신과</th></tr>
+      </thead>
+      <tbody>
+        {% for r in t.rows %}
+        <tr>
+          <th scope="row">{{ r.hour }}시</th>
+          <td class="h-temp" data-label="체감"><span class="n">{{ r.temp_txt }}</span></td>
+          <td class="h-wind" data-label="바람"><span class="n">{{ r.wind_txt }}</span></td>
+          <td class="h-precip" data-label="강수"><span class="n">{{ r.precip_txt }}</span></td>
+          <td class="h-pm" data-label="미세먼지"><span class="n">{{ r.pm_txt }}</span></td>
+          <td class="h-wx" data-label="하늘">{{ r.wx_txt }}</td>
+          {% for key in ['solo','child','elder'] %}
+          <td class="h-v{{ loop.index0 }}" data-label="{{ companions[loop.index0].label }}"><span class="badge sm {{ 'pass' if r.v[key].ok is true else ('fail' if r.v[key].ok is false else 'unknown') }}" title="{{ r.v[key].reasons | join(' · ') }}">{{ r.v[key].label }}</span></td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endfor %}
+  <p class="tablenote">표의 값은 표시된 시각 전후 1시간(±1시간) 창의 최솟값/최댓값입니다. 판정 배지에 마우스를 올리면 사유가 보입니다. 예보는 바뀔 수 있으니 가기 전에 <a href="https://www.weather.go.kr/" rel="noopener" target="_blank">기상청 날씨누리</a>와 <a href="https://www.airkorea.or.kr/" rel="noopener" target="_blank">에어코리아</a>에서 최종 확인하세요.</p>
+</section>
+
+<section class="place-meta">
+  <h2 class="h2">순위와 측정</h2>
+  <ul class="ranklist">
+    {% for r in place.ranks %}
+    <li>
+      <span class="rl-cat"><a href="{{ root }}c/{{ r.category }}/">{{ cat_by_key.get(r.category, {}).get('name', r.category) }}</a></span>
+      <span class="rl-rank">{{ r.rank }}위</span>
+      <span class="rl-score">점수 {{ '%.1f' | format(r.score) if r.score is not none else '—' }}{% if r.previous_rank %} · 지난주 {{ r.previous_rank }}위{% endif %}</span>
+      <a class="gsrc" href="{{ place.gUrl }}" rel="noopener">GenRank.com에서 {{ snap.week_start }} 주 측정 보기 →</a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="note">GenRank.com 점수는 그 카테고리에서 많이 찾은 정도를 점수로 나타낸 값입니다. 품질·판매 순위가 아닙니다.</p>
+
+  {% if siblings %}
+  <h2 class="h2">같은 카테고리의 다른 곳</h2>
+  <ul class="siblist">
+    {% for s in siblings %}<li><a class="tap" href="{{ root }}{{ s.url[1:] }}">{{ s.name }} <span class="sib-rank">{{ s.rank_txt }}</span></a></li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  <p class="note">한계 — 이 판정은 날씨와 미세먼지만 봅니다. 휴장·예약·교통·개장 시간은 반영하지 않았습니다. 판정 기준은 이 서비스가 정한 자체 기준이고 건강 지침이 아닙니다.</p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>window.__PLACE__ = {{ place_json | safe }}; window.__TRIPWEATHER__ = {{ shared_json | safe }};</script>
+<script src="{{ root }}static/app.js" defer></script>
+{% endblock %}

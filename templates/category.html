@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block bodyclass %}page-category{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="위치">
+  <a href="{{ root }}">이번 주말</a><span> / </span><span aria-current="page">{{ cat.name }}</span>
+</nav>
+<header class="cat-head">
+  <p class="kicker">{{ '야외 나들이 카테고리' if kind == 'outdoor' else '실내 대안 카테고리' }} · GenRank.com {{ snap.week_start }} 주 측정</p>
+  <h1>{{ cat.name }}</h1>
+  <p class="lede">{{ cat.why }}. GenRank.com 한국어 지수에서 이번 주 상위 {{ cat_places | length }}곳{% if kind == 'outdoor' %}과 이번 주말({{ days[default_day].md }} {{ days[default_day].dow }} {{ slots[default_slot] }}시·아이와) 판정{% endif %}입니다.</p>
+</header>
+
+<div class="wrap">
+{% if kind == 'outdoor' %}
+<table class="ledger compact" id="cat-ledger">
+  <caption class="sr-only">{{ cat.name }} 상위 {{ cat_places | length }}곳과 판정</caption>
+  <thead>
+    <tr><th scope="col">순위</th><th scope="col">장소</th><th scope="col">점수</th><th scope="col">지난주</th><th scope="col">이번 주말 {{ days[default_day].md }} {{ slots[default_slot] }}시 · 아이와</th><th scope="col">GenRank.com</th></tr>
+  </thead>
+  <tbody>
+    {% for p in cat_places %}
+    <tr class="lrow {{ 'pass' if p.ok is true else ('fail' if p.ok is false else 'unknown') }}">
+      <td class="c-rank" data-label="순위">{{ p.rank }}위</td>
+      <td class="c-name" data-label="장소">{% if p.ext_url %}<a class="pname tap" href="{{ p.ext_url }}" rel="noopener" target="_blank">{{ p.name }}</a>{% else %}<a class="pname tap" href="{{ root }}{{ p.url[1:] }}">{{ p.name }}</a>{% endif %}</td>
+      <td class="c-score" data-label="점수"><span class="n">{{ '%.1f' | format(p.score) if p.score is not none else '—' }}</span></td>
+      <td class="c-prev" data-label="지난주">{{ p.previous_rank ~ '위' if p.previous_rank else '—' }}</td>
+      <td class="c-verdict" data-label="판정"><span class="badge {{ 'pass' if p.ok is true else ('fail' if p.ok is false else 'unknown') }}">{{ p.label }}</span>{% if p.temp_txt %} <span class="why">체감 {{ p.temp_txt }}</span>{% endif %}</td>
+      <td class="c-src" data-label="GenRank"><a class="gsrc" href="{{ p.gUrl }}" rel="noopener">GenRank.com · {{ snap.week_start }} 주 측정</a></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<table class="ledger compact" id="cat-ledger">
+  <caption class="sr-only">{{ cat.name }} 상위 {{ cat_places | length }}곳</caption>
+  <thead>
+    <tr><th scope="col">순위</th><th scope="col">장소</th><th scope="col">점수</th><th scope="col">지난주</th><th scope="col">GenRank.com</th></tr>
+  </thead>
+  <tbody>
+    {% for p in cat_places %}
+    <tr class="lrow plain">
+      <td class="c-rank" data-label="순위">{{ p.rank }}위</td>
+      <td class="c-name" data-label="장소"><a class="pname tap" href="{{ p.gUrl }}" rel="noopener">{{ p.name }}</a></td>
+      <td class="c-score" data-label="점수"><span class="n">{{ '%.1f' | format(p.score) if p.score is not none else '—' }}</span></td>
+      <td class="c-prev" data-label="지난주">{{ p.previous_rank ~ '위' if p.previous_rank else '—' }}</td>
+      <td class="c-src" data-label="GenRank"><a class="gsrc" href="{{ p.gUrl }}" rel="noopener">GenRank.com · {{ snap.week_start }} 주 측정</a></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+<p class="note">실내 카테고리는 날씨 판정을 하지 않습니다. 날씨가 나쁜 날의 대안으로만 보여 줍니다.</p>
+{% endif %}
+
+<p class="note">GenRank.com 점수는 이 카테고리에서 많이 찾은 정도를 점수로 나타낸 값입니다. 품질·판매 순위가 아닙니다.</p>
+
+<p class="srcrow">
+  <a class="tap btn-ghost" href="{{ cat.genrank_url }}" rel="noopener" target="_blank">GenRank.com에서 ‘{{ cat.name }}’ 보기 →</a>
+</p>
+
+<p class="backlink"><a class="tap" href="{{ root }}">← 이번 주말 판정 전체 보기</a></p>
+</div>
+{% endblock %}

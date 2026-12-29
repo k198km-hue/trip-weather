@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% from "_macros.html" import ledger_row, controls, hero_gauge with context %}
+{% block bodyclass %}page-day{% endblock %}
+{% block content %}
+<div class="picked" id="picked" hidden></div>
+{% if stale %}
+<p class="stale" role="status">예보 기준 시각({{ weather.fetched_at }})이 지났습니다. 아래 판정은 그 시각 예보 기준입니다.</p>
+{% endif %}
+<section class="hero hero-day">
+  <div class="hero-copy">
+    <p class="kicker"><a href="{{ root }}">이번 주말</a> / {{ day.label }} · GenRank.com {{ snap.week_start }} 주 기준</p>
+    <h1>{{ day.label }}</h1>
+    <p class="lede">이 날 여행지·나들이 명소 {{ judged_total }}곳 가운데, 갈 수 있는 곳은 <strong id="lede-count">{{ counts_day.pass }}</strong>곳입니다.</p>
+  </div>
+  {{ hero_gauge(rows, days, day_index, rows[0].thr_pct if rows else 36, rows[0].thr_label if rows else '', judged_total, slots[default_slot]) }}
+</section>
+
+<section class="board" id="board" aria-label="{{ day.label }} 판정">
+  {{ controls(days, 'day', day_index, root) }}
+  <div class="resulthead">
+    <p class="counts" aria-live="polite">
+      <span class="c-pass">가도 좋음 <b id="cnt-pass">{{ counts_day.pass }}</b></span>
+      <span class="c-sep">·</span>
+      <span class="c-fail">겨울엔 무리 <b id="cnt-fail">{{ counts_day.fail }}</b></span>
+      <span class="c-unk" id="cnt-unk-wrap"{% if not counts_day.unknown %} hidden{% endif %}> · 확인 못 함 <b id="cnt-unk">{{ counts_day.unknown }}</b></span>
+    </p>
+    <p class="criteria"><span id="criteria-line">{{ criteria_default }}</span>. 판정은 이 서비스가 정한 자체 기준이며 건강 지침이 아닙니다. <a href="{{ root }}about/#criteria">기준표 보기</a></p>
+  </div>
+
+  {% if rows %}
+  <table class="ledger" id="ledger">
+    <caption class="sr-only">{{ day.label }} 여행지·나들이 판정 목록. 기본값: {{ slots[default_slot] }}시, 아이와</caption>
+    <colgroup><col class="col-rank"><col class="col-name"><col class="col-gauge"><col class="col-n"><col class="col-n"><col class="col-n"><col class="col-pm"><col class="col-verdict"></colgroup>
+    <thead>
+      <tr>
+        <th scope="col">순위 · 측정</th>
+        <th scope="col">장소</th>
+        <th scope="col">체감 눈금</th>
+        <th scope="col">체감</th>
+        <th scope="col">바람</th>
+        <th scope="col">강수</th>
+        <th scope="col">미세먼지</th>
+        <th scope="col">판정</th>
+      </tr>
+    </thead>
+    <tbody id="ledger-body">
+      {% for r in rows %}
+      {{ ledger_row(r, root, snap) }}
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="empty">이 날 판정할 야외 장소가 없습니다. 예보가 들어오면 다시 보여 드립니다.</p>
+  {% endif %}
+  <p class="tablenote">체감·바람·강수·미세먼지는 그 시각 전후 1시간(±1시간) 창의 최솟값/최댓값입니다. 미세먼지가 ‘확인 못 함’이면 그 항목은 판정에서 뺍니다.</p>
+</section>
+
+{% include "_search.html" %}
+
+<section class="strip" aria-label="이어 보기">
+  <a class="strip-link" href="{{ root }}d/{{ days[1 - day_index].date }}/"><span class="strip-k">{{ days[1 - day_index].dow }} {{ days[1 - day_index].md }}는?</span><span class="strip-t">{{ days[1 - day_index].label }} 판정 보기 →</span></a>
+  <a class="strip-link" href="{{ root }}indoor/"><span class="strip-k">비·추위·미세먼지가 나쁜 날</span><span class="strip-t">실내 대안 보기 →</span></a>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>window.__TRIPWEATHER__ = {{ data_json | safe }}; window.__TRIPWEATHER_DAY__ = {{ day_index }};</script>
+<script src="{{ root }}static/app.js" defer></script>
+{% endblock %}

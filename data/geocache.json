@@ -1,0 +1,395 @@
+{
+ "설악산": {
+  "lat": 38.19426,
+  "lon": 128.47454,
+  "display_name": "설악산 울산바위, 토성면, 고성군, 강원특별자치도, 24768, 대한민국",
+  "osm_type": "node",
+  "osm_id": 3803636181,
+  "query": "설악산",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:15+09:00"
+ },
+ "아차산": {
+  "lat": 37.5517,
+  "lon": 127.0898,
+  "display_name": "아차산, 천호대로, 구의동, 구의2동, 광진구, 서울특별시, 04992, 대한민국",
+  "osm_type": "node",
+  "osm_id": 6039313612,
+  "query": "아차산",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:16+09:00"
+ },
+ "북한산": {
+  "lat": 37.65863,
+  "lon": 126.978,
+  "display_name": "북한산(백운대), 고양시, 경기도, 10582, 대한민국",
+  "osm_type": "node",
+  "osm_id": 5515194671,
+  "query": "북한산",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:17+09:00"
+ },
+ "덕유산": {
+  "lat": 35.87173,
+  "lon": 127.77012,
+  "display_name": "덕유산국립공원 (무주)",
+  "source": "manual",
+  "note": "첫 검색 결과가 충북 진천군으로 나와, '덕유산 국립공원' 검색 결과로 바꿈",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "한라산": {
+  "lat": 33.36143,
+  "lon": 126.52942,
+  "display_name": "한라산, 서귀포시, 제주특별자치도, 63077, 대한민국",
+  "osm_type": "node",
+  "osm_id": 8334051398,
+  "query": "한라산",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:21+09:00"
+ },
+ "옐로스톤-국립공원": {
+  "lat": 44.62009,
+  "lon": -110.56069,
+  "display_name": "Yellowstone National Park",
+  "source": "manual",
+  "note": "영문명으로 검색(Nominatim)",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "설악산-국립공원": {
+  "lat": 38.16691,
+  "lon": 128.51721,
+  "display_name": "설악산 국립공원, 대포동, 속초시, 강원특별자치도, 24903, 대한민국",
+  "osm_type": "node",
+  "osm_id": 368631020,
+  "query": "설악산 국립공원",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:25+09:00"
+ },
+ "지리산": {
+  "lat": 35.33115,
+  "lon": 127.65302,
+  "display_name": "지리산국립공원",
+  "source": "manual",
+  "note": "첫 검색 결과가 경남 통영시로 나와, '지리산국립공원' 검색 결과로 바꿈",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "밴프-국립공원": {
+  "lat": 51.48813,
+  "lon": -115.93805,
+  "display_name": "Banff National Park",
+  "source": "manual",
+  "note": "영문명으로 검색(Nominatim)",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "세렝게티-국립공원": {
+  "lat": -2.37129,
+  "lon": 34.69838,
+  "display_name": "Serengeti National Park",
+  "source": "manual",
+  "note": "영문명으로 검색(Nominatim)",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "강릉-경포대해수욕장": {
+  "lat": 37.80448,
+  "lon": 128.9053,
+  "display_name": "경포해변 (강릉)",
+  "source": "manual",
+  "note": "'경포해변' 검색(Nominatim)",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "제주-협재해수욕장": {
+  "lat": 33.39511,
+  "lon": 126.24028,
+  "display_name": "협재해수욕장, 협재리, 한림읍, 제주시, 제주특별자치도, 63011, 대한민국",
+  "osm_type": "node",
+  "osm_id": 368950786,
+  "query": "제주 협재해수욕장",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:36+09:00"
+ },
+ "제주-함덕해수욕장": {
+  "lat": 33.54319,
+  "lon": 126.66988,
+  "display_name": "함덕해수욕장, 함덕리, 조천읍, 제주시, 제주특별자치도, 대한민국",
+  "osm_type": "way",
+  "osm_id": 200720586,
+  "query": "제주 함덕해수욕장",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:38+09:00"
+ },
+ "isla-pasion": {
+  "lat": 21.50159,
+  "lon": -87.38835,
+  "display_name": "Isla Pasión, Lázaro Cárdenas, Quintana Roo, 멕시코",
+  "osm_type": "way",
+  "osm_id": 321500044,
+  "query": "Isla Pasion",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:40+09:00"
+ },
+ "부산-해운대해수욕장": {
+  "lat": 35.15918,
+  "lon": 129.15903,
+  "display_name": "해운대해수욕장, 해운대해변로, 우동, 우1동, 해운대구, 부산광역시, 48093, 대한민국",
+  "osm_type": "node",
+  "osm_id": 4943685023,
+  "query": "부산 해운대해수욕장",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:42+09:00"
+ },
+ "n서울타워": {
+  "lat": 37.55127,
+  "lon": 126.98828,
+  "display_name": "N서울타워 기프트샵, 서울한양도성 3코스 남산구간, 예장동, 필동, 중구, 서울특별시, 04340, 대한민국",
+  "osm_type": "node",
+  "osm_id": 3863007895,
+  "query": "N서울타워",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:43+09:00"
+ },
+ "서울숲": {
+  "lat": 37.54359,
+  "lon": 127.04474,
+  "display_name": "서울숲, 왕십리로, 성수동1가, 성수1가1동, 성동구, 서울특별시, 04778, 대한민국",
+  "osm_type": "node",
+  "osm_id": 6312484234,
+  "query": "서울숲",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:45+09:00"
+ },
+ "에펠탑": {
+  "lat": 48.85826,
+  "lon": 2.2945,
+  "display_name": "에펠탑, 5, Avenue Anatole France, Quartier du Gros-Caillou, 파리 7구, 파리, 일드프랑스, 프랑스 본토, 75007, 프랑스",
+  "osm_type": "way",
+  "osm_id": 5013364,
+  "query": "에펠탑",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:47+09:00"
+ },
+ "서울식물원": {
+  "lat": 37.57107,
+  "lon": 126.83466,
+  "display_name": "서울식물원, 가양1동, 강서구, 서울특별시, 07789, 대한민국",
+  "osm_type": "way",
+  "osm_id": 465318366,
+  "query": "서울식물원",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:49+09:00"
+ },
+ "제주-화산섬과-용암동굴": {
+  "lat": 33.52825,
+  "lon": 126.77013,
+  "display_name": "만장굴 (제주 화산섬과 용암동굴의 대표 지점)",
+  "source": "manual",
+  "note": "'만장굴' 검색(Nominatim) — 유네스코 유산을 대표하는 용암동굴",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "경주-역사유적지구": {
+  "lat": 35.8347,
+  "lon": 129.21898,
+  "display_name": "첨성대 (경주 역사유적지구)",
+  "source": "manual",
+  "note": "'첨성대' 검색(Nominatim) 결과 중 경주 첨성대",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "창덕궁": {
+  "lat": 37.58239,
+  "lon": 126.9917,
+  "display_name": "창덕궁, 99, 율곡로, 훈정동, 종로1·2·3·4가동, 종로구, 서울특별시, 03072, 대한민국",
+  "osm_type": "way",
+  "osm_id": 789965985,
+  "query": "창덕궁",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:55+09:00"
+ },
+ "마추픽추": {
+  "lat": -13.16128,
+  "lon": -72.53632,
+  "display_name": "걸어서 마추픽추 올라가는 입구, Avenida Hermanos Ayar, Machupicchu Pueblo, Machupicchu, Urubamba, Cusco, 08681, 페루",
+  "osm_type": "node",
+  "osm_id": 6290375186,
+  "query": "마추픽추",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:03:58+09:00"
+ },
+ "수원화성": {
+  "lat": 37.28679,
+  "lon": 127.01144,
+  "display_name": "수원화성, 화서문로17번길, 행리단길, 장안동, 팔달구, 수원시, 경기도, 16272, 대한민국",
+  "osm_type": "node",
+  "osm_id": 1791243454,
+  "query": "수원화성",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:04:00+09:00"
+ },
+ "제주": {
+  "lat": 33.48877,
+  "lon": 126.49871,
+  "display_name": "제주특별자치도, 대한민국",
+  "osm_type": "relation",
+  "osm_id": 2398560,
+  "query": "제주",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:04:01+09:00"
+ },
+ "몰디브": {
+  "lat": 3.72035,
+  "lon": 73.22442,
+  "display_name": "몰디브",
+  "source": "manual",
+  "note": "첫 검색 결과가 광주 봉선동의 상호로 나와, 영문 Maldives 검색 결과(국가 중심)로 바꿈",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "울릉도": {
+  "lat": 37.50111,
+  "lon": 130.85861,
+  "display_name": "울릉도, 현포리, 울릉군, 경상북도, 대한민국",
+  "osm_type": "relation",
+  "osm_id": 12907714,
+  "query": "울릉도",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:04:03+09:00"
+ },
+ "발리": {
+  "lat": -8.22713,
+  "lon": 115.19192,
+  "display_name": "발리주 (인도네시아)",
+  "source": "manual",
+  "note": "첫 검색 결과가 울산의 상호로 나와, 영문 Bali 검색 결과로 바꿈",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "우도": {
+  "lat": 33.50726,
+  "lon": 126.955,
+  "display_name": "우도 (제주시 우도면)",
+  "source": "manual",
+  "note": "첫 검색 결과가 인천 강화군 서도면 우도로 나와, '우도 제주' 검색 결과로 바꿈",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "연곡해변-솔향기캠핑장": {
+  "lat": 37.85755,
+  "lon": 128.85271,
+  "display_name": "연곡해변 (강릉)",
+  "source": "manual",
+  "note": "'연곡해변' 검색(Nominatim)",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "변산반도-고사포-야영장": {
+  "lat": 35.66054,
+  "lon": 126.50565,
+  "display_name": "고사포해수욕장 (부안)",
+  "source": "manual",
+  "note": "'고사포해수욕장' 검색(Nominatim)",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "자라섬-캠핑장": {
+  "lat": 37.81402,
+  "lon": 127.52798,
+  "display_name": "자라섬 (가평)",
+  "source": "manual",
+  "note": "'자라섬' 검색(Nominatim) 결과 중 가평 자라섬",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "망상오토캠핑리조트": {
+  "lat": 37.59923,
+  "lon": 129.08098,
+  "display_name": "망상오토캠핑리조트, Mangsang Boardwalk, 망상동, 동해시, 강원특별자치도, 25700, 대한민국",
+  "osm_type": "node",
+  "osm_id": 368663886,
+  "query": "망상오토캠핑리조트",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:04:16+09:00"
+ },
+ "노을캠핑장": {
+  "lat": 37.57473,
+  "lon": 126.87173,
+  "display_name": "노을캠핑장, 노을사면길, 상암동, 마포구, 서울특별시, 03906, 대한민국",
+  "osm_type": "node",
+  "osm_id": 3042639588,
+  "query": "노을캠핑장",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:04:18+09:00"
+ },
+ "에버랜드": {
+  "lat": 37.29197,
+  "lon": 127.20262,
+  "display_name": "에버랜드, 199, 에버랜드로, 처인구, 용인시, 경기도, 17023, 대한민국",
+  "osm_type": "way",
+  "osm_id": 1583862065,
+  "query": "에버랜드",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:04:19+09:00"
+ },
+ "캐리비안베이": {
+  "lat": 37.29712,
+  "lon": 127.20068,
+  "display_name": "캐리비안 베이 (용인)",
+  "source": "manual",
+  "note": "Caribbean Bay 영문 검색(Nominatim)",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "롯데월드-어드벤처": {
+  "lat": 37.51108,
+  "lon": 127.09819,
+  "display_name": "롯데월드 어드벤처, 잠실로, 잠실3동, 송파구, 서울특별시, 05554, 대한민국",
+  "osm_type": "node",
+  "osm_id": 4792473821,
+  "query": "롯데월드 어드벤처",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:04:23+09:00"
+ },
+ "강원도-양양": {
+  "lat": 38.0751,
+  "lon": 128.6191,
+  "display_name": "양양군",
+  "source": "manual",
+  "note": "첫 검색 결과가 양양국제공항으로 나와, '양양군' 검색 결과(군청 일대)로 바꿈",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "곤지암리조트": {
+  "lat": 37.33462,
+  "lon": 127.28748,
+  "display_name": "곤지암스키장",
+  "source": "manual",
+  "note": "Konjiam Resort 영문 검색(Nominatim)",
+  "verified_on": "2026-12-29",
+  "fetched_at": "2026-12-29T11:40:08+09:00"
+ },
+ "하이원리조트": {
+  "lat": 37.2117,
+  "lon": 128.82125,
+  "display_name": "하이원리조트 크리스탈라운지, 하이원길, 사북리, 사북읍, 정선군, 강원특별자치도, 26154, 대한민국",
+  "osm_type": "node",
+  "osm_id": 10651918634,
+  "query": "하이원리조트",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:04:29+09:00"
+ },
+ "한강-자전거길": {
+  "lat": 37.58394,
+  "lon": 127.1638,
+  "display_name": "한강 자전거길, 다산2동, 구리시, 경기도, 12268, 대한민국",
+  "osm_type": "way",
+  "osm_id": 1510779399,
+  "query": "한강 자전거길",
+  "source": "nominatim",
+  "fetched_at": "2026-12-29T11:04:31+09:00"
+ }
+}

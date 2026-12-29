@@ -1,0 +1,42 @@
+<section class="searchbox" id="searchbox" aria-labelledby="search-h">
+  <div class="search-head">
+    <h2 class="rv-h" id="search-h">가고 싶은 곳 직접 검색해 추가</h2>
+    <p class="rv-note">목록 {{ judged_total }}곳에 없는 여행지·지역(예: 태백, 가평, 춘천, 여수)도 이름으로 검색하면 위도·경도를 찾아 이번 주말 판정을 바로 계산해 드립니다. 무료 Open-Meteo 지명 검색·예보를 쓰고, Open-Meteo가 한글 지명을 못 찾으면 OpenStreetMap 지명 검색으로 한 번 더 찾습니다.</p>
+  </div>
+  <form class="searchform" id="search-form" role="search" autocomplete="off">
+    <label class="sr-only" for="search-input">장소·지역 이름</label>
+    <input type="search" id="search-input" name="q" placeholder="예: 태백, 가평, 춘천, 여수" enterkeyhint="search" maxlength="60">
+    <button type="submit" class="tap btn-primary" id="btn-search">검색</button>
+  </form>
+  <div class="search-status" id="search-status" role="status" aria-live="polite" hidden>
+    <span class="spinner" id="search-spinner" aria-hidden="true"></span><span id="search-status-text"></span>
+  </div>
+  <div class="search-error" id="search-error" role="alert" hidden>
+    <p id="search-error-text">검색하지 못했습니다.</p>
+    <button type="button" class="tap btn-primary" id="btn-search-retry">다시 시도</button>
+  </div>
+  <ul class="search-results" id="search-results" hidden aria-label="검색 결과"></ul>
+
+  <h3 class="rv-h custom-h">내가 추가한 곳 <span class="rv-count" id="custom-count">0</span></h3>
+  <p class="rv-note" id="custom-empty">아직 추가한 곳이 없습니다 — 위에서 검색해 추가하면 이 브라우저에 남습니다.</p>
+  <p class="rv-status" id="custom-status" role="status" aria-live="polite"></p>
+  <table class="ledger custom-ledger" id="custom-ledger" hidden>
+    <caption class="sr-only">내가 검색해 추가한 곳의 이번 주말 판정</caption>
+    <colgroup><col class="col-rank"><col class="col-name"><col class="col-gauge"><col class="col-n"><col class="col-n"><col class="col-n"><col class="col-pm"><col class="col-verdict"><col class="col-act"></colgroup>
+    <thead>
+      <tr>
+        <th scope="col">구분</th>
+        <th scope="col">장소</th>
+        <th scope="col">체감 눈금</th>
+        <th scope="col">체감</th>
+        <th scope="col">바람</th>
+        <th scope="col">강수</th>
+        <th scope="col">미세먼지</th>
+        <th scope="col">판정</th>
+        <th scope="col">저장 · 길찾기</th>
+      </tr>
+    </thead>
+    <tbody id="custom-body"></tbody>
+  </table>
+  <p class="search-note">직접 추가한 곳의 판정은 추가할 때 받은 Open-Meteo 예보로 계산하며, 지금 고른 날짜·시간·동반을 바꾸면 바로 다시 계산됩니다. [이번 주말 예보 지금 다시 확인]을 누르면 직접 추가한 곳의 예보도 함께 새로 받습니다. 자료 출처: Open-Meteo.com · © OpenStreetMap contributors</p>
+</section>

@@ -1,0 +1,54 @@
+{
+ "source": "GenRank.com API v2",
+ "language": "ko",
+ "week_start": "2026-12-27",
+ "week_label": "2026-53",
+ "week_end": "2027-01-02",
+ "methodology_version": "7.3",
+ "generated_at": "2026-12-29T01:54:31.796Z",
+ "fetched_at": "2026-12-29T11:03:05+09:00",
+ "runs": [
+  {
+   "week_start": "2026-12-27",
+   "status": "completed",
+   "questions_total": 500,
+   "questions_completed": 500,
+   "completed_at": "2026-12-27T13:15:17.011899+00:00"
+  },
+  {
+   "week_start": "2026-12-27",
+   "status": "completed",
+   "questions_total": 2939,
+   "questions_completed": 2939,
+   "completed_at": "2026-12-26T16:29:18.411565+00:00"
+  },
+  {
+   "week_start": "2026-12-20",
+   "status": "completed",
+   "questions_total": 2938,
+   "questions_completed": 2938,
+   "completed_at": "2026-12-19T16:32:51.590323+00:00"
+  }
+ ],
+ "api_routes": [
+  "GET /api/v2/runs?language=ko&weeks=6",
+  "GET /api/v2/categories?language=ko&limit=1000",
+  "GET /api/v2/categories/{key}/rankings?language=ko&limit=N",
+  "GET /api/v2/categories/{key}/questions?language=ko&limit=200",
+  "GET /api/v2/questions/results?language=ko&slugs=…"
+ ],
+ "counts": {
+  "outdoor_categories": 9,
+  "indoor_categories": 3,
+  "outdoor_places": 43,
+  "outdoor_judged": 41,
+  "indoor_sites": 2,
+  "indoor_places": 9,
+  "outdoor_questions": 47,
+  "answers": 252,
+  "weather_answers": 139,
+  "cold_answers": 36,
+  "weekend_answers": 0,
+  "questions_with_date": 0
+ }
+}

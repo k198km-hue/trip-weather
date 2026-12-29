@@ -1,0 +1,62 @@
+# 「AI는 날씨를 모른다」가 쓰는 GenRank.com 한국어 지수 카테고리 목록
+#
+# 2026-12-29 카테고리 전체 657개(/categories?language=ko&limit=1000)를 직접 확인한 뒤
+# 사람이 고른 목록입니다. 규칙:
+#   1) 순위에 실제로 가 볼 수 있는 '장소'가 오르는 카테고리만 쓴다.
+#   2) 날짜가 정해진 행사(축제·마라톤), 나라 이름(국가), 숙박시설, 사람·콘텐츠는 뺀다.
+#   3) 겨울 나들이라면 갈 수 있는 야외 장소를 outdoor로, 날씨가 나쁠 때 대신 갈 곳을 indoor로 둔다.
+#
+# 카테고리 이름(name_ko)·질문 수·상위 순위는 모두 GenRank.com API 응답에서 그대로 가져온다.
+
+outdoor:
+  - key: places-travel-mountains
+    short: 등산
+    why: 산·등산로 — 겨울 산행지
+    top_n: 5
+  - key: places-travel-parks
+    short: 국립공원
+    why: 국립공원 — 겨울 국립공원 나들이
+    top_n: 5
+  - key: places-travel-beaches
+    short: 해변
+    why: 해변 — 겨울 바다 산책
+    top_n: 5
+  - key: places-travel-attractions
+    short: 관광 명소
+    why: 관광 명소 — 도시·지역 대표 명소
+    top_n: 5
+  - key: places-travel-unesco
+    short: 유네스코 유산
+    why: 유네스코 유산 — 궁궐·유적지 답사
+    top_n: 5
+  - key: places-travel-islands
+    short: 섬
+    why: 섬 — 겨울 섬 여행
+    top_n: 5
+  - key: places-campsites
+    short: 캠핑장
+    why: 캠핑장 및 글램핑 — 겨울 캠핑
+    top_n: 5
+  - key: places-entertainment
+    short: 테마파크·시설
+    why: 엔터테인먼트 시설 — 테마파크·놀이공원
+    top_n: 5
+    note: 이 카테고리에는 실내 시설(아쿠아리움 등)도 일부 섞여 있습니다. 실내 시설에는 날씨 판정이 맞지 않을 수 있다고 화면에 적는다.
+  - key: places-sports
+    short: 레포츠
+    why: 스포츠 및 레크리에이션 — 스키장·레저 명소
+    top_n: 5
+
+indoor:
+  - key: places-cultural
+    short: 박물관
+    why: 박물관 및 문화 명소 — 비·추위 때 실내 관람
+    top_n: 3
+  - key: places-bathhouses
+    short: 온천·사우나
+    why: 사우나 및 목욕 시설 — 온천·사우나
+    top_n: 3
+  - key: places-cafes
+    short: 카페
+    why: 카페 및 베이커리 — 따뜻한 카페
+    top_n: 3

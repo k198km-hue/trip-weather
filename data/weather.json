@@ -1,0 +1,8883 @@
+{
+ "fetched_at": "2026-12-29T11:40:08+09:00",
+ "source": "Open-Meteo.com (forecast + air-quality)",
+ "license": "Weather data by Open-Meteo.com (CC BY 4.0)",
+ "timezone": "Asia/Seoul",
+ "target_date": "2026-12-29",
+ "weekend": {
+  "saturday": "2027-01-02",
+  "sunday": "2027-01-03"
+ },
+ "hours": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "places": {
+  "설악산": {
+   "name": "설악산",
+   "lat": 38.19426,
+   "lon": 128.47454,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -13.8,
+     "apparent": -20.9,
+     "wind": 6.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.4,
+     "aqi": 37
+    },
+    "2027-01-02T09:00": {
+     "temp": -13.0,
+     "apparent": -20.3,
+     "wind": 6.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.6,
+     "aqi": 38
+    },
+    "2027-01-02T10:00": {
+     "temp": -11.8,
+     "apparent": -19.3,
+     "wind": 7.2,
+     "precip": 0,
+     "code": 1,
+     "pm25": 11.5,
+     "aqi": 39
+    },
+    "2027-01-02T11:00": {
+     "temp": -10.2,
+     "apparent": -18.0,
+     "wind": 7.8,
+     "precip": 0,
+     "code": 1,
+     "pm25": 9.4,
+     "aqi": 40
+    },
+    "2027-01-02T12:00": {
+     "temp": -9.1,
+     "apparent": -17.0,
+     "wind": 8.2,
+     "precip": 0,
+     "code": 1,
+     "pm25": 10.7,
+     "aqi": 41
+    },
+    "2027-01-02T13:00": {
+     "temp": -8.5,
+     "apparent": -16.5,
+     "wind": 8.3,
+     "precip": 0,
+     "code": 1,
+     "pm25": 12.0,
+     "aqi": 42
+    },
+    "2027-01-02T14:00": {
+     "temp": -8.3,
+     "apparent": -16.3,
+     "wind": 8.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.4,
+     "aqi": 43
+    },
+    "2027-01-02T15:00": {
+     "temp": -8.4,
+     "apparent": -16.4,
+     "wind": 8.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.7,
+     "aqi": 45
+    },
+    "2027-01-02T16:00": {
+     "temp": -9.1,
+     "apparent": -16.9,
+     "wind": 7.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.4,
+     "aqi": 46
+    },
+    "2027-01-02T17:00": {
+     "temp": -10.1,
+     "apparent": -17.7,
+     "wind": 7.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.0,
+     "aqi": 47
+    },
+    "2027-01-02T18:00": {
+     "temp": -11.1,
+     "apparent": -18.6,
+     "wind": 7.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.2,
+     "aqi": 47
+    },
+    "2027-01-03T08:00": {
+     "temp": -16.8,
+     "apparent": -23.3,
+     "wind": 5.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -15.7,
+     "apparent": -22.2,
+     "wind": 5.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -13.3,
+     "apparent": -19.7,
+     "wind": 4.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -10.2,
+     "apparent": -16.5,
+     "wind": 4.8,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -7.9,
+     "apparent": -14.1,
+     "wind": 4.7,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -7.0,
+     "apparent": -12.9,
+     "wind": 4.4,
+     "precip": 2,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -6.7,
+     "apparent": -12.4,
+     "wind": 4.2,
+     "precip": 5,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -6.6,
+     "apparent": -12.1,
+     "wind": 4.1,
+     "precip": 8,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -6.7,
+     "apparent": -12.2,
+     "wind": 4.2,
+     "precip": 12,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -6.9,
+     "apparent": -12.4,
+     "wind": 4.3,
+     "precip": 17,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -7.0,
+     "apparent": -12.5,
+     "wind": 4.4,
+     "precip": 20,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -8.3,
+     "tmin": -16.3
+    },
+    "2027-01-03": {
+     "tmax": -6.1,
+     "tmin": -17.7
+    }
+   },
+   "status": "ok"
+  },
+  "아차산": {
+   "name": "아차산",
+   "lat": 37.5517,
+   "lon": 127.0898,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -8.1,
+     "apparent": -12.2,
+     "wind": 1.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 54.0,
+     "aqi": 70
+    },
+    "2027-01-02T09:00": {
+     "temp": -7.4,
+     "apparent": -11.6,
+     "wind": 1.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 54.5,
+     "aqi": 73
+    },
+    "2027-01-02T10:00": {
+     "temp": -6.1,
+     "apparent": -10.5,
+     "wind": 1.7,
+     "precip": 1,
+     "code": 0,
+     "pm25": 39.6,
+     "aqi": 77
+    },
+    "2027-01-02T11:00": {
+     "temp": -4.6,
+     "apparent": -9.2,
+     "wind": 1.9,
+     "precip": 1,
+     "code": 0,
+     "pm25": 27.8,
+     "aqi": 79
+    },
+    "2027-01-02T12:00": {
+     "temp": -3.3,
+     "apparent": -8.1,
+     "wind": 2.4,
+     "precip": 2,
+     "code": 0,
+     "pm25": 19.9,
+     "aqi": 81
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.4,
+     "apparent": -7.7,
+     "wind": 3.2,
+     "precip": 2,
+     "code": 1,
+     "pm25": 15.3,
+     "aqi": 81
+    },
+    "2027-01-02T14:00": {
+     "temp": -1.9,
+     "apparent": -7.8,
+     "wind": 4.4,
+     "precip": 2,
+     "code": 1,
+     "pm25": 12.0,
+     "aqi": 82
+    },
+    "2027-01-02T15:00": {
+     "temp": -1.8,
+     "apparent": -8.1,
+     "wind": 5.2,
+     "precip": 2,
+     "code": 1,
+     "pm25": 9.8,
+     "aqi": 82
+    },
+    "2027-01-02T16:00": {
+     "temp": -2.5,
+     "apparent": -8.7,
+     "wind": 5.1,
+     "precip": 1,
+     "code": 1,
+     "pm25": 8.3,
+     "aqi": 83
+    },
+    "2027-01-02T17:00": {
+     "temp": -3.5,
+     "apparent": -9.5,
+     "wind": 4.7,
+     "precip": 1,
+     "code": 0,
+     "pm25": 7.7,
+     "aqi": 83
+    },
+    "2027-01-02T18:00": {
+     "temp": -4.6,
+     "apparent": -10.4,
+     "wind": 4.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.2,
+     "aqi": 82
+    },
+    "2027-01-03T08:00": {
+     "temp": -9.8,
+     "apparent": -13.5,
+     "wind": 0.1,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -8.8,
+     "apparent": -12.8,
+     "wind": 0.5,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -7.0,
+     "apparent": -11.1,
+     "wind": 0.7,
+     "precip": 4,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -4.8,
+     "apparent": -8.8,
+     "wind": 0.7,
+     "precip": 7,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -2.9,
+     "apparent": -6.9,
+     "wind": 0.7,
+     "precip": 10,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -1.6,
+     "apparent": -5.8,
+     "wind": 1.4,
+     "precip": 11,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -0.7,
+     "apparent": -5.4,
+     "wind": 2.6,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -0.1,
+     "apparent": -5.1,
+     "wind": 3.6,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -0.0,
+     "apparent": -5.0,
+     "wind": 3.9,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -0.3,
+     "apparent": -5.1,
+     "wind": 3.7,
+     "precip": 24,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.5,
+     "apparent": -5.0,
+     "wind": 3.4,
+     "precip": 27,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -1.8,
+     "tmin": -9.2
+    },
+    "2027-01-03": {
+     "tmax": 0.1,
+     "tmin": -10.5
+    }
+   },
+   "status": "ok"
+  },
+  "북한산": {
+   "name": "북한산",
+   "lat": 37.65863,
+   "lon": 126.978,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -13.5,
+     "apparent": -17.5,
+     "wind": 0.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 56.1,
+     "aqi": 69
+    },
+    "2027-01-02T09:00": {
+     "temp": -12.8,
+     "apparent": -16.9,
+     "wind": 0.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": 56.3,
+     "aqi": 73
+    },
+    "2027-01-02T10:00": {
+     "temp": -11.4,
+     "apparent": -15.8,
+     "wind": 1.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": 45.3,
+     "aqi": 77
+    },
+    "2027-01-02T11:00": {
+     "temp": -9.7,
+     "apparent": -14.5,
+     "wind": 1.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": 27.7,
+     "aqi": 80
+    },
+    "2027-01-02T12:00": {
+     "temp": -8.3,
+     "apparent": -13.5,
+     "wind": 2.7,
+     "precip": 0,
+     "code": 1,
+     "pm25": 15.9,
+     "aqi": 81
+    },
+    "2027-01-02T13:00": {
+     "temp": -7.4,
+     "apparent": -13.2,
+     "wind": 3.6,
+     "precip": 1,
+     "code": 1,
+     "pm25": 11.9,
+     "aqi": 82
+    },
+    "2027-01-02T14:00": {
+     "temp": -6.9,
+     "apparent": -13.2,
+     "wind": 4.7,
+     "precip": 1,
+     "code": 1,
+     "pm25": 9.6,
+     "aqi": 82
+    },
+    "2027-01-02T15:00": {
+     "temp": -6.9,
+     "apparent": -13.5,
+     "wind": 5.4,
+     "precip": 2,
+     "code": 1,
+     "pm25": 7.9,
+     "aqi": 83
+    },
+    "2027-01-02T16:00": {
+     "temp": -7.7,
+     "apparent": -14.3,
+     "wind": 5.5,
+     "precip": 2,
+     "code": 1,
+     "pm25": 6.4,
+     "aqi": 83
+    },
+    "2027-01-02T17:00": {
+     "temp": -9.0,
+     "apparent": -15.4,
+     "wind": 5.1,
+     "precip": 2,
+     "code": 0,
+     "pm25": 6.1,
+     "aqi": 83
+    },
+    "2027-01-02T18:00": {
+     "temp": -10.1,
+     "apparent": -16.3,
+     "wind": 4.6,
+     "precip": 2,
+     "code": 0,
+     "pm25": 6.4,
+     "aqi": 83
+    },
+    "2027-01-03T08:00": {
+     "temp": -14.8,
+     "apparent": -19.0,
+     "wind": 0.6,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -13.7,
+     "apparent": -18.2,
+     "wind": 1.0,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -12.0,
+     "apparent": -16.5,
+     "wind": 1.0,
+     "precip": 3,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -9.9,
+     "apparent": -14.2,
+     "wind": 0.9,
+     "precip": 5,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -8.1,
+     "apparent": -12.4,
+     "wind": 0.9,
+     "precip": 8,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -6.8,
+     "apparent": -11.4,
+     "wind": 1.6,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -5.7,
+     "apparent": -10.8,
+     "wind": 2.8,
+     "precip": 17,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -5.1,
+     "apparent": -10.5,
+     "wind": 3.7,
+     "precip": 20,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -5.2,
+     "apparent": -10.5,
+     "wind": 3.8,
+     "precip": 18,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -5.6,
+     "apparent": -10.7,
+     "wind": 3.5,
+     "precip": 13,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -5.9,
+     "apparent": -10.7,
+     "wind": 3.0,
+     "precip": 10,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -6.8,
+     "tmin": -14.6
+    },
+    "2027-01-03": {
+     "tmax": -5.0,
+     "tmin": -15.9
+    }
+   },
+   "status": "ok"
+  },
+  "덕유산": {
+   "name": "덕유산",
+   "lat": 35.87173,
+   "lon": 127.77012,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -8.4,
+     "apparent": -13.7,
+     "wind": 4.1,
+     "precip": 28,
+     "code": 71,
+     "pm25": 16.8,
+     "aqi": 41
+    },
+    "2027-01-02T09:00": {
+     "temp": -8.4,
+     "apparent": -13.6,
+     "wind": 3.9,
+     "precip": 24,
+     "code": 71,
+     "pm25": 15.8,
+     "aqi": 43
+    },
+    "2027-01-02T10:00": {
+     "temp": -7.8,
+     "apparent": -13.2,
+     "wind": 4.1,
+     "precip": 22,
+     "code": 3,
+     "pm25": 13.1,
+     "aqi": 45
+    },
+    "2027-01-02T11:00": {
+     "temp": -7.0,
+     "apparent": -12.6,
+     "wind": 4.4,
+     "precip": 22,
+     "code": 3,
+     "pm25": 15.7,
+     "aqi": 47
+    },
+    "2027-01-02T12:00": {
+     "temp": -6.4,
+     "apparent": -12.1,
+     "wind": 4.6,
+     "precip": 25,
+     "code": 3,
+     "pm25": 19.4,
+     "aqi": 50
+    },
+    "2027-01-02T13:00": {
+     "temp": -6.1,
+     "apparent": -11.5,
+     "wind": 4.2,
+     "precip": 33,
+     "code": 71,
+     "pm25": 18.8,
+     "aqi": 51
+    },
+    "2027-01-02T14:00": {
+     "temp": -6.0,
+     "apparent": -11.1,
+     "wind": 3.7,
+     "precip": 45,
+     "code": 71,
+     "pm25": 18.1,
+     "aqi": 52
+    },
+    "2027-01-02T15:00": {
+     "temp": -6.1,
+     "apparent": -11.0,
+     "wind": 3.5,
+     "precip": 53,
+     "code": 71,
+     "pm25": 12.7,
+     "aqi": 53
+    },
+    "2027-01-02T16:00": {
+     "temp": -6.6,
+     "apparent": -11.9,
+     "wind": 4.3,
+     "precip": 56,
+     "code": 73,
+     "pm25": 8.1,
+     "aqi": 54
+    },
+    "2027-01-02T17:00": {
+     "temp": -7.3,
+     "apparent": -13.3,
+     "wind": 5.4,
+     "precip": 57,
+     "code": 73,
+     "pm25": 6.1,
+     "aqi": 54
+    },
+    "2027-01-02T18:00": {
+     "temp": -8.0,
+     "apparent": -14.4,
+     "wind": 6.2,
+     "precip": 55,
+     "code": 73,
+     "pm25": 5.8,
+     "aqi": 55
+    },
+    "2027-01-03T08:00": {
+     "temp": -12.2,
+     "apparent": -17.4,
+     "wind": 3.0,
+     "precip": 3,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -11.4,
+     "apparent": -16.3,
+     "wind": 2.3,
+     "precip": 4,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -9.8,
+     "apparent": -14.6,
+     "wind": 2.2,
+     "precip": 3,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -7.8,
+     "apparent": -12.6,
+     "wind": 2.3,
+     "precip": 3,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -6.3,
+     "apparent": -11.2,
+     "wind": 2.7,
+     "precip": 2,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -5.6,
+     "apparent": -10.8,
+     "wind": 3.5,
+     "precip": 2,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -5.3,
+     "apparent": -11.1,
+     "wind": 4.7,
+     "precip": 2,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -5.3,
+     "apparent": -11.3,
+     "wind": 5.4,
+     "precip": 4,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -5.5,
+     "apparent": -11.3,
+     "wind": 5.1,
+     "precip": 8,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -6.0,
+     "apparent": -11.4,
+     "wind": 4.3,
+     "precip": 13,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -6.3,
+     "apparent": -11.3,
+     "wind": 3.8,
+     "precip": 16,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -6.1,
+     "tmin": -11.6
+    },
+    "2027-01-03": {
+     "tmax": -4.7,
+     "tmin": -13.8
+    }
+   },
+   "status": "ok"
+  },
+  "한라산": {
+   "name": "한라산",
+   "lat": 33.36143,
+   "lon": 126.52942,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -10.8,
+     "apparent": -15.8,
+     "wind": 3.0,
+     "precip": 4,
+     "code": 71,
+     "pm25": 11.0,
+     "aqi": 44
+    },
+    "2027-01-02T09:00": {
+     "temp": -10.3,
+     "apparent": -15.3,
+     "wind": 3.0,
+     "precip": 4,
+     "code": 71,
+     "pm25": 11.8,
+     "aqi": 45
+    },
+    "2027-01-02T10:00": {
+     "temp": -9.7,
+     "apparent": -14.9,
+     "wind": 3.4,
+     "precip": 3,
+     "code": 71,
+     "pm25": 12.3,
+     "aqi": 46
+    },
+    "2027-01-02T11:00": {
+     "temp": -8.9,
+     "apparent": -14.5,
+     "wind": 4.0,
+     "precip": 1,
+     "code": 71,
+     "pm25": 13.3,
+     "aqi": 47
+    },
+    "2027-01-02T12:00": {
+     "temp": -8.4,
+     "apparent": -14.2,
+     "wind": 4.5,
+     "precip": 2,
+     "code": 71,
+     "pm25": 14.5,
+     "aqi": 49
+    },
+    "2027-01-02T13:00": {
+     "temp": -8.2,
+     "apparent": -14.1,
+     "wind": 4.6,
+     "precip": 6,
+     "code": 71,
+     "pm25": 14.9,
+     "aqi": 50
+    },
+    "2027-01-02T14:00": {
+     "temp": -8.3,
+     "apparent": -14.0,
+     "wind": 4.5,
+     "precip": 12,
+     "code": 71,
+     "pm25": 14.9,
+     "aqi": 51
+    },
+    "2027-01-02T15:00": {
+     "temp": -8.4,
+     "apparent": -14.1,
+     "wind": 4.3,
+     "precip": 16,
+     "code": 71,
+     "pm25": 15.3,
+     "aqi": 52
+    },
+    "2027-01-02T16:00": {
+     "temp": -8.7,
+     "apparent": -14.3,
+     "wind": 4.1,
+     "precip": 15,
+     "code": 71,
+     "pm25": 15.9,
+     "aqi": 52
+    },
+    "2027-01-02T17:00": {
+     "temp": -9.2,
+     "apparent": -14.6,
+     "wind": 3.8,
+     "precip": 11,
+     "code": 71,
+     "pm25": 16.7,
+     "aqi": 53
+    },
+    "2027-01-02T18:00": {
+     "temp": -9.5,
+     "apparent": -14.8,
+     "wind": 3.6,
+     "precip": 10,
+     "code": 71,
+     "pm25": 16.8,
+     "aqi": 54
+    },
+    "2027-01-03T08:00": {
+     "temp": -10.3,
+     "apparent": -14.9,
+     "wind": 2.2,
+     "precip": 13,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -9.6,
+     "apparent": -14.2,
+     "wind": 2.2,
+     "precip": 10,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -9.1,
+     "apparent": -13.7,
+     "wind": 2.3,
+     "precip": 8,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -8.5,
+     "apparent": -13.3,
+     "wind": 2.6,
+     "precip": 7,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -8.1,
+     "apparent": -13.0,
+     "wind": 2.8,
+     "precip": 6,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -7.7,
+     "apparent": -12.6,
+     "wind": 2.8,
+     "precip": 6,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -7.4,
+     "apparent": -12.1,
+     "wind": 2.6,
+     "precip": 6,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -7.5,
+     "apparent": -12.0,
+     "wind": 2.3,
+     "precip": 6,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -8.1,
+     "apparent": -12.2,
+     "wind": 1.6,
+     "precip": 6,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -8.9,
+     "apparent": -12.7,
+     "wind": 0.9,
+     "precip": 6,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -9.7,
+     "apparent": -13.2,
+     "wind": 0.4,
+     "precip": 6,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -8.3,
+     "tmin": -13.0
+    },
+    "2027-01-03": {
+     "tmax": -7.4,
+     "tmin": -11.4
+    }
+   },
+   "status": "ok"
+  },
+  "옐로스톤-국립공원": {
+   "name": "옐로스톤 국립공원",
+   "lat": 44.62009,
+   "lon": -110.56069,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -1.2,
+     "apparent": -5.8,
+     "wind": 4.1,
+     "precip": 27,
+     "code": 3,
+     "pm25": 1.4,
+     "aqi": 45
+    },
+    "2027-01-02T09:00": {
+     "temp": -2.3,
+     "apparent": -6.6,
+     "wind": 3.3,
+     "precip": 27,
+     "code": 3,
+     "pm25": 1.5,
+     "aqi": 46
+    },
+    "2027-01-02T10:00": {
+     "temp": -5.5,
+     "apparent": -9.2,
+     "wind": 1.5,
+     "precip": 18,
+     "code": 3,
+     "pm25": 1.5,
+     "aqi": 46
+    },
+    "2027-01-02T11:00": {
+     "temp": -6.9,
+     "apparent": -10.8,
+     "wind": 1.8,
+     "precip": 18,
+     "code": 3,
+     "pm25": 1.6,
+     "aqi": 46
+    },
+    "2027-01-02T12:00": {
+     "temp": -8.9,
+     "apparent": -13.0,
+     "wind": 1.8,
+     "precip": 18,
+     "code": 3,
+     "pm25": 1.8,
+     "aqi": 47
+    },
+    "2027-01-02T13:00": {
+     "temp": -7.1,
+     "apparent": -11.1,
+     "wind": 1.9,
+     "precip": 18,
+     "code": 3,
+     "pm25": 1.9,
+     "aqi": 46
+    },
+    "2027-01-02T14:00": {
+     "temp": -6.9,
+     "apparent": -11.0,
+     "wind": 2.1,
+     "precip": 18,
+     "code": 3,
+     "pm25": 2.0,
+     "aqi": 46
+    },
+    "2027-01-02T15:00": {
+     "temp": -6.7,
+     "apparent": -10.6,
+     "wind": 1.8,
+     "precip": 18,
+     "code": 3,
+     "pm25": 2.0,
+     "aqi": 45
+    },
+    "2027-01-02T16:00": {
+     "temp": -5.5,
+     "apparent": -9.2,
+     "wind": 1.8,
+     "precip": 13,
+     "code": 71,
+     "pm25": 2.1,
+     "aqi": 45
+    },
+    "2027-01-02T17:00": {
+     "temp": -5.9,
+     "apparent": -9.5,
+     "wind": 1.5,
+     "precip": 13,
+     "code": 73,
+     "pm25": 2.2,
+     "aqi": 44
+    },
+    "2027-01-02T18:00": {
+     "temp": -5.9,
+     "apparent": -9.5,
+     "wind": 1.3,
+     "precip": 13,
+     "code": 71,
+     "pm25": 2.1,
+     "aqi": 44
+    },
+    "2027-01-03T08:00": {
+     "temp": -0.7,
+     "apparent": -3.6,
+     "wind": 1.1,
+     "precip": 33,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -1.6,
+     "apparent": -5.1,
+     "wind": 2.1,
+     "precip": 33,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -1.9,
+     "apparent": -5.6,
+     "wind": 2.4,
+     "precip": 49,
+     "code": 73,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -2.2,
+     "apparent": -5.8,
+     "wind": 2.3,
+     "precip": 49,
+     "code": 73,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -2.9,
+     "apparent": -6.6,
+     "wind": 2.2,
+     "precip": 49,
+     "code": 73,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -4.5,
+     "apparent": -8.4,
+     "wind": 2.2,
+     "precip": 49,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -6.6,
+     "apparent": -10.7,
+     "wind": 2.2,
+     "precip": 49,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -8.4,
+     "apparent": -12.7,
+     "wind": 2.4,
+     "precip": 49,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -9.5,
+     "apparent": -14.0,
+     "wind": 2.5,
+     "precip": 37,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -10.4,
+     "apparent": -15.0,
+     "wind": 2.5,
+     "precip": 37,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -11.5,
+     "apparent": -16.1,
+     "wind": 2.3,
+     "precip": 37,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 0.2,
+     "tmin": -12.6
+    },
+    "2027-01-03": {
+     "tmax": 1.2,
+     "tmin": -19.2
+    }
+   },
+   "status": "ok"
+  },
+  "설악산-국립공원": {
+   "name": "설악산 국립공원",
+   "lat": 38.16691,
+   "lon": 128.51721,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -7.6,
+     "apparent": -12.7,
+     "wind": 2.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.4,
+     "aqi": 37
+    },
+    "2027-01-02T09:00": {
+     "temp": -6.8,
+     "apparent": -12.0,
+     "wind": 2.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.6,
+     "aqi": 38
+    },
+    "2027-01-02T10:00": {
+     "temp": -5.7,
+     "apparent": -11.3,
+     "wind": 3.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.5,
+     "aqi": 39
+    },
+    "2027-01-02T11:00": {
+     "temp": -4.4,
+     "apparent": -10.5,
+     "wind": 4.7,
+     "precip": 0,
+     "code": 1,
+     "pm25": 9.4,
+     "aqi": 40
+    },
+    "2027-01-02T12:00": {
+     "temp": -3.3,
+     "apparent": -9.9,
+     "wind": 5.6,
+     "precip": 0,
+     "code": 1,
+     "pm25": 10.7,
+     "aqi": 41
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.8,
+     "apparent": -9.6,
+     "wind": 6.1,
+     "precip": 0,
+     "code": 1,
+     "pm25": 12.0,
+     "aqi": 42
+    },
+    "2027-01-02T14:00": {
+     "temp": -2.5,
+     "apparent": -9.5,
+     "wind": 6.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.4,
+     "aqi": 43
+    },
+    "2027-01-02T15:00": {
+     "temp": -2.7,
+     "apparent": -9.7,
+     "wind": 6.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.7,
+     "aqi": 45
+    },
+    "2027-01-02T16:00": {
+     "temp": -3.3,
+     "apparent": -10.2,
+     "wind": 6.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.4,
+     "aqi": 46
+    },
+    "2027-01-02T17:00": {
+     "temp": -4.3,
+     "apparent": -11.1,
+     "wind": 6.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.0,
+     "aqi": 47
+    },
+    "2027-01-02T18:00": {
+     "temp": -5.3,
+     "apparent": -11.9,
+     "wind": 5.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.2,
+     "aqi": 47
+    },
+    "2027-01-03T08:00": {
+     "temp": -10.2,
+     "apparent": -16.2,
+     "wind": 4.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -9.0,
+     "apparent": -14.9,
+     "wind": 4.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -6.8,
+     "apparent": -12.3,
+     "wind": 3.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -4.1,
+     "apparent": -9.1,
+     "wind": 2.3,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -2.0,
+     "apparent": -6.5,
+     "wind": 1.6,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -0.9,
+     "apparent": -5.2,
+     "wind": 1.2,
+     "precip": 2,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -0.4,
+     "apparent": -4.6,
+     "wind": 1.3,
+     "precip": 5,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -0.3,
+     "apparent": -4.4,
+     "wind": 1.6,
+     "precip": 8,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -0.5,
+     "apparent": -4.6,
+     "wind": 1.6,
+     "precip": 12,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -1.0,
+     "apparent": -5.0,
+     "wind": 1.5,
+     "precip": 17,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -1.4,
+     "apparent": -5.3,
+     "wind": 1.4,
+     "precip": 20,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -2.4,
+     "tmin": -10.1
+    },
+    "2027-01-03": {
+     "tmax": -0.0,
+     "tmin": -11.3
+    }
+   },
+   "status": "ok"
+  },
+  "지리산": {
+   "name": "지리산",
+   "lat": 35.33115,
+   "lon": 127.65302,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -8.6,
+     "apparent": -13.9,
+     "wind": 4.1,
+     "precip": 14,
+     "code": 71,
+     "pm25": 14.4,
+     "aqi": 36
+    },
+    "2027-01-02T09:00": {
+     "temp": -8.3,
+     "apparent": -13.5,
+     "wind": 3.9,
+     "precip": 12,
+     "code": 71,
+     "pm25": 16.8,
+     "aqi": 38
+    },
+    "2027-01-02T10:00": {
+     "temp": -8.0,
+     "apparent": -13.2,
+     "wind": 3.9,
+     "precip": 17,
+     "code": 71,
+     "pm25": 17.4,
+     "aqi": 40
+    },
+    "2027-01-02T11:00": {
+     "temp": -7.7,
+     "apparent": -12.8,
+     "wind": 3.9,
+     "precip": 25,
+     "code": 71,
+     "pm25": 15.9,
+     "aqi": 43
+    },
+    "2027-01-02T12:00": {
+     "temp": -7.3,
+     "apparent": -12.6,
+     "wind": 4.1,
+     "precip": 31,
+     "code": 71,
+     "pm25": 15.5,
+     "aqi": 45
+    },
+    "2027-01-02T13:00": {
+     "temp": -6.9,
+     "apparent": -12.3,
+     "wind": 4.6,
+     "precip": 33,
+     "code": 73,
+     "pm25": 15.7,
+     "aqi": 48
+    },
+    "2027-01-02T14:00": {
+     "temp": -6.4,
+     "apparent": -12.2,
+     "wind": 5.1,
+     "precip": 34,
+     "code": 73,
+     "pm25": 15.9,
+     "aqi": 50
+    },
+    "2027-01-02T15:00": {
+     "temp": -6.3,
+     "apparent": -12.2,
+     "wind": 5.4,
+     "precip": 35,
+     "code": 73,
+     "pm25": 16.3,
+     "aqi": 51
+    },
+    "2027-01-02T16:00": {
+     "temp": -6.9,
+     "apparent": -12.7,
+     "wind": 5.1,
+     "precip": 38,
+     "code": 73,
+     "pm25": 14.3,
+     "aqi": 52
+    },
+    "2027-01-02T17:00": {
+     "temp": -7.9,
+     "apparent": -13.4,
+     "wind": 4.5,
+     "precip": 41,
+     "code": 73,
+     "pm25": 11.0,
+     "aqi": 53
+    },
+    "2027-01-02T18:00": {
+     "temp": -8.8,
+     "apparent": -14.1,
+     "wind": 4.1,
+     "precip": 43,
+     "code": 73,
+     "pm25": 8.6,
+     "aqi": 54
+    },
+    "2027-01-03T08:00": {
+     "temp": -11.6,
+     "apparent": -16.1,
+     "wind": 1.6,
+     "precip": 3,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -10.8,
+     "apparent": -15.2,
+     "wind": 1.4,
+     "precip": 2,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -9.6,
+     "apparent": -13.9,
+     "wind": 1.5,
+     "precip": 1,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -8.1,
+     "apparent": -12.6,
+     "wind": 2.1,
+     "precip": 0,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -7.0,
+     "apparent": -11.8,
+     "wind": 2.9,
+     "precip": 0,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -6.5,
+     "apparent": -11.6,
+     "wind": 3.6,
+     "precip": 1,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -6.3,
+     "apparent": -11.8,
+     "wind": 4.2,
+     "precip": 3,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -6.3,
+     "apparent": -11.9,
+     "wind": 4.5,
+     "precip": 4,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -6.7,
+     "apparent": -12.0,
+     "wind": 4.2,
+     "precip": 4,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -7.2,
+     "apparent": -12.1,
+     "wind": 3.3,
+     "precip": 3,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -7.5,
+     "apparent": -12.0,
+     "wind": 2.8,
+     "precip": 2,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -6.3,
+     "tmin": -11.4
+    },
+    "2027-01-03": {
+     "tmax": -6.0,
+     "tmin": -14.1
+    }
+   },
+   "status": "ok"
+  },
+  "밴프-국립공원": {
+   "name": "밴프 국립공원",
+   "lat": 51.48813,
+   "lon": -115.93805,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -12.5,
+     "apparent": -16.6,
+     "wind": 1.1,
+     "precip": 0,
+     "code": 45,
+     "pm25": 1.8,
+     "aqi": 42
+    },
+    "2027-01-02T09:00": {
+     "temp": -13.2,
+     "apparent": -17.0,
+     "wind": 0.7,
+     "precip": 0,
+     "code": 45,
+     "pm25": 1.8,
+     "aqi": 42
+    },
+    "2027-01-02T10:00": {
+     "temp": -14.0,
+     "apparent": -17.9,
+     "wind": 0.5,
+     "precip": 0,
+     "code": 45,
+     "pm25": 1.7,
+     "aqi": 42
+    },
+    "2027-01-02T11:00": {
+     "temp": -15.0,
+     "apparent": -19.0,
+     "wind": 0.7,
+     "precip": 1,
+     "code": 45,
+     "pm25": 1.7,
+     "aqi": 42
+    },
+    "2027-01-02T12:00": {
+     "temp": -15.9,
+     "apparent": -20.0,
+     "wind": 0.8,
+     "precip": 2,
+     "code": 45,
+     "pm25": 1.6,
+     "aqi": 42
+    },
+    "2027-01-02T13:00": {
+     "temp": -16.7,
+     "apparent": -20.9,
+     "wind": 0.9,
+     "precip": 6,
+     "code": 45,
+     "pm25": 1.5,
+     "aqi": 42
+    },
+    "2027-01-02T14:00": {
+     "temp": -17.5,
+     "apparent": -21.8,
+     "wind": 0.9,
+     "precip": 10,
+     "code": 45,
+     "pm25": 1.5,
+     "aqi": 42
+    },
+    "2027-01-02T15:00": {
+     "temp": -17.7,
+     "apparent": -22.0,
+     "wind": 1.0,
+     "precip": 14,
+     "code": 45,
+     "pm25": 1.7,
+     "aqi": 42
+    },
+    "2027-01-02T16:00": {
+     "temp": -17.1,
+     "apparent": -21.5,
+     "wind": 1.0,
+     "precip": 15,
+     "code": 3,
+     "pm25": 1.8,
+     "aqi": 42
+    },
+    "2027-01-02T17:00": {
+     "temp": -15.9,
+     "apparent": -20.4,
+     "wind": 1.1,
+     "precip": 16,
+     "code": 3,
+     "pm25": 1.9,
+     "aqi": 42
+    },
+    "2027-01-02T18:00": {
+     "temp": -14.7,
+     "apparent": -19.2,
+     "wind": 1.1,
+     "precip": 16,
+     "code": 3,
+     "pm25": 2.0,
+     "aqi": 42
+    },
+    "2027-01-03T08:00": {
+     "temp": -12.1,
+     "apparent": -16.2,
+     "wind": 1.2,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -13.6,
+     "apparent": -17.6,
+     "wind": 1.0,
+     "precip": 12,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -14.2,
+     "apparent": -18.2,
+     "wind": 0.8,
+     "precip": 9,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -14.6,
+     "apparent": -18.6,
+     "wind": 0.7,
+     "precip": 6,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -14.8,
+     "apparent": -18.8,
+     "wind": 0.7,
+     "precip": 4,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -15.1,
+     "apparent": -19.1,
+     "wind": 0.8,
+     "precip": 4,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -15.3,
+     "apparent": -19.4,
+     "wind": 0.9,
+     "precip": 4,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -15.5,
+     "apparent": -19.7,
+     "wind": 1.1,
+     "precip": 4,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -15.8,
+     "apparent": -20.1,
+     "wind": 1.1,
+     "precip": 3,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -16.1,
+     "apparent": -20.4,
+     "wind": 1.1,
+     "precip": 1,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -16.4,
+     "apparent": -20.7,
+     "wind": 1.0,
+     "precip": 0,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -10.3,
+     "tmin": -17.7
+    },
+    "2027-01-03": {
+     "tmax": -9.3,
+     "tmin": -17.5
+    }
+   },
+   "status": "ok"
+  },
+  "세렝게티-국립공원": {
+   "name": "세렝게티 국립공원",
+   "lat": -2.37129,
+   "lon": 34.69838,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 20.5,
+     "apparent": 23.4,
+     "wind": 0.3,
+     "precip": 30,
+     "code": 80,
+     "pm25": 4.0,
+     "aqi": 25
+    },
+    "2027-01-02T09:00": {
+     "temp": 19.8,
+     "apparent": 22.3,
+     "wind": 0.9,
+     "precip": 27,
+     "code": 80,
+     "pm25": 3.9,
+     "aqi": 23
+    },
+    "2027-01-02T10:00": {
+     "temp": 19.4,
+     "apparent": 21.9,
+     "wind": 1.1,
+     "precip": 21,
+     "code": 51,
+     "pm25": 3.5,
+     "aqi": 22
+    },
+    "2027-01-02T11:00": {
+     "temp": 19.4,
+     "apparent": 21.9,
+     "wind": 1.1,
+     "precip": 14,
+     "code": 51,
+     "pm25": 2.9,
+     "aqi": 21
+    },
+    "2027-01-02T12:00": {
+     "temp": 19.8,
+     "apparent": 22.0,
+     "wind": 1.5,
+     "precip": 8,
+     "code": 51,
+     "pm25": 2.2,
+     "aqi": 20
+    },
+    "2027-01-02T13:00": {
+     "temp": 20.8,
+     "apparent": 22.1,
+     "wind": 2.9,
+     "precip": 5,
+     "code": 2,
+     "pm25": 1.7,
+     "aqi": 19
+    },
+    "2027-01-02T14:00": {
+     "temp": 22.1,
+     "apparent": 22.3,
+     "wind": 4.7,
+     "precip": 3,
+     "code": 2,
+     "pm25": 1.4,
+     "aqi": 18
+    },
+    "2027-01-02T15:00": {
+     "temp": 23.7,
+     "apparent": 23.2,
+     "wind": 5.8,
+     "precip": 2,
+     "code": 2,
+     "pm25": 1.4,
+     "aqi": 17
+    },
+    "2027-01-02T16:00": {
+     "temp": 25.6,
+     "apparent": 25.2,
+     "wind": 5.7,
+     "precip": 0,
+     "code": 51,
+     "pm25": 1.5,
+     "aqi": 17
+    },
+    "2027-01-02T17:00": {
+     "temp": 27.7,
+     "apparent": 28.3,
+     "wind": 5.0,
+     "precip": 0,
+     "code": 51,
+     "pm25": 1.5,
+     "aqi": 17
+    },
+    "2027-01-02T18:00": {
+     "temp": 29.4,
+     "apparent": 30.6,
+     "wind": 4.5,
+     "precip": 2,
+     "code": 51,
+     "pm25": 1.4,
+     "aqi": 18
+    },
+    "2027-01-03T08:00": {
+     "temp": 22.2,
+     "apparent": 21.4,
+     "wind": 6.1,
+     "precip": 19,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 22.1,
+     "apparent": 20.9,
+     "wind": 6.5,
+     "precip": 10,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 21.7,
+     "apparent": 20.8,
+     "wind": 5.8,
+     "precip": 5,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 21.1,
+     "apparent": 20.9,
+     "wind": 4.5,
+     "precip": 2,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 21.1,
+     "apparent": 21.3,
+     "wind": 3.9,
+     "precip": 0,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 22.0,
+     "apparent": 21.8,
+     "wind": 4.5,
+     "precip": 0,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 23.4,
+     "apparent": 22.5,
+     "wind": 5.7,
+     "precip": 0,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 24.8,
+     "apparent": 23.3,
+     "wind": 6.6,
+     "precip": 0,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 25.8,
+     "apparent": 24.2,
+     "wind": 7.2,
+     "precip": 5,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 26.7,
+     "apparent": 25.7,
+     "wind": 7.6,
+     "precip": 13,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 27.6,
+     "apparent": 26.9,
+     "wind": 7.8,
+     "precip": 24,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 31.7,
+     "tmin": 19.7
+    },
+    "2027-01-03": {
+     "tmax": 30.7,
+     "tmin": 20.9
+    }
+   },
+   "status": "ok"
+  },
+  "강릉-경포대해수욕장": {
+   "name": "강릉 경포대해수욕장",
+   "lat": 37.80448,
+   "lon": 128.9053,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -3.4,
+     "apparent": -8.6,
+     "wind": 2.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.9,
+     "aqi": 31
+    },
+    "2027-01-02T09:00": {
+     "temp": -2.9,
+     "apparent": -8.0,
+     "wind": 2.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.4,
+     "aqi": 32
+    },
+    "2027-01-02T10:00": {
+     "temp": -1.8,
+     "apparent": -6.7,
+     "wind": 2.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.1,
+     "aqi": 32
+    },
+    "2027-01-02T11:00": {
+     "temp": -0.4,
+     "apparent": -5.1,
+     "wind": 2.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.3,
+     "aqi": 32
+    },
+    "2027-01-02T12:00": {
+     "temp": 0.6,
+     "apparent": -4.2,
+     "wind": 2.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.7,
+     "aqi": 33
+    },
+    "2027-01-02T13:00": {
+     "temp": 1.0,
+     "apparent": -3.8,
+     "wind": 2.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.2,
+     "aqi": 34
+    },
+    "2027-01-02T14:00": {
+     "temp": 1.0,
+     "apparent": -3.9,
+     "wind": 2.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.8,
+     "aqi": 35
+    },
+    "2027-01-02T15:00": {
+     "temp": 0.6,
+     "apparent": -4.3,
+     "wind": 2.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 10.4,
+     "aqi": 37
+    },
+    "2027-01-02T16:00": {
+     "temp": -0.4,
+     "apparent": -5.2,
+     "wind": 2.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.5,
+     "aqi": 38
+    },
+    "2027-01-02T17:00": {
+     "temp": -1.9,
+     "apparent": -6.5,
+     "wind": 2.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.9,
+     "aqi": 39
+    },
+    "2027-01-02T18:00": {
+     "temp": -3.1,
+     "apparent": -7.8,
+     "wind": 2.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.2,
+     "aqi": 40
+    },
+    "2027-01-03T08:00": {
+     "temp": -7.2,
+     "apparent": -11.8,
+     "wind": 1.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -5.7,
+     "apparent": -10.4,
+     "wind": 2.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -3.5,
+     "apparent": -8.0,
+     "wind": 1.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -1.0,
+     "apparent": -5.2,
+     "wind": 1.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 0.9,
+     "apparent": -3.0,
+     "wind": 0.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 1.8,
+     "apparent": -1.8,
+     "wind": 0.2,
+     "precip": 1,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 2.2,
+     "apparent": -1.7,
+     "wind": 0.8,
+     "precip": 2,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 2.2,
+     "apparent": -1.8,
+     "wind": 1.1,
+     "precip": 2,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 1.6,
+     "apparent": -2.3,
+     "wind": 1.1,
+     "precip": 1,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 0.6,
+     "apparent": -3.1,
+     "wind": 1.1,
+     "precip": 0,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.1,
+     "apparent": -3.8,
+     "wind": 1.2,
+     "precip": 0,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 1.0,
+     "tmin": -6.9
+    },
+    "2027-01-03": {
+     "tmax": 2.5,
+     "tmin": -9.1
+    }
+   },
+   "status": "ok"
+  },
+  "제주-협재해수욕장": {
+   "name": "제주 협재해수욕장",
+   "lat": 33.39511,
+   "lon": 126.24028,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 5.5,
+     "apparent": -0.5,
+     "wind": 7.0,
+     "precip": 35,
+     "code": 3,
+     "pm25": 11.0,
+     "aqi": 44
+    },
+    "2027-01-02T09:00": {
+     "temp": 5.9,
+     "apparent": -0.1,
+     "wind": 6.8,
+     "precip": 33,
+     "code": 3,
+     "pm25": 11.8,
+     "aqi": 45
+    },
+    "2027-01-02T10:00": {
+     "temp": 6.1,
+     "apparent": 0.2,
+     "wind": 6.8,
+     "precip": 29,
+     "code": 3,
+     "pm25": 12.3,
+     "aqi": 46
+    },
+    "2027-01-02T11:00": {
+     "temp": 6.4,
+     "apparent": 0.3,
+     "wind": 6.9,
+     "precip": 24,
+     "code": 3,
+     "pm25": 13.3,
+     "aqi": 47
+    },
+    "2027-01-02T12:00": {
+     "temp": 6.6,
+     "apparent": 0.5,
+     "wind": 7.0,
+     "precip": 20,
+     "code": 3,
+     "pm25": 14.5,
+     "aqi": 49
+    },
+    "2027-01-02T13:00": {
+     "temp": 6.8,
+     "apparent": 0.7,
+     "wind": 7.1,
+     "precip": 18,
+     "code": 3,
+     "pm25": 14.9,
+     "aqi": 50
+    },
+    "2027-01-02T14:00": {
+     "temp": 7.1,
+     "apparent": 0.9,
+     "wind": 7.3,
+     "precip": 16,
+     "code": 3,
+     "pm25": 14.9,
+     "aqi": 51
+    },
+    "2027-01-02T15:00": {
+     "temp": 7.2,
+     "apparent": 0.9,
+     "wind": 7.5,
+     "precip": 16,
+     "code": 3,
+     "pm25": 15.3,
+     "aqi": 52
+    },
+    "2027-01-02T16:00": {
+     "temp": 7.2,
+     "apparent": 0.9,
+     "wind": 7.7,
+     "precip": 17,
+     "code": 3,
+     "pm25": 15.9,
+     "aqi": 52
+    },
+    "2027-01-02T17:00": {
+     "temp": 7.2,
+     "apparent": 0.7,
+     "wind": 7.8,
+     "precip": 18,
+     "code": 3,
+     "pm25": 16.7,
+     "aqi": 53
+    },
+    "2027-01-02T18:00": {
+     "temp": 7.1,
+     "apparent": 0.6,
+     "wind": 7.9,
+     "precip": 20,
+     "code": 2,
+     "pm25": 16.8,
+     "aqi": 54
+    },
+    "2027-01-03T08:00": {
+     "temp": 6.0,
+     "apparent": 0.4,
+     "wind": 6.1,
+     "precip": 25,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 6.2,
+     "apparent": 0.7,
+     "wind": 5.9,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 6.5,
+     "apparent": 1.2,
+     "wind": 5.6,
+     "precip": 17,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 6.9,
+     "apparent": 1.8,
+     "wind": 5.3,
+     "precip": 19,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 7.2,
+     "apparent": 2.2,
+     "wind": 5.2,
+     "precip": 20,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 7.4,
+     "apparent": 2.5,
+     "wind": 5.2,
+     "precip": 20,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 7.6,
+     "apparent": 2.7,
+     "wind": 5.3,
+     "precip": 19,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 7.8,
+     "apparent": 2.9,
+     "wind": 5.4,
+     "precip": 18,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 8.0,
+     "apparent": 3.0,
+     "wind": 5.4,
+     "precip": 17,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 8.2,
+     "apparent": 3.1,
+     "wind": 5.4,
+     "precip": 16,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 8.4,
+     "apparent": 3.3,
+     "wind": 5.4,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 7.3,
+     "tmin": 3.6
+    },
+    "2027-01-03": {
+     "tmax": 8.8,
+     "tmin": 5.0
+    }
+   },
+   "status": "ok"
+  },
+  "제주-함덕해수욕장": {
+   "name": "제주 함덕해수욕장",
+   "lat": 33.54319,
+   "lon": 126.66988,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 4.4,
+     "apparent": -2.0,
+     "wind": 7.9,
+     "precip": 43,
+     "code": 3,
+     "pm25": 10.6,
+     "aqi": 36
+    },
+    "2027-01-02T09:00": {
+     "temp": 4.7,
+     "apparent": -1.6,
+     "wind": 7.8,
+     "precip": 39,
+     "code": 3,
+     "pm25": 10.5,
+     "aqi": 37
+    },
+    "2027-01-02T10:00": {
+     "temp": 5.2,
+     "apparent": -1.3,
+     "wind": 7.9,
+     "precip": 36,
+     "code": 3,
+     "pm25": 11.1,
+     "aqi": 38
+    },
+    "2027-01-02T11:00": {
+     "temp": 5.6,
+     "apparent": -1.0,
+     "wind": 8.3,
+     "precip": 33,
+     "code": 3,
+     "pm25": 11.5,
+     "aqi": 39
+    },
+    "2027-01-02T12:00": {
+     "temp": 6.0,
+     "apparent": -0.8,
+     "wind": 8.6,
+     "precip": 31,
+     "code": 2,
+     "pm25": 11.8,
+     "aqi": 40
+    },
+    "2027-01-02T13:00": {
+     "temp": 6.2,
+     "apparent": -0.7,
+     "wind": 8.8,
+     "precip": 29,
+     "code": 3,
+     "pm25": 12.1,
+     "aqi": 41
+    },
+    "2027-01-02T14:00": {
+     "temp": 6.2,
+     "apparent": -0.8,
+     "wind": 8.9,
+     "precip": 28,
+     "code": 3,
+     "pm25": 12.7,
+     "aqi": 43
+    },
+    "2027-01-02T15:00": {
+     "temp": 6.3,
+     "apparent": -0.8,
+     "wind": 9.0,
+     "precip": 27,
+     "code": 3,
+     "pm25": 14.0,
+     "aqi": 45
+    },
+    "2027-01-02T16:00": {
+     "temp": 6.3,
+     "apparent": -0.8,
+     "wind": 9.1,
+     "precip": 26,
+     "code": 3,
+     "pm25": 15.0,
+     "aqi": 47
+    },
+    "2027-01-02T17:00": {
+     "temp": 6.3,
+     "apparent": -0.8,
+     "wind": 9.2,
+     "precip": 24,
+     "code": 3,
+     "pm25": 15.8,
+     "aqi": 49
+    },
+    "2027-01-02T18:00": {
+     "temp": 6.2,
+     "apparent": -0.9,
+     "wind": 9.2,
+     "precip": 24,
+     "code": 3,
+     "pm25": 15.5,
+     "aqi": 51
+    },
+    "2027-01-03T08:00": {
+     "temp": 5.0,
+     "apparent": -1.0,
+     "wind": 7.0,
+     "precip": 25,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 5.4,
+     "apparent": -0.6,
+     "wind": 6.8,
+     "precip": 25,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 5.7,
+     "apparent": -0.1,
+     "wind": 6.7,
+     "precip": 23,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 6.0,
+     "apparent": 0.2,
+     "wind": 6.6,
+     "precip": 21,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 6.3,
+     "apparent": 0.6,
+     "wind": 6.5,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 6.5,
+     "apparent": 0.9,
+     "wind": 6.4,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 6.7,
+     "apparent": 1.3,
+     "wind": 6.3,
+     "precip": 10,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 6.8,
+     "apparent": 1.6,
+     "wind": 6.0,
+     "precip": 8,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 6.7,
+     "apparent": 1.9,
+     "wind": 5.4,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 6.5,
+     "apparent": 2.0,
+     "wind": 4.8,
+     "precip": 19,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 6.4,
+     "apparent": 2.1,
+     "wind": 4.4,
+     "precip": 24,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 6.3,
+     "tmin": 2.5
+    },
+    "2027-01-03": {
+     "tmax": 7.1,
+     "tmin": 4.0
+    }
+   },
+   "status": "ok"
+  },
+  "isla-pasion": {
+   "name": "Isla Pasion",
+   "lat": 21.50159,
+   "lon": -87.38835,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 21.7,
+     "apparent": 22.6,
+     "wind": 2.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.7,
+     "aqi": 52
+    },
+    "2027-01-02T09:00": {
+     "temp": 20.7,
+     "apparent": 21.7,
+     "wind": 2.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.5,
+     "aqi": 52
+    },
+    "2027-01-02T10:00": {
+     "temp": 20.2,
+     "apparent": 21.2,
+     "wind": 2.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.2,
+     "aqi": 52
+    },
+    "2027-01-02T11:00": {
+     "temp": 20.0,
+     "apparent": 21.0,
+     "wind": 2.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.5,
+     "aqi": 52
+    },
+    "2027-01-02T12:00": {
+     "temp": 19.9,
+     "apparent": 20.8,
+     "wind": 2.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.0,
+     "aqi": 51
+    },
+    "2027-01-02T13:00": {
+     "temp": 19.9,
+     "apparent": 20.8,
+     "wind": 2.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.9,
+     "aqi": 51
+    },
+    "2027-01-02T14:00": {
+     "temp": 20.0,
+     "apparent": 20.8,
+     "wind": 3.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.8,
+     "aqi": 51
+    },
+    "2027-01-02T15:00": {
+     "temp": 20.1,
+     "apparent": 20.8,
+     "wind": 3.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.3,
+     "aqi": 51
+    },
+    "2027-01-02T16:00": {
+     "temp": 20.1,
+     "apparent": 20.8,
+     "wind": 3.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.6,
+     "aqi": 51
+    },
+    "2027-01-02T17:00": {
+     "temp": 20.0,
+     "apparent": 20.8,
+     "wind": 2.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.0,
+     "aqi": 51
+    },
+    "2027-01-02T18:00": {
+     "temp": 19.7,
+     "apparent": 20.6,
+     "wind": 2.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.1,
+     "aqi": 51
+    },
+    "2027-01-03T08:00": {
+     "temp": 23.9,
+     "apparent": 24.9,
+     "wind": 3.6,
+     "precip": 5,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 23.0,
+     "apparent": 23.9,
+     "wind": 3.6,
+     "precip": 4,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 22.1,
+     "apparent": 23.2,
+     "wind": 3.6,
+     "precip": 3,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 21.2,
+     "apparent": 22.6,
+     "wind": 3.3,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 20.4,
+     "apparent": 22.0,
+     "wind": 3.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 20.0,
+     "apparent": 21.6,
+     "wind": 3.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 19.7,
+     "apparent": 21.3,
+     "wind": 2.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 19.6,
+     "apparent": 21.1,
+     "wind": 2.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 19.6,
+     "apparent": 21.0,
+     "wind": 2.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 19.6,
+     "apparent": 20.8,
+     "wind": 2.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 19.7,
+     "apparent": 20.7,
+     "wind": 3.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 24.4,
+     "tmin": 17.5
+    },
+    "2027-01-03": {
+     "tmax": 27.5,
+     "tmin": 19.5
+    }
+   },
+   "status": "ok"
+  },
+  "부산-해운대해수욕장": {
+   "name": "부산 해운대해수욕장",
+   "lat": 35.15918,
+   "lon": 129.15903,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 0.2,
+     "apparent": -4.9,
+     "wind": 4.1,
+     "precip": 0,
+     "code": 2,
+     "pm25": 13.8,
+     "aqi": 39
+    },
+    "2027-01-02T09:00": {
+     "temp": 1.1,
+     "apparent": -4.2,
+     "wind": 4.6,
+     "precip": 0,
+     "code": 2,
+     "pm25": 11.8,
+     "aqi": 41
+    },
+    "2027-01-02T10:00": {
+     "temp": 1.9,
+     "apparent": -3.5,
+     "wind": 4.8,
+     "precip": 0,
+     "code": 2,
+     "pm25": 11.5,
+     "aqi": 42
+    },
+    "2027-01-02T11:00": {
+     "temp": 2.7,
+     "apparent": -2.7,
+     "wind": 4.8,
+     "precip": 0,
+     "code": 2,
+     "pm25": 12.3,
+     "aqi": 43
+    },
+    "2027-01-02T12:00": {
+     "temp": 3.3,
+     "apparent": -2.1,
+     "wind": 4.9,
+     "precip": 0,
+     "code": 2,
+     "pm25": 13.3,
+     "aqi": 44
+    },
+    "2027-01-02T13:00": {
+     "temp": 3.7,
+     "apparent": -2.0,
+     "wind": 5.5,
+     "precip": 0,
+     "code": 2,
+     "pm25": 14.5,
+     "aqi": 46
+    },
+    "2027-01-02T14:00": {
+     "temp": 4.0,
+     "apparent": -2.2,
+     "wind": 6.3,
+     "precip": 0,
+     "code": 3,
+     "pm25": 15.3,
+     "aqi": 48
+    },
+    "2027-01-02T15:00": {
+     "temp": 4.0,
+     "apparent": -2.4,
+     "wind": 6.7,
+     "precip": 0,
+     "code": 3,
+     "pm25": 16.0,
+     "aqi": 50
+    },
+    "2027-01-02T16:00": {
+     "temp": 3.4,
+     "apparent": -2.6,
+     "wind": 5.9,
+     "precip": 0,
+     "code": 3,
+     "pm25": 17.0,
+     "aqi": 51
+    },
+    "2027-01-02T17:00": {
+     "temp": 2.5,
+     "apparent": -2.8,
+     "wind": 4.8,
+     "precip": 0,
+     "code": 3,
+     "pm25": 17.9,
+     "aqi": 52
+    },
+    "2027-01-02T18:00": {
+     "temp": 1.6,
+     "apparent": -3.2,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 3,
+     "pm25": 17.5,
+     "aqi": 53
+    },
+    "2027-01-03T08:00": {
+     "temp": -3.5,
+     "apparent": -7.9,
+     "wind": 1.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -2.8,
+     "apparent": -7.1,
+     "wind": 1.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -1.7,
+     "apparent": -6.1,
+     "wind": 2.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -0.2,
+     "apparent": -5.0,
+     "wind": 2.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 1.0,
+     "apparent": -4.0,
+     "wind": 2.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 2.0,
+     "apparent": -2.9,
+     "wind": 3.1,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 2.7,
+     "apparent": -2.3,
+     "wind": 3.4,
+     "precip": 0,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 2.9,
+     "apparent": -2.0,
+     "wind": 3.4,
+     "precip": 0,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 2.2,
+     "apparent": -2.3,
+     "wind": 2.9,
+     "precip": 0,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 1.0,
+     "apparent": -3.0,
+     "wind": 2.0,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 0.1,
+     "apparent": -3.7,
+     "wind": 1.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 4.1,
+     "tmin": -5.1
+    },
+    "2027-01-03": {
+     "tmax": 2.9,
+     "tmin": -4.4
+    }
+   },
+   "status": "ok"
+  },
+  "n서울타워": {
+   "name": "N서울타워",
+   "lat": 37.55127,
+   "lon": 126.98828,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -10.1,
+     "apparent": -14.0,
+     "wind": 0.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 56.1,
+     "aqi": 69
+    },
+    "2027-01-02T09:00": {
+     "temp": -9.4,
+     "apparent": -13.4,
+     "wind": 0.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 56.3,
+     "aqi": 73
+    },
+    "2027-01-02T10:00": {
+     "temp": -8.1,
+     "apparent": -12.0,
+     "wind": 0.7,
+     "precip": 1,
+     "code": 0,
+     "pm25": 45.3,
+     "aqi": 77
+    },
+    "2027-01-02T11:00": {
+     "temp": -6.4,
+     "apparent": -10.6,
+     "wind": 1.1,
+     "precip": 1,
+     "code": 0,
+     "pm25": 27.7,
+     "aqi": 80
+    },
+    "2027-01-02T12:00": {
+     "temp": -5.0,
+     "apparent": -9.7,
+     "wind": 2.0,
+     "precip": 2,
+     "code": 0,
+     "pm25": 15.9,
+     "aqi": 81
+    },
+    "2027-01-02T13:00": {
+     "temp": -4.1,
+     "apparent": -9.4,
+     "wind": 3.1,
+     "precip": 2,
+     "code": 1,
+     "pm25": 11.9,
+     "aqi": 82
+    },
+    "2027-01-02T14:00": {
+     "temp": -3.6,
+     "apparent": -9.5,
+     "wind": 4.4,
+     "precip": 2,
+     "code": 2,
+     "pm25": 9.6,
+     "aqi": 82
+    },
+    "2027-01-02T15:00": {
+     "temp": -3.5,
+     "apparent": -9.8,
+     "wind": 5.2,
+     "precip": 2,
+     "code": 3,
+     "pm25": 7.9,
+     "aqi": 83
+    },
+    "2027-01-02T16:00": {
+     "temp": -4.2,
+     "apparent": -10.5,
+     "wind": 5.2,
+     "precip": 1,
+     "code": 2,
+     "pm25": 6.4,
+     "aqi": 83
+    },
+    "2027-01-02T17:00": {
+     "temp": -5.4,
+     "apparent": -11.4,
+     "wind": 4.8,
+     "precip": 1,
+     "code": 1,
+     "pm25": 6.1,
+     "aqi": 83
+    },
+    "2027-01-02T18:00": {
+     "temp": -6.4,
+     "apparent": -12.3,
+     "wind": 4.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.4,
+     "aqi": 83
+    },
+    "2027-01-03T08:00": {
+     "temp": -11.7,
+     "apparent": -15.9,
+     "wind": 0.7,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -10.8,
+     "apparent": -15.3,
+     "wind": 1.3,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -9.0,
+     "apparent": -13.5,
+     "wind": 1.4,
+     "precip": 4,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -6.7,
+     "apparent": -11.0,
+     "wind": 1.2,
+     "precip": 7,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -4.7,
+     "apparent": -8.8,
+     "wind": 0.8,
+     "precip": 10,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -3.4,
+     "apparent": -7.4,
+     "wind": 0.8,
+     "precip": 11,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -2.4,
+     "apparent": -7.0,
+     "wind": 2.3,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -1.9,
+     "apparent": -6.8,
+     "wind": 3.4,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -1.9,
+     "apparent": -6.9,
+     "wind": 3.8,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -2.3,
+     "apparent": -7.3,
+     "wind": 3.9,
+     "precip": 24,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -2.6,
+     "apparent": -7.3,
+     "wind": 3.6,
+     "precip": 27,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -3.5,
+     "tmin": -10.9
+    },
+    "2027-01-03": {
+     "tmax": -1.4,
+     "tmin": -12.6
+    }
+   },
+   "status": "ok"
+  },
+  "서울숲": {
+   "name": "서울숲",
+   "lat": 37.54359,
+   "lon": 127.04474,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -7.7,
+     "apparent": -11.7,
+     "wind": 1.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 54.0,
+     "aqi": 70
+    },
+    "2027-01-02T09:00": {
+     "temp": -7.0,
+     "apparent": -11.0,
+     "wind": 1.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": 54.5,
+     "aqi": 73
+    },
+    "2027-01-02T10:00": {
+     "temp": -5.7,
+     "apparent": -9.9,
+     "wind": 1.3,
+     "precip": 1,
+     "code": 0,
+     "pm25": 39.6,
+     "aqi": 77
+    },
+    "2027-01-02T11:00": {
+     "temp": -4.2,
+     "apparent": -8.6,
+     "wind": 1.6,
+     "precip": 1,
+     "code": 0,
+     "pm25": 27.8,
+     "aqi": 79
+    },
+    "2027-01-02T12:00": {
+     "temp": -3.0,
+     "apparent": -7.7,
+     "wind": 2.2,
+     "precip": 2,
+     "code": 0,
+     "pm25": 19.9,
+     "aqi": 81
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.2,
+     "apparent": -7.4,
+     "wind": 3.1,
+     "precip": 2,
+     "code": 0,
+     "pm25": 15.3,
+     "aqi": 81
+    },
+    "2027-01-02T14:00": {
+     "temp": -1.8,
+     "apparent": -7.5,
+     "wind": 4.3,
+     "precip": 2,
+     "code": 1,
+     "pm25": 12.0,
+     "aqi": 82
+    },
+    "2027-01-02T15:00": {
+     "temp": -1.7,
+     "apparent": -7.9,
+     "wind": 5.0,
+     "precip": 2,
+     "code": 1,
+     "pm25": 9.8,
+     "aqi": 82
+    },
+    "2027-01-02T16:00": {
+     "temp": -2.3,
+     "apparent": -8.4,
+     "wind": 5.0,
+     "precip": 1,
+     "code": 1,
+     "pm25": 8.3,
+     "aqi": 83
+    },
+    "2027-01-02T17:00": {
+     "temp": -3.4,
+     "apparent": -9.3,
+     "wind": 4.6,
+     "precip": 1,
+     "code": 0,
+     "pm25": 7.7,
+     "aqi": 83
+    },
+    "2027-01-02T18:00": {
+     "temp": -4.4,
+     "apparent": -10.0,
+     "wind": 4.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.2,
+     "aqi": 82
+    },
+    "2027-01-03T08:00": {
+     "temp": -9.6,
+     "apparent": -13.4,
+     "wind": 0.2,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -8.7,
+     "apparent": -12.8,
+     "wind": 0.8,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -6.7,
+     "apparent": -10.9,
+     "wind": 0.8,
+     "precip": 4,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -4.2,
+     "apparent": -8.3,
+     "wind": 0.8,
+     "precip": 7,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -2.2,
+     "apparent": -6.0,
+     "wind": 0.5,
+     "precip": 10,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -1.0,
+     "apparent": -4.9,
+     "wind": 0.9,
+     "precip": 11,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -0.3,
+     "apparent": -4.8,
+     "wind": 2.4,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 0.0,
+     "apparent": -4.9,
+     "wind": 3.5,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -0.0,
+     "apparent": -5.0,
+     "wind": 4.0,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -0.4,
+     "apparent": -5.4,
+     "wind": 4.2,
+     "precip": 24,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.5,
+     "apparent": -5.3,
+     "wind": 4.0,
+     "precip": 27,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -1.5,
+     "tmin": -8.6
+    },
+    "2027-01-03": {
+     "tmax": 0.5,
+     "tmin": -10.1
+    }
+   },
+   "status": "ok"
+  },
+  "에펠탑": {
+   "name": "에펠탑",
+   "lat": 48.85826,
+   "lon": 2.2945,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 4.5,
+     "apparent": 0.9,
+     "wind": 3.5,
+     "precip": 65,
+     "code": 2,
+     "pm25": 1.5,
+     "aqi": 34
+    },
+    "2027-01-02T09:00": {
+     "temp": 4.1,
+     "apparent": 0.8,
+     "wind": 2.9,
+     "precip": 60,
+     "code": 2,
+     "pm25": 1.3,
+     "aqi": 34
+    },
+    "2027-01-02T10:00": {
+     "temp": 3.8,
+     "apparent": 0.8,
+     "wind": 2.5,
+     "precip": 55,
+     "code": 2,
+     "pm25": 1.7,
+     "aqi": 34
+    },
+    "2027-01-02T11:00": {
+     "temp": 3.6,
+     "apparent": 0.7,
+     "wind": 2.3,
+     "precip": 50,
+     "code": 2,
+     "pm25": 4.0,
+     "aqi": 35
+    },
+    "2027-01-02T12:00": {
+     "temp": 3.4,
+     "apparent": 0.6,
+     "wind": 2.1,
+     "precip": 45,
+     "code": 2,
+     "pm25": 6.4,
+     "aqi": 35
+    },
+    "2027-01-02T13:00": {
+     "temp": 3.1,
+     "apparent": 0.3,
+     "wind": 1.8,
+     "precip": 40,
+     "code": 3,
+     "pm25": 10.1,
+     "aqi": 35
+    },
+    "2027-01-02T14:00": {
+     "temp": 2.7,
+     "apparent": -0.0,
+     "wind": 1.6,
+     "precip": 36,
+     "code": 3,
+     "pm25": 12.0,
+     "aqi": 35
+    },
+    "2027-01-02T15:00": {
+     "temp": 2.4,
+     "apparent": -0.2,
+     "wind": 1.4,
+     "precip": 33,
+     "code": 3,
+     "pm25": 9.4,
+     "aqi": 35
+    },
+    "2027-01-02T16:00": {
+     "temp": 2.1,
+     "apparent": -0.4,
+     "wind": 1.1,
+     "precip": 31,
+     "code": 45,
+     "pm25": 4.4,
+     "aqi": 35
+    },
+    "2027-01-02T17:00": {
+     "temp": 1.8,
+     "apparent": -0.5,
+     "wind": 0.8,
+     "precip": 31,
+     "code": 45,
+     "pm25": 3.1,
+     "aqi": 35
+    },
+    "2027-01-02T18:00": {
+     "temp": 2.0,
+     "apparent": -0.2,
+     "wind": 0.7,
+     "precip": 31,
+     "code": 45,
+     "pm25": 3.9,
+     "aqi": 34
+    },
+    "2027-01-03T08:00": {
+     "temp": 9.2,
+     "apparent": 6.0,
+     "wind": 4.6,
+     "precip": 54,
+     "code": 61,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 8.3,
+     "apparent": 4.5,
+     "wind": 5.2,
+     "precip": 53,
+     "code": 61,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 6.8,
+     "apparent": 3.0,
+     "wind": 4.5,
+     "precip": 52,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 4.9,
+     "apparent": 1.0,
+     "wind": 4.2,
+     "precip": 50,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 3.6,
+     "apparent": -0.8,
+     "wind": 4.7,
+     "precip": 48,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 3.4,
+     "apparent": -1.0,
+     "wind": 4.8,
+     "precip": 46,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 3.8,
+     "apparent": -0.5,
+     "wind": 4.6,
+     "precip": 43,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 4.2,
+     "apparent": 0.0,
+     "wind": 4.5,
+     "precip": 41,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 4.4,
+     "apparent": 0.1,
+     "wind": 4.7,
+     "precip": 39,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 4.6,
+     "apparent": 0.2,
+     "wind": 4.9,
+     "precip": 36,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 4.9,
+     "apparent": 0.3,
+     "wind": 5.1,
+     "precip": 34,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 8.4,
+     "tmin": 1.8
+    },
+    "2027-01-03": {
+     "tmax": 10.6,
+     "tmin": 3.4
+    }
+   },
+   "status": "ok"
+  },
+  "서울식물원": {
+   "name": "서울식물원",
+   "lat": 37.57107,
+   "lon": 126.83466,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -8.2,
+     "apparent": -11.7,
+     "wind": 0.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 56.1,
+     "aqi": 69
+    },
+    "2027-01-02T09:00": {
+     "temp": -7.6,
+     "apparent": -11.0,
+     "wind": 0.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 56.3,
+     "aqi": 73
+    },
+    "2027-01-02T10:00": {
+     "temp": -6.2,
+     "apparent": -9.7,
+     "wind": 0.2,
+     "precip": 1,
+     "code": 0,
+     "pm25": 45.3,
+     "aqi": 77
+    },
+    "2027-01-02T11:00": {
+     "temp": -4.3,
+     "apparent": -8.3,
+     "wind": 1.0,
+     "precip": 3,
+     "code": 0,
+     "pm25": 27.7,
+     "aqi": 80
+    },
+    "2027-01-02T12:00": {
+     "temp": -2.8,
+     "apparent": -7.3,
+     "wind": 1.8,
+     "precip": 4,
+     "code": 1,
+     "pm25": 15.9,
+     "aqi": 81
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.0,
+     "apparent": -7.1,
+     "wind": 2.9,
+     "precip": 4,
+     "code": 1,
+     "pm25": 11.9,
+     "aqi": 82
+    },
+    "2027-01-02T14:00": {
+     "temp": -1.7,
+     "apparent": -7.3,
+     "wind": 4.2,
+     "precip": 4,
+     "code": 2,
+     "pm25": 9.6,
+     "aqi": 82
+    },
+    "2027-01-02T15:00": {
+     "temp": -1.8,
+     "apparent": -7.8,
+     "wind": 4.9,
+     "precip": 4,
+     "code": 2,
+     "pm25": 7.9,
+     "aqi": 83
+    },
+    "2027-01-02T16:00": {
+     "temp": -2.6,
+     "apparent": -8.5,
+     "wind": 4.8,
+     "precip": 3,
+     "code": 1,
+     "pm25": 6.4,
+     "aqi": 83
+    },
+    "2027-01-02T17:00": {
+     "temp": -3.9,
+     "apparent": -9.6,
+     "wind": 4.3,
+     "precip": 1,
+     "code": 1,
+     "pm25": 6.1,
+     "aqi": 83
+    },
+    "2027-01-02T18:00": {
+     "temp": -5.0,
+     "apparent": -10.4,
+     "wind": 3.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.4,
+     "aqi": 83
+    },
+    "2027-01-03T08:00": {
+     "temp": -10.2,
+     "apparent": -14.7,
+     "wind": 1.7,
+     "precip": 3,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -9.3,
+     "apparent": -14.1,
+     "wind": 2.3,
+     "precip": 4,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -7.4,
+     "apparent": -12.2,
+     "wind": 2.3,
+     "precip": 5,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -5.0,
+     "apparent": -9.6,
+     "wind": 1.8,
+     "precip": 6,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -3.0,
+     "apparent": -7.2,
+     "wind": 1.2,
+     "precip": 8,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -1.7,
+     "apparent": -5.8,
+     "wind": 1.3,
+     "precip": 11,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -0.7,
+     "apparent": -5.2,
+     "wind": 2.6,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -0.1,
+     "apparent": -4.9,
+     "wind": 3.5,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 0.1,
+     "apparent": -4.5,
+     "wind": 3.6,
+     "precip": 22,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -0.1,
+     "apparent": -4.4,
+     "wind": 3.3,
+     "precip": 27,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.2,
+     "apparent": -4.3,
+     "wind": 2.9,
+     "precip": 29,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -1.7,
+     "tmin": -8.8
+    },
+    "2027-01-03": {
+     "tmax": 1.1,
+     "tmin": -10.9
+    }
+   },
+   "status": "ok"
+  },
+  "제주-화산섬과-용암동굴": {
+   "name": "제주 화산섬과 용암동굴",
+   "lat": 33.52825,
+   "lon": 126.77013,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 4.1,
+     "apparent": -2.9,
+     "wind": 8.6,
+     "precip": 43,
+     "code": 3,
+     "pm25": 10.6,
+     "aqi": 36
+    },
+    "2027-01-02T09:00": {
+     "temp": 4.4,
+     "apparent": -2.4,
+     "wind": 8.4,
+     "precip": 39,
+     "code": 3,
+     "pm25": 10.5,
+     "aqi": 37
+    },
+    "2027-01-02T10:00": {
+     "temp": 4.9,
+     "apparent": -2.1,
+     "wind": 8.6,
+     "precip": 36,
+     "code": 3,
+     "pm25": 11.1,
+     "aqi": 38
+    },
+    "2027-01-02T11:00": {
+     "temp": 5.4,
+     "apparent": -1.8,
+     "wind": 9.1,
+     "precip": 33,
+     "code": 2,
+     "pm25": 11.5,
+     "aqi": 39
+    },
+    "2027-01-02T12:00": {
+     "temp": 5.8,
+     "apparent": -1.6,
+     "wind": 9.4,
+     "precip": 31,
+     "code": 2,
+     "pm25": 11.8,
+     "aqi": 40
+    },
+    "2027-01-02T13:00": {
+     "temp": 6.0,
+     "apparent": -1.6,
+     "wind": 9.6,
+     "precip": 29,
+     "code": 2,
+     "pm25": 12.1,
+     "aqi": 41
+    },
+    "2027-01-02T14:00": {
+     "temp": 6.0,
+     "apparent": -1.7,
+     "wind": 9.8,
+     "precip": 28,
+     "code": 3,
+     "pm25": 12.7,
+     "aqi": 43
+    },
+    "2027-01-02T15:00": {
+     "temp": 5.9,
+     "apparent": -1.8,
+     "wind": 9.9,
+     "precip": 27,
+     "code": 3,
+     "pm25": 14.0,
+     "aqi": 45
+    },
+    "2027-01-02T16:00": {
+     "temp": 5.9,
+     "apparent": -1.8,
+     "wind": 9.8,
+     "precip": 26,
+     "code": 3,
+     "pm25": 15.0,
+     "aqi": 47
+    },
+    "2027-01-02T17:00": {
+     "temp": 5.9,
+     "apparent": -1.7,
+     "wind": 9.8,
+     "precip": 24,
+     "code": 3,
+     "pm25": 15.8,
+     "aqi": 49
+    },
+    "2027-01-02T18:00": {
+     "temp": 5.8,
+     "apparent": -1.8,
+     "wind": 9.8,
+     "precip": 24,
+     "code": 3,
+     "pm25": 15.5,
+     "aqi": 51
+    },
+    "2027-01-03T08:00": {
+     "temp": 4.6,
+     "apparent": -1.8,
+     "wind": 7.5,
+     "precip": 25,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 5.0,
+     "apparent": -1.3,
+     "wind": 7.2,
+     "precip": 25,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 5.3,
+     "apparent": -0.9,
+     "wind": 7.0,
+     "precip": 23,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 5.6,
+     "apparent": -0.5,
+     "wind": 6.9,
+     "precip": 21,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 5.9,
+     "apparent": -0.2,
+     "wind": 6.8,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 6.2,
+     "apparent": 0.1,
+     "wind": 6.8,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 6.4,
+     "apparent": 0.5,
+     "wind": 6.8,
+     "precip": 10,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 6.5,
+     "apparent": 0.8,
+     "wind": 6.5,
+     "precip": 8,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 6.4,
+     "apparent": 1.1,
+     "wind": 5.8,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 6.2,
+     "apparent": 1.4,
+     "wind": 5.0,
+     "precip": 19,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 6.0,
+     "apparent": 1.6,
+     "wind": 4.4,
+     "precip": 24,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 6.0,
+     "tmin": 2.1
+    },
+    "2027-01-03": {
+     "tmax": 6.6,
+     "tmin": 3.7
+    }
+   },
+   "status": "ok"
+  },
+  "경주-역사유적지구": {
+   "name": "경주 역사유적지구",
+   "lat": 35.8347,
+   "lon": 129.21898,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -1.6,
+     "apparent": -7.2,
+     "wind": 4.8,
+     "precip": 0,
+     "code": 1,
+     "pm25": 12.3,
+     "aqi": 42
+    },
+    "2027-01-02T09:00": {
+     "temp": -1.4,
+     "apparent": -7.2,
+     "wind": 5.1,
+     "precip": 0,
+     "code": 1,
+     "pm25": 10.7,
+     "aqi": 43
+    },
+    "2027-01-02T10:00": {
+     "temp": -0.5,
+     "apparent": -6.6,
+     "wind": 5.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.9,
+     "aqi": 44
+    },
+    "2027-01-02T11:00": {
+     "temp": 0.7,
+     "apparent": -5.7,
+     "wind": 6.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.3,
+     "aqi": 44
+    },
+    "2027-01-02T12:00": {
+     "temp": 1.7,
+     "apparent": -5.0,
+     "wind": 6.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.8,
+     "aqi": 45
+    },
+    "2027-01-02T13:00": {
+     "temp": 2.4,
+     "apparent": -4.3,
+     "wind": 6.7,
+     "precip": 0,
+     "code": 1,
+     "pm25": 7.0,
+     "aqi": 45
+    },
+    "2027-01-02T14:00": {
+     "temp": 2.8,
+     "apparent": -3.8,
+     "wind": 6.7,
+     "precip": 0,
+     "code": 2,
+     "pm25": 8.8,
+     "aqi": 45
+    },
+    "2027-01-02T15:00": {
+     "temp": 2.9,
+     "apparent": -3.7,
+     "wind": 6.6,
+     "precip": 0,
+     "code": 3,
+     "pm25": 12.7,
+     "aqi": 45
+    },
+    "2027-01-02T16:00": {
+     "temp": 2.2,
+     "apparent": -4.1,
+     "wind": 6.3,
+     "precip": 1,
+     "code": 2,
+     "pm25": 14.0,
+     "aqi": 47
+    },
+    "2027-01-02T17:00": {
+     "temp": 1.1,
+     "apparent": -4.9,
+     "wind": 5.8,
+     "precip": 1,
+     "code": 2,
+     "pm25": 12.7,
+     "aqi": 49
+    },
+    "2027-01-02T18:00": {
+     "temp": 0.0,
+     "apparent": -5.9,
+     "wind": 5.6,
+     "precip": 2,
+     "code": 1,
+     "pm25": 10.6,
+     "aqi": 50
+    },
+    "2027-01-03T08:00": {
+     "temp": -5.0,
+     "apparent": -10.8,
+     "wind": 4.4,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -4.3,
+     "apparent": -9.9,
+     "wind": 4.0,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -2.9,
+     "apparent": -8.6,
+     "wind": 4.0,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -1.1,
+     "apparent": -7.0,
+     "wind": 4.2,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 0.4,
+     "apparent": -5.6,
+     "wind": 4.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 1.4,
+     "apparent": -4.3,
+     "wind": 4.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 2.2,
+     "apparent": -3.5,
+     "wind": 4.1,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 2.4,
+     "apparent": -3.1,
+     "wind": 3.8,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 1.9,
+     "apparent": -3.1,
+     "wind": 3.1,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 0.9,
+     "apparent": -3.6,
+     "wind": 2.0,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.0,
+     "apparent": -4.0,
+     "wind": 1.3,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 3.3,
+     "tmin": -5.8
+    },
+    "2027-01-03": {
+     "tmax": 2.9,
+     "tmin": -5.7
+    }
+   },
+   "status": "ok"
+  },
+  "창덕궁": {
+   "name": "창덕궁",
+   "lat": 37.58239,
+   "lon": 126.9917,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -8.8,
+     "apparent": -12.6,
+     "wind": 0.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 56.1,
+     "aqi": 69
+    },
+    "2027-01-02T09:00": {
+     "temp": -8.1,
+     "apparent": -12.0,
+     "wind": 0.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 56.3,
+     "aqi": 73
+    },
+    "2027-01-02T10:00": {
+     "temp": -6.8,
+     "apparent": -10.6,
+     "wind": 0.7,
+     "precip": 1,
+     "code": 0,
+     "pm25": 45.3,
+     "aqi": 77
+    },
+    "2027-01-02T11:00": {
+     "temp": -5.1,
+     "apparent": -9.2,
+     "wind": 1.1,
+     "precip": 1,
+     "code": 0,
+     "pm25": 27.7,
+     "aqi": 80
+    },
+    "2027-01-02T12:00": {
+     "temp": -3.7,
+     "apparent": -8.3,
+     "wind": 2.0,
+     "precip": 2,
+     "code": 0,
+     "pm25": 15.9,
+     "aqi": 81
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.8,
+     "apparent": -8.0,
+     "wind": 3.1,
+     "precip": 2,
+     "code": 1,
+     "pm25": 11.9,
+     "aqi": 82
+    },
+    "2027-01-02T14:00": {
+     "temp": -2.3,
+     "apparent": -8.1,
+     "wind": 4.4,
+     "precip": 2,
+     "code": 2,
+     "pm25": 9.6,
+     "aqi": 82
+    },
+    "2027-01-02T15:00": {
+     "temp": -2.2,
+     "apparent": -8.5,
+     "wind": 5.2,
+     "precip": 2,
+     "code": 3,
+     "pm25": 7.9,
+     "aqi": 83
+    },
+    "2027-01-02T16:00": {
+     "temp": -2.9,
+     "apparent": -9.1,
+     "wind": 5.2,
+     "precip": 1,
+     "code": 2,
+     "pm25": 6.4,
+     "aqi": 83
+    },
+    "2027-01-02T17:00": {
+     "temp": -4.1,
+     "apparent": -10.1,
+     "wind": 4.8,
+     "precip": 1,
+     "code": 1,
+     "pm25": 6.1,
+     "aqi": 83
+    },
+    "2027-01-02T18:00": {
+     "temp": -5.1,
+     "apparent": -10.9,
+     "wind": 4.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.4,
+     "aqi": 83
+    },
+    "2027-01-03T08:00": {
+     "temp": -10.4,
+     "apparent": -14.5,
+     "wind": 0.7,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -9.5,
+     "apparent": -13.9,
+     "wind": 1.3,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -7.7,
+     "apparent": -12.2,
+     "wind": 1.4,
+     "precip": 4,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -5.4,
+     "apparent": -9.7,
+     "wind": 1.2,
+     "precip": 7,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -3.4,
+     "apparent": -7.4,
+     "wind": 0.8,
+     "precip": 10,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -2.1,
+     "apparent": -6.0,
+     "wind": 0.8,
+     "precip": 11,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -1.1,
+     "apparent": -5.6,
+     "wind": 2.3,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -0.6,
+     "apparent": -5.4,
+     "wind": 3.4,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -0.6,
+     "apparent": -5.4,
+     "wind": 3.8,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -1.0,
+     "apparent": -5.8,
+     "wind": 3.9,
+     "precip": 24,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -1.3,
+     "apparent": -5.9,
+     "wind": 3.6,
+     "precip": 27,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -2.2,
+     "tmin": -9.6
+    },
+    "2027-01-03": {
+     "tmax": -0.1,
+     "tmin": -11.3
+    }
+   },
+   "status": "ok"
+  },
+  "마추픽추": {
+   "name": "마추픽추",
+   "lat": -13.16128,
+   "lon": -72.53632,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 16.7,
+     "apparent": 18.5,
+     "wind": 0.2,
+     "precip": 73,
+     "code": 51,
+     "pm25": 0.8,
+     "aqi": 14
+    },
+    "2027-01-02T09:00": {
+     "temp": 16.4,
+     "apparent": 18.1,
+     "wind": 0.4,
+     "precip": 65,
+     "code": 51,
+     "pm25": 1.1,
+     "aqi": 13
+    },
+    "2027-01-02T10:00": {
+     "temp": 16.3,
+     "apparent": 17.8,
+     "wind": 0.5,
+     "precip": 63,
+     "code": 51,
+     "pm25": 1.4,
+     "aqi": 12
+    },
+    "2027-01-02T11:00": {
+     "temp": 16.3,
+     "apparent": 17.7,
+     "wind": 0.4,
+     "precip": 64,
+     "code": 51,
+     "pm25": 2.0,
+     "aqi": 11
+    },
+    "2027-01-02T12:00": {
+     "temp": 16.4,
+     "apparent": 17.6,
+     "wind": 0.4,
+     "precip": 65,
+     "code": 51,
+     "pm25": 2.3,
+     "aqi": 10
+    },
+    "2027-01-02T13:00": {
+     "temp": 16.5,
+     "apparent": 17.6,
+     "wind": 0.3,
+     "precip": 64,
+     "code": 3,
+     "pm25": 2.7,
+     "aqi": 9
+    },
+    "2027-01-02T14:00": {
+     "temp": 16.6,
+     "apparent": 17.6,
+     "wind": 0.2,
+     "precip": 62,
+     "code": 3,
+     "pm25": 2.7,
+     "aqi": 7
+    },
+    "2027-01-02T15:00": {
+     "temp": 16.6,
+     "apparent": 17.5,
+     "wind": 0.2,
+     "precip": 61,
+     "code": 3,
+     "pm25": 2.5,
+     "aqi": 7
+    },
+    "2027-01-02T16:00": {
+     "temp": 16.4,
+     "apparent": 17.2,
+     "wind": 0.1,
+     "precip": 62,
+     "code": 3,
+     "pm25": 2.4,
+     "aqi": 6
+    },
+    "2027-01-02T17:00": {
+     "temp": 16.1,
+     "apparent": 16.8,
+     "wind": 0.1,
+     "precip": 63,
+     "code": 3,
+     "pm25": 2.0,
+     "aqi": 6
+    },
+    "2027-01-02T18:00": {
+     "temp": 16.0,
+     "apparent": 16.8,
+     "wind": 0.1,
+     "precip": 63,
+     "code": 3,
+     "pm25": 1.8,
+     "aqi": 6
+    },
+    "2027-01-03T08:00": {
+     "temp": 18.9,
+     "apparent": 20.9,
+     "wind": 0.3,
+     "precip": 84,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 17.9,
+     "apparent": 20.0,
+     "wind": 0.1,
+     "precip": 86,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 17.5,
+     "apparent": 19.8,
+     "wind": 0.0,
+     "precip": 88,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 17.5,
+     "apparent": 19.6,
+     "wind": 0.3,
+     "precip": 89,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 17.5,
+     "apparent": 19.4,
+     "wind": 0.5,
+     "precip": 90,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 17.2,
+     "apparent": 19.2,
+     "wind": 0.5,
+     "precip": 90,
+     "code": 53,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 17.0,
+     "apparent": 18.9,
+     "wind": 0.4,
+     "precip": 88,
+     "code": 53,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 16.7,
+     "apparent": 18.7,
+     "wind": 0.3,
+     "precip": 86,
+     "code": 53,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 16.5,
+     "apparent": 18.4,
+     "wind": 0.2,
+     "precip": 83,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 16.3,
+     "apparent": 18.2,
+     "wind": 0.3,
+     "precip": 79,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 16.4,
+     "apparent": 18.3,
+     "wind": 0.3,
+     "precip": 73,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 23.5,
+     "tmin": 15.8
+    },
+    "2027-01-03": {
+     "tmax": 26.5,
+     "tmin": 16.4
+    }
+   },
+   "status": "ok"
+  },
+  "수원화성": {
+   "name": "수원화성",
+   "lat": 37.28679,
+   "lon": 127.01144,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -7.2,
+     "apparent": -10.9,
+     "wind": 0.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": 43.2,
+     "aqi": 65
+    },
+    "2027-01-02T09:00": {
+     "temp": -6.7,
+     "apparent": -10.4,
+     "wind": 0.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 44.2,
+     "aqi": 68
+    },
+    "2027-01-02T10:00": {
+     "temp": -5.3,
+     "apparent": -9.2,
+     "wind": 0.8,
+     "precip": 2,
+     "code": 1,
+     "pm25": 32.4,
+     "aqi": 70
+    },
+    "2027-01-02T11:00": {
+     "temp": -3.5,
+     "apparent": -7.8,
+     "wind": 1.6,
+     "precip": 4,
+     "code": 1,
+     "pm25": 21.5,
+     "aqi": 72
+    },
+    "2027-01-02T12:00": {
+     "temp": -2.1,
+     "apparent": -6.9,
+     "wind": 2.5,
+     "precip": 6,
+     "code": 1,
+     "pm25": 18.5,
+     "aqi": 73
+    },
+    "2027-01-02T13:00": {
+     "temp": -1.6,
+     "apparent": -7.0,
+     "wind": 3.7,
+     "precip": 6,
+     "code": 1,
+     "pm25": 16.3,
+     "aqi": 74
+    },
+    "2027-01-02T14:00": {
+     "temp": -1.6,
+     "apparent": -7.7,
+     "wind": 5.0,
+     "precip": 5,
+     "code": 0,
+     "pm25": 12.6,
+     "aqi": 74
+    },
+    "2027-01-02T15:00": {
+     "temp": -1.9,
+     "apparent": -8.3,
+     "wind": 5.8,
+     "precip": 4,
+     "code": 0,
+     "pm25": 9.9,
+     "aqi": 75
+    },
+    "2027-01-02T16:00": {
+     "temp": -2.5,
+     "apparent": -8.9,
+     "wind": 5.7,
+     "precip": 3,
+     "code": 0,
+     "pm25": 8.8,
+     "aqi": 75
+    },
+    "2027-01-02T17:00": {
+     "temp": -3.4,
+     "apparent": -9.4,
+     "wind": 5.0,
+     "precip": 3,
+     "code": 0,
+     "pm25": 8.5,
+     "aqi": 75
+    },
+    "2027-01-02T18:00": {
+     "temp": -4.3,
+     "apparent": -10.1,
+     "wind": 4.5,
+     "precip": 2,
+     "code": 0,
+     "pm25": 8.9,
+     "aqi": 75
+    },
+    "2027-01-03T08:00": {
+     "temp": -9.1,
+     "apparent": -13.3,
+     "wind": 0.8,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -8.0,
+     "apparent": -12.1,
+     "wind": 0.8,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -5.9,
+     "apparent": -10.1,
+     "wind": 0.9,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -3.4,
+     "apparent": -7.8,
+     "wind": 1.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -1.4,
+     "apparent": -6.1,
+     "wind": 2.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -0.4,
+     "apparent": -5.4,
+     "wind": 2.8,
+     "precip": 2,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -0.1,
+     "apparent": -5.1,
+     "wind": 3.4,
+     "precip": 5,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -0.0,
+     "apparent": -5.1,
+     "wind": 3.8,
+     "precip": 10,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -0.3,
+     "apparent": -5.3,
+     "wind": 4.0,
+     "precip": 17,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -0.9,
+     "apparent": -5.9,
+     "wind": 4.2,
+     "precip": 26,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -1.2,
+     "apparent": -6.0,
+     "wind": 3.8,
+     "precip": 31,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -1.2,
+     "tmin": -8.5
+    },
+    "2027-01-03": {
+     "tmax": 0.3,
+     "tmin": -10.1
+    }
+   },
+   "status": "ok"
+  },
+  "제주": {
+   "name": "제주",
+   "lat": 33.48877,
+   "lon": 126.49871,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 4.3,
+     "apparent": -2.0,
+     "wind": 7.6,
+     "precip": 39,
+     "code": 3,
+     "pm25": 10.9,
+     "aqi": 41
+    },
+    "2027-01-02T09:00": {
+     "temp": 4.6,
+     "apparent": -1.7,
+     "wind": 7.6,
+     "precip": 33,
+     "code": 3,
+     "pm25": 11.4,
+     "aqi": 42
+    },
+    "2027-01-02T10:00": {
+     "temp": 4.8,
+     "apparent": -1.5,
+     "wind": 7.7,
+     "precip": 31,
+     "code": 3,
+     "pm25": 12.3,
+     "aqi": 42
+    },
+    "2027-01-02T11:00": {
+     "temp": 5.1,
+     "apparent": -1.3,
+     "wind": 7.8,
+     "precip": 31,
+     "code": 3,
+     "pm25": 12.9,
+     "aqi": 44
+    },
+    "2027-01-02T12:00": {
+     "temp": 5.3,
+     "apparent": -1.2,
+     "wind": 8.1,
+     "precip": 31,
+     "code": 2,
+     "pm25": 13.6,
+     "aqi": 45
+    },
+    "2027-01-02T13:00": {
+     "temp": 5.5,
+     "apparent": -1.2,
+     "wind": 8.3,
+     "precip": 29,
+     "code": 3,
+     "pm25": 13.7,
+     "aqi": 47
+    },
+    "2027-01-02T14:00": {
+     "temp": 5.6,
+     "apparent": -1.2,
+     "wind": 8.6,
+     "precip": 26,
+     "code": 3,
+     "pm25": 14.2,
+     "aqi": 49
+    },
+    "2027-01-02T15:00": {
+     "temp": 5.8,
+     "apparent": -1.1,
+     "wind": 8.8,
+     "precip": 24,
+     "code": 3,
+     "pm25": 15.3,
+     "aqi": 50
+    },
+    "2027-01-02T16:00": {
+     "temp": 5.9,
+     "apparent": -1.1,
+     "wind": 8.9,
+     "precip": 21,
+     "code": 3,
+     "pm25": 16.2,
+     "aqi": 51
+    },
+    "2027-01-02T17:00": {
+     "temp": 5.9,
+     "apparent": -1.2,
+     "wind": 9.1,
+     "precip": 18,
+     "code": 3,
+     "pm25": 16.8,
+     "aqi": 52
+    },
+    "2027-01-02T18:00": {
+     "temp": 5.9,
+     "apparent": -1.2,
+     "wind": 9.2,
+     "precip": 18,
+     "code": 3,
+     "pm25": 16.6,
+     "aqi": 53
+    },
+    "2027-01-03T08:00": {
+     "temp": 4.7,
+     "apparent": -1.2,
+     "wind": 6.8,
+     "precip": 38,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 4.9,
+     "apparent": -0.9,
+     "wind": 6.6,
+     "precip": 33,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 5.2,
+     "apparent": -0.6,
+     "wind": 6.5,
+     "precip": 25,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 5.5,
+     "apparent": -0.3,
+     "wind": 6.5,
+     "precip": 17,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 5.7,
+     "apparent": 0.1,
+     "wind": 6.4,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 5.9,
+     "apparent": 0.4,
+     "wind": 6.3,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 6.0,
+     "apparent": 0.7,
+     "wind": 5.9,
+     "precip": 21,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 6.1,
+     "apparent": 1.1,
+     "wind": 5.7,
+     "precip": 25,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 6.3,
+     "apparent": 1.4,
+     "wind": 5.5,
+     "precip": 25,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 6.6,
+     "apparent": 1.7,
+     "wind": 5.4,
+     "precip": 22,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 6.8,
+     "apparent": 1.8,
+     "wind": 5.4,
+     "precip": 20,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 6.0,
+     "tmin": 2.4
+    },
+    "2027-01-03": {
+     "tmax": 7.7,
+     "tmin": 3.7
+    }
+   },
+   "status": "ok"
+  },
+  "몰디브": {
+   "name": "몰디브",
+   "lat": 3.72035,
+   "lon": 73.22442,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 26.9,
+     "apparent": 29.6,
+     "wind": 6.5,
+     "precip": 93,
+     "code": 55,
+     "pm25": 3.4,
+     "aqi": 31
+    },
+    "2027-01-02T09:00": {
+     "temp": 26.7,
+     "apparent": 29.2,
+     "wind": 6.6,
+     "precip": 92,
+     "code": 55,
+     "pm25": 3.0,
+     "aqi": 31
+    },
+    "2027-01-02T10:00": {
+     "temp": 26.7,
+     "apparent": 29.0,
+     "wind": 7.0,
+     "precip": 89,
+     "code": 80,
+     "pm25": 3.2,
+     "aqi": 32
+    },
+    "2027-01-02T11:00": {
+     "temp": 26.9,
+     "apparent": 28.9,
+     "wind": 7.8,
+     "precip": 85,
+     "code": 80,
+     "pm25": 3.3,
+     "aqi": 32
+    },
+    "2027-01-02T12:00": {
+     "temp": 27.0,
+     "apparent": 28.7,
+     "wind": 8.4,
+     "precip": 82,
+     "code": 80,
+     "pm25": 3.4,
+     "aqi": 32
+    },
+    "2027-01-02T13:00": {
+     "temp": 26.9,
+     "apparent": 28.5,
+     "wind": 8.6,
+     "precip": 81,
+     "code": 80,
+     "pm25": 3.5,
+     "aqi": 32
+    },
+    "2027-01-02T14:00": {
+     "temp": 26.8,
+     "apparent": 28.3,
+     "wind": 8.6,
+     "precip": 82,
+     "code": 80,
+     "pm25": 3.8,
+     "aqi": 33
+    },
+    "2027-01-02T15:00": {
+     "temp": 26.8,
+     "apparent": 28.5,
+     "wind": 8.6,
+     "precip": 82,
+     "code": 80,
+     "pm25": 3.8,
+     "aqi": 33
+    },
+    "2027-01-02T16:00": {
+     "temp": 27.0,
+     "apparent": 28.8,
+     "wind": 8.7,
+     "precip": 81,
+     "code": 80,
+     "pm25": 3.8,
+     "aqi": 34
+    },
+    "2027-01-02T17:00": {
+     "temp": 27.4,
+     "apparent": 29.1,
+     "wind": 8.9,
+     "precip": 79,
+     "code": 80,
+     "pm25": 3.9,
+     "aqi": 34
+    },
+    "2027-01-02T18:00": {
+     "temp": 27.6,
+     "apparent": 29.2,
+     "wind": 9.0,
+     "precip": 78,
+     "code": 80,
+     "pm25": 3.9,
+     "aqi": 34
+    },
+    "2027-01-03T08:00": {
+     "temp": 27.6,
+     "apparent": 29.1,
+     "wind": 8.3,
+     "precip": 81,
+     "code": 53,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 27.5,
+     "apparent": 29.2,
+     "wind": 8.1,
+     "precip": 84,
+     "code": 53,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 27.4,
+     "apparent": 29.2,
+     "wind": 7.8,
+     "precip": 84,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 27.3,
+     "apparent": 29.4,
+     "wind": 7.3,
+     "precip": 83,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 27.2,
+     "apparent": 29.5,
+     "wind": 6.9,
+     "precip": 82,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 27.1,
+     "apparent": 29.7,
+     "wind": 6.6,
+     "precip": 81,
+     "code": 55,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 27.0,
+     "apparent": 29.8,
+     "wind": 6.4,
+     "precip": 80,
+     "code": 55,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 26.9,
+     "apparent": 29.8,
+     "wind": 6.3,
+     "precip": 80,
+     "code": 55,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 26.9,
+     "apparent": 29.6,
+     "wind": 6.5,
+     "precip": 81,
+     "code": 55,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 26.9,
+     "apparent": 29.2,
+     "wind": 6.9,
+     "precip": 83,
+     "code": 55,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 26.8,
+     "apparent": 29.0,
+     "wind": 7.1,
+     "precip": 84,
+     "code": 55,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 28.6,
+     "tmin": 26.1
+    },
+    "2027-01-03": {
+     "tmax": 28.2,
+     "tmin": 26.2
+    }
+   },
+   "status": "ok"
+  },
+  "울릉도": {
+   "name": "울릉도",
+   "lat": 37.50111,
+   "lon": 130.85861,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -4.2,
+     "apparent": -13.3,
+     "wind": 11.3,
+     "precip": 88,
+     "code": 85,
+     "pm25": 4.8,
+     "aqi": 36
+    },
+    "2027-01-02T09:00": {
+     "temp": -4.1,
+     "apparent": -13.0,
+     "wind": 10.9,
+     "precip": 90,
+     "code": 85,
+     "pm25": 4.9,
+     "aqi": 36
+    },
+    "2027-01-02T10:00": {
+     "temp": -3.9,
+     "apparent": -12.7,
+     "wind": 10.7,
+     "precip": 89,
+     "code": 85,
+     "pm25": 5.0,
+     "aqi": 36
+    },
+    "2027-01-02T11:00": {
+     "temp": -3.7,
+     "apparent": -12.5,
+     "wind": 10.7,
+     "precip": 86,
+     "code": 85,
+     "pm25": 5.7,
+     "aqi": 36
+    },
+    "2027-01-02T12:00": {
+     "temp": -3.6,
+     "apparent": -12.4,
+     "wind": 10.7,
+     "precip": 84,
+     "code": 85,
+     "pm25": 6.8,
+     "aqi": 35
+    },
+    "2027-01-02T13:00": {
+     "temp": -3.5,
+     "apparent": -12.4,
+     "wind": 10.6,
+     "precip": 82,
+     "code": 71,
+     "pm25": 7.9,
+     "aqi": 35
+    },
+    "2027-01-02T14:00": {
+     "temp": -3.6,
+     "apparent": -12.4,
+     "wind": 10.5,
+     "precip": 81,
+     "code": 71,
+     "pm25": 8.6,
+     "aqi": 35
+    },
+    "2027-01-02T15:00": {
+     "temp": -3.6,
+     "apparent": -12.4,
+     "wind": 10.5,
+     "precip": 80,
+     "code": 71,
+     "pm25": 9.3,
+     "aqi": 35
+    },
+    "2027-01-02T16:00": {
+     "temp": -3.6,
+     "apparent": -12.3,
+     "wind": 10.4,
+     "precip": 80,
+     "code": 71,
+     "pm25": 10.0,
+     "aqi": 35
+    },
+    "2027-01-02T17:00": {
+     "temp": -3.5,
+     "apparent": -12.2,
+     "wind": 10.3,
+     "precip": 81,
+     "code": 71,
+     "pm25": 10.8,
+     "aqi": 34
+    },
+    "2027-01-02T18:00": {
+     "temp": -3.5,
+     "apparent": -12.1,
+     "wind": 10.2,
+     "precip": 82,
+     "code": 71,
+     "pm25": 10.3,
+     "aqi": 33
+    },
+    "2027-01-03T08:00": {
+     "temp": -4.4,
+     "apparent": -11.3,
+     "wind": 6.9,
+     "precip": 34,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -4.2,
+     "apparent": -11.1,
+     "wind": 7.0,
+     "precip": 25,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -3.9,
+     "apparent": -11.1,
+     "wind": 7.4,
+     "precip": 21,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -3.6,
+     "apparent": -11.1,
+     "wind": 8.1,
+     "precip": 20,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -3.2,
+     "apparent": -11.1,
+     "wind": 8.6,
+     "precip": 20,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -2.8,
+     "apparent": -10.9,
+     "wind": 9.1,
+     "precip": 20,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -2.4,
+     "apparent": -10.6,
+     "wind": 9.4,
+     "precip": 22,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -2.1,
+     "apparent": -10.2,
+     "wind": 9.3,
+     "precip": 24,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -2.1,
+     "apparent": -9.8,
+     "wind": 8.6,
+     "precip": 27,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -2.2,
+     "apparent": -9.5,
+     "wind": 7.8,
+     "precip": 32,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -2.2,
+     "apparent": -9.5,
+     "wind": 7.7,
+     "precip": 37,
+     "code": 71,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -3.2,
+     "tmin": -4.8
+    },
+    "2027-01-03": {
+     "tmax": -0.5,
+     "tmin": -4.9
+    }
+   },
+   "status": "ok"
+  },
+  "발리": {
+   "name": "발리",
+   "lat": -8.22713,
+   "lon": 115.19192,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 19.4,
+     "apparent": 22.0,
+     "wind": 1.3,
+     "precip": 17,
+     "code": 51,
+     "pm25": 19.7,
+     "aqi": 66
+    },
+    "2027-01-02T09:00": {
+     "temp": 20.1,
+     "apparent": 23.0,
+     "wind": 1.1,
+     "precip": 20,
+     "code": 51,
+     "pm25": 20.8,
+     "aqi": 66
+    },
+    "2027-01-02T10:00": {
+     "temp": 20.7,
+     "apparent": 23.8,
+     "wind": 1.0,
+     "precip": 33,
+     "code": 51,
+     "pm25": 12.9,
+     "aqi": 66
+    },
+    "2027-01-02T11:00": {
+     "temp": 21.3,
+     "apparent": 24.6,
+     "wind": 0.9,
+     "precip": 52,
+     "code": 51,
+     "pm25": 11.2,
+     "aqi": 66
+    },
+    "2027-01-02T12:00": {
+     "temp": 21.6,
+     "apparent": 25.0,
+     "wind": 0.9,
+     "precip": 69,
+     "code": 51,
+     "pm25": 9.7,
+     "aqi": 66
+    },
+    "2027-01-02T13:00": {
+     "temp": 21.5,
+     "apparent": 25.0,
+     "wind": 0.8,
+     "precip": 81,
+     "code": 80,
+     "pm25": 8.6,
+     "aqi": 66
+    },
+    "2027-01-02T14:00": {
+     "temp": 21.1,
+     "apparent": 24.7,
+     "wind": 0.8,
+     "precip": 90,
+     "code": 80,
+     "pm25": 7.8,
+     "aqi": 66
+    },
+    "2027-01-02T15:00": {
+     "temp": 20.8,
+     "apparent": 24.4,
+     "wind": 0.8,
+     "precip": 96,
+     "code": 80,
+     "pm25": 7.4,
+     "aqi": 66
+    },
+    "2027-01-02T16:00": {
+     "temp": 20.6,
+     "apparent": 24.2,
+     "wind": 0.9,
+     "precip": 100,
+     "code": 81,
+     "pm25": 9.5,
+     "aqi": 66
+    },
+    "2027-01-02T17:00": {
+     "temp": 20.5,
+     "apparent": 23.9,
+     "wind": 1.1,
+     "precip": 100,
+     "code": 81,
+     "pm25": 11.4,
+     "aqi": 66
+    },
+    "2027-01-02T18:00": {
+     "temp": 20.3,
+     "apparent": 23.6,
+     "wind": 1.2,
+     "precip": 98,
+     "code": 81,
+     "pm25": 11.8,
+     "aqi": 66
+    },
+    "2027-01-03T08:00": {
+     "temp": 19.0,
+     "apparent": 21.6,
+     "wind": 1.1,
+     "precip": 13,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 19.9,
+     "apparent": 22.8,
+     "wind": 1.1,
+     "precip": 14,
+     "code": 45,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 21.2,
+     "apparent": 24.4,
+     "wind": 0.8,
+     "precip": 31,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 22.7,
+     "apparent": 26.1,
+     "wind": 0.4,
+     "precip": 57,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 23.5,
+     "apparent": 27.5,
+     "wind": 0.4,
+     "precip": 78,
+     "code": 51,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 23.1,
+     "apparent": 27.6,
+     "wind": 0.2,
+     "precip": 89,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 22.0,
+     "apparent": 26.2,
+     "wind": 0.5,
+     "precip": 94,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 21.1,
+     "apparent": 24.9,
+     "wind": 0.8,
+     "precip": 98,
+     "code": 80,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 20.8,
+     "apparent": 24.5,
+     "wind": 0.9,
+     "precip": 100,
+     "code": 81,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 20.7,
+     "apparent": 24.3,
+     "wind": 1.0,
+     "precip": 100,
+     "code": 81,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 20.6,
+     "apparent": 24.1,
+     "wind": 1.1,
+     "precip": 98,
+     "code": 81,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 22.2,
+     "tmin": 17.8
+    },
+    "2027-01-03": {
+     "tmax": 24.1,
+     "tmin": 17.7
+    }
+   },
+   "status": "ok"
+  },
+  "우도": {
+   "name": "우도",
+   "lat": 33.50726,
+   "lon": 126.955,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 5.0,
+     "apparent": -2.6,
+     "wind": 9.8,
+     "precip": 43,
+     "code": 3,
+     "pm25": 10.6,
+     "aqi": 36
+    },
+    "2027-01-02T09:00": {
+     "temp": 5.4,
+     "apparent": -2.1,
+     "wind": 9.6,
+     "precip": 39,
+     "code": 3,
+     "pm25": 10.5,
+     "aqi": 37
+    },
+    "2027-01-02T10:00": {
+     "temp": 5.8,
+     "apparent": -1.7,
+     "wind": 9.7,
+     "precip": 36,
+     "code": 3,
+     "pm25": 11.1,
+     "aqi": 38
+    },
+    "2027-01-02T11:00": {
+     "temp": 6.3,
+     "apparent": -1.4,
+     "wind": 10.1,
+     "precip": 33,
+     "code": 3,
+     "pm25": 11.5,
+     "aqi": 39
+    },
+    "2027-01-02T12:00": {
+     "temp": 6.6,
+     "apparent": -1.3,
+     "wind": 10.4,
+     "precip": 31,
+     "code": 2,
+     "pm25": 11.8,
+     "aqi": 40
+    },
+    "2027-01-02T13:00": {
+     "temp": 6.7,
+     "apparent": -1.3,
+     "wind": 10.5,
+     "precip": 29,
+     "code": 3,
+     "pm25": 12.1,
+     "aqi": 41
+    },
+    "2027-01-02T14:00": {
+     "temp": 6.7,
+     "apparent": -1.4,
+     "wind": 10.7,
+     "precip": 28,
+     "code": 3,
+     "pm25": 12.7,
+     "aqi": 43
+    },
+    "2027-01-02T15:00": {
+     "temp": 6.6,
+     "apparent": -1.6,
+     "wind": 10.9,
+     "precip": 27,
+     "code": 3,
+     "pm25": 14.0,
+     "aqi": 45
+    },
+    "2027-01-02T16:00": {
+     "temp": 6.6,
+     "apparent": -1.6,
+     "wind": 10.8,
+     "precip": 26,
+     "code": 3,
+     "pm25": 15.0,
+     "aqi": 47
+    },
+    "2027-01-02T17:00": {
+     "temp": 6.6,
+     "apparent": -1.6,
+     "wind": 10.8,
+     "precip": 24,
+     "code": 2,
+     "pm25": 15.8,
+     "aqi": 49
+    },
+    "2027-01-02T18:00": {
+     "temp": 6.5,
+     "apparent": -1.6,
+     "wind": 10.8,
+     "precip": 24,
+     "code": 2,
+     "pm25": 15.5,
+     "aqi": 51
+    },
+    "2027-01-03T08:00": {
+     "temp": 5.4,
+     "apparent": -1.4,
+     "wind": 8.2,
+     "precip": 25,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": 5.7,
+     "apparent": -0.9,
+     "wind": 7.9,
+     "precip": 25,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": 6.0,
+     "apparent": -0.6,
+     "wind": 7.7,
+     "precip": 23,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": 6.2,
+     "apparent": -0.3,
+     "wind": 7.6,
+     "precip": 21,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 6.5,
+     "apparent": -0.0,
+     "wind": 7.6,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 6.7,
+     "apparent": 0.3,
+     "wind": 7.6,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 7.0,
+     "apparent": 0.6,
+     "wind": 7.5,
+     "precip": 10,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 7.1,
+     "apparent": 1.0,
+     "wind": 7.3,
+     "precip": 8,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 7.1,
+     "apparent": 1.3,
+     "wind": 6.7,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 7.0,
+     "apparent": 1.7,
+     "wind": 6.0,
+     "precip": 19,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 6.9,
+     "apparent": 2.0,
+     "wind": 5.4,
+     "precip": 24,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 6.8,
+     "tmin": 2.9
+    },
+    "2027-01-03": {
+     "tmax": 7.3,
+     "tmin": 4.5
+    }
+   },
+   "status": "ok"
+  },
+  "연곡해변-솔향기캠핑장": {
+   "name": "연곡해변 솔향기캠핑장",
+   "lat": 37.85755,
+   "lon": 128.85271,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -4.1,
+     "apparent": -9.7,
+     "wind": 3.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.9,
+     "aqi": 31
+    },
+    "2027-01-02T09:00": {
+     "temp": -3.4,
+     "apparent": -9.0,
+     "wind": 3.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.4,
+     "aqi": 32
+    },
+    "2027-01-02T10:00": {
+     "temp": -2.2,
+     "apparent": -7.8,
+     "wind": 3.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.1,
+     "aqi": 32
+    },
+    "2027-01-02T11:00": {
+     "temp": -0.8,
+     "apparent": -6.4,
+     "wind": 3.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.3,
+     "aqi": 32
+    },
+    "2027-01-02T12:00": {
+     "temp": 0.3,
+     "apparent": -5.5,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.7,
+     "aqi": 33
+    },
+    "2027-01-02T13:00": {
+     "temp": 0.7,
+     "apparent": -5.1,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.2,
+     "aqi": 34
+    },
+    "2027-01-02T14:00": {
+     "temp": 0.7,
+     "apparent": -5.0,
+     "wind": 3.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.8,
+     "aqi": 35
+    },
+    "2027-01-02T15:00": {
+     "temp": 0.4,
+     "apparent": -5.3,
+     "wind": 3.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 10.4,
+     "aqi": 37
+    },
+    "2027-01-02T16:00": {
+     "temp": -0.5,
+     "apparent": -6.1,
+     "wind": 3.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.5,
+     "aqi": 38
+    },
+    "2027-01-02T17:00": {
+     "temp": -1.7,
+     "apparent": -7.2,
+     "wind": 3.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.9,
+     "aqi": 39
+    },
+    "2027-01-02T18:00": {
+     "temp": -2.8,
+     "apparent": -8.5,
+     "wind": 3.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.2,
+     "aqi": 40
+    },
+    "2027-01-03T08:00": {
+     "temp": -5.8,
+     "apparent": -10.7,
+     "wind": 1.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -4.4,
+     "apparent": -9.3,
+     "wind": 1.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -2.5,
+     "apparent": -7.1,
+     "wind": 1.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -0.3,
+     "apparent": -4.8,
+     "wind": 1.5,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 1.4,
+     "apparent": -3.0,
+     "wind": 1.5,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 2.2,
+     "apparent": -2.0,
+     "wind": 1.2,
+     "precip": 4,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 2.5,
+     "apparent": -1.4,
+     "wind": 0.8,
+     "precip": 6,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 2.3,
+     "apparent": -1.5,
+     "wind": 0.7,
+     "precip": 8,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 1.6,
+     "apparent": -2.0,
+     "wind": 0.6,
+     "precip": 11,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 0.5,
+     "apparent": -3.0,
+     "wind": 0.5,
+     "precip": 14,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.2,
+     "apparent": -3.9,
+     "wind": 0.8,
+     "precip": 16,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 0.6,
+     "tmin": -7.0
+    },
+    "2027-01-03": {
+     "tmax": 2.6,
+     "tmin": -7.8
+    }
+   },
+   "status": "ok"
+  },
+  "변산반도-고사포-야영장": {
+   "name": "변산반도 고사포 야영장",
+   "lat": 35.66054,
+   "lon": 126.50565,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": 1.2,
+     "apparent": -4.6,
+     "wind": 6.2,
+     "precip": 30,
+     "code": 71,
+     "pm25": 16.7,
+     "aqi": 39
+    },
+    "2027-01-02T09:00": {
+     "temp": 1.0,
+     "apparent": -4.3,
+     "wind": 5.6,
+     "precip": 31,
+     "code": 71,
+     "pm25": 17.2,
+     "aqi": 42
+    },
+    "2027-01-02T10:00": {
+     "temp": 1.6,
+     "apparent": -3.8,
+     "wind": 5.8,
+     "precip": 32,
+     "code": 85,
+     "pm25": 17.3,
+     "aqi": 44
+    },
+    "2027-01-02T11:00": {
+     "temp": 2.5,
+     "apparent": -3.3,
+     "wind": 6.4,
+     "precip": 32,
+     "code": 85,
+     "pm25": 17.5,
+     "aqi": 48
+    },
+    "2027-01-02T12:00": {
+     "temp": 3.1,
+     "apparent": -3.1,
+     "wind": 7.0,
+     "precip": 33,
+     "code": 85,
+     "pm25": 17.8,
+     "aqi": 50
+    },
+    "2027-01-02T13:00": {
+     "temp": 2.8,
+     "apparent": -3.4,
+     "wind": 7.2,
+     "precip": 33,
+     "code": 71,
+     "pm25": 17.8,
+     "aqi": 51
+    },
+    "2027-01-02T14:00": {
+     "temp": 2.2,
+     "apparent": -4.1,
+     "wind": 7.5,
+     "precip": 34,
+     "code": 71,
+     "pm25": 15.6,
+     "aqi": 53
+    },
+    "2027-01-02T15:00": {
+     "temp": 1.6,
+     "apparent": -4.7,
+     "wind": 7.6,
+     "precip": 35,
+     "code": 71,
+     "pm25": 11.1,
+     "aqi": 54
+    },
+    "2027-01-02T16:00": {
+     "temp": 1.4,
+     "apparent": -5.1,
+     "wind": 7.8,
+     "precip": 39,
+     "code": 85,
+     "pm25": 7.4,
+     "aqi": 54
+    },
+    "2027-01-02T17:00": {
+     "temp": 1.4,
+     "apparent": -5.4,
+     "wind": 8.0,
+     "precip": 43,
+     "code": 85,
+     "pm25": 5.5,
+     "aqi": 54
+    },
+    "2027-01-02T18:00": {
+     "temp": 1.3,
+     "apparent": -5.5,
+     "wind": 8.0,
+     "precip": 47,
+     "code": 85,
+     "pm25": 4.9,
+     "aqi": 54
+    },
+    "2027-01-03T08:00": {
+     "temp": -3.1,
+     "apparent": -7.6,
+     "wind": 2.8,
+     "precip": 32,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -2.7,
+     "apparent": -7.1,
+     "wind": 2.5,
+     "precip": 29,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -2.1,
+     "apparent": -6.5,
+     "wind": 2.5,
+     "precip": 24,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -1.4,
+     "apparent": -5.8,
+     "wind": 2.6,
+     "precip": 17,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -0.6,
+     "apparent": -5.0,
+     "wind": 2.7,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 0.6,
+     "apparent": -3.6,
+     "wind": 2.5,
+     "precip": 10,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 1.9,
+     "apparent": -2.1,
+     "wind": 2.5,
+     "precip": 9,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 2.9,
+     "apparent": -1.0,
+     "wind": 2.8,
+     "precip": 8,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 3.6,
+     "apparent": -0.5,
+     "wind": 3.3,
+     "precip": 7,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 4.1,
+     "apparent": -0.6,
+     "wind": 4.2,
+     "precip": 5,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": 4.5,
+     "apparent": -0.7,
+     "wind": 5.2,
+     "precip": 4,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 4.2,
+     "tmin": 0.4
+    },
+    "2027-01-03": {
+     "tmax": 5.8,
+     "tmin": -3.4
+    }
+   },
+   "status": "ok"
+  },
+  "자라섬-캠핑장": {
+   "name": "자라섬 캠핑장",
+   "lat": 37.81402,
+   "lon": 127.52798,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -8.4,
+     "apparent": -12.5,
+     "wind": 1.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 14.9,
+     "aqi": 39
+    },
+    "2027-01-02T09:00": {
+     "temp": -7.7,
+     "apparent": -11.8,
+     "wind": 1.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 16.6,
+     "aqi": 41
+    },
+    "2027-01-02T10:00": {
+     "temp": -6.3,
+     "apparent": -10.6,
+     "wind": 1.6,
+     "precip": 0,
+     "code": 1,
+     "pm25": 13.0,
+     "aqi": 43
+    },
+    "2027-01-02T11:00": {
+     "temp": -4.4,
+     "apparent": -9.2,
+     "wind": 2.5,
+     "precip": 0,
+     "code": 1,
+     "pm25": 12.3,
+     "aqi": 45
+    },
+    "2027-01-02T12:00": {
+     "temp": -2.9,
+     "apparent": -8.3,
+     "wind": 3.4,
+     "precip": 0,
+     "code": 1,
+     "pm25": 13.1,
+     "aqi": 46
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.1,
+     "apparent": -8.0,
+     "wind": 4.2,
+     "precip": 0,
+     "code": 1,
+     "pm25": 11.8,
+     "aqi": 48
+    },
+    "2027-01-02T14:00": {
+     "temp": -1.8,
+     "apparent": -8.1,
+     "wind": 5.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.7,
+     "aqi": 49
+    },
+    "2027-01-02T15:00": {
+     "temp": -1.9,
+     "apparent": -8.4,
+     "wind": 5.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.0,
+     "aqi": 50
+    },
+    "2027-01-02T16:00": {
+     "temp": -2.7,
+     "apparent": -9.0,
+     "wind": 5.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.5,
+     "aqi": 50
+    },
+    "2027-01-02T17:00": {
+     "temp": -4.0,
+     "apparent": -10.0,
+     "wind": 4.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": 5.2,
+     "aqi": 51
+    },
+    "2027-01-02T18:00": {
+     "temp": -5.2,
+     "apparent": -10.8,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 4.7,
+     "aqi": 51
+    },
+    "2027-01-03T08:00": {
+     "temp": -10.3,
+     "apparent": -14.5,
+     "wind": 1.0,
+     "precip": 3,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -9.1,
+     "apparent": -13.2,
+     "wind": 0.8,
+     "precip": 4,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -6.9,
+     "apparent": -11.0,
+     "wind": 0.8,
+     "precip": 5,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -4.1,
+     "apparent": -8.3,
+     "wind": 1.0,
+     "precip": 6,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -2.0,
+     "apparent": -6.3,
+     "wind": 1.4,
+     "precip": 8,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -0.9,
+     "apparent": -5.5,
+     "wind": 1.9,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -0.4,
+     "apparent": -5.3,
+     "wind": 2.6,
+     "precip": 17,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -0.3,
+     "apparent": -5.2,
+     "wind": 3.0,
+     "precip": 20,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -0.4,
+     "apparent": -5.1,
+     "wind": 2.9,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -0.9,
+     "apparent": -5.3,
+     "wind": 2.7,
+     "precip": 14,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -1.2,
+     "apparent": -5.4,
+     "wind": 2.6,
+     "precip": 10,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -1.6,
+     "tmin": -10.1
+    },
+    "2027-01-03": {
+     "tmax": -0.0,
+     "tmin": -11.6
+    }
+   },
+   "status": "ok"
+  },
+  "망상오토캠핑리조트": {
+   "name": "망상오토캠핑리조트",
+   "lat": 37.59923,
+   "lon": 129.08098,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -4.0,
+     "apparent": -8.8,
+     "wind": 2.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.8,
+     "aqi": 30
+    },
+    "2027-01-02T09:00": {
+     "temp": -3.6,
+     "apparent": -8.2,
+     "wind": 1.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.3,
+     "aqi": 31
+    },
+    "2027-01-02T10:00": {
+     "temp": -2.5,
+     "apparent": -7.2,
+     "wind": 1.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.4,
+     "aqi": 31
+    },
+    "2027-01-02T11:00": {
+     "temp": -0.9,
+     "apparent": -6.1,
+     "wind": 2.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.2,
+     "aqi": 31
+    },
+    "2027-01-02T12:00": {
+     "temp": 0.2,
+     "apparent": -5.3,
+     "wind": 3.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": 10.0,
+     "aqi": 32
+    },
+    "2027-01-02T13:00": {
+     "temp": 0.7,
+     "apparent": -5.0,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.3,
+     "aqi": 33
+    },
+    "2027-01-02T14:00": {
+     "temp": 0.7,
+     "apparent": -5.1,
+     "wind": 4.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 12.1,
+     "aqi": 34
+    },
+    "2027-01-02T15:00": {
+     "temp": 0.4,
+     "apparent": -5.6,
+     "wind": 4.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 12.5,
+     "aqi": 36
+    },
+    "2027-01-02T16:00": {
+     "temp": -0.4,
+     "apparent": -6.4,
+     "wind": 4.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.8,
+     "aqi": 38
+    },
+    "2027-01-02T17:00": {
+     "temp": -1.5,
+     "apparent": -7.6,
+     "wind": 4.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.7,
+     "aqi": 39
+    },
+    "2027-01-02T18:00": {
+     "temp": -2.6,
+     "apparent": -9.0,
+     "wind": 5.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.9,
+     "aqi": 41
+    },
+    "2027-01-03T08:00": {
+     "temp": -6.1,
+     "apparent": -11.9,
+     "wind": 3.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -5.1,
+     "apparent": -10.9,
+     "wind": 3.7,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -3.3,
+     "apparent": -9.0,
+     "wind": 3.5,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -1.2,
+     "apparent": -6.8,
+     "wind": 3.4,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": 0.5,
+     "apparent": -5.0,
+     "wind": 3.3,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 1.5,
+     "apparent": -4.0,
+     "wind": 3.6,
+     "precip": 1,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 2.2,
+     "apparent": -3.4,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 2.4,
+     "apparent": -3.1,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 1.8,
+     "apparent": -3.2,
+     "wind": 3.1,
+     "precip": 2,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 0.7,
+     "apparent": -3.6,
+     "wind": 2.0,
+     "precip": 4,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.0,
+     "apparent": -4.1,
+     "wind": 1.8,
+     "precip": 6,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": 0.7,
+     "tmin": -7.2
+    },
+    "2027-01-03": {
+     "tmax": 2.4,
+     "tmin": -7.8
+    }
+   },
+   "status": "ok"
+  },
+  "노을캠핑장": {
+   "name": "노을캠핑장",
+   "lat": 37.57473,
+   "lon": 126.87173,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -8.8,
+     "apparent": -12.3,
+     "wind": 0.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 56.1,
+     "aqi": 69
+    },
+    "2027-01-02T09:00": {
+     "temp": -8.2,
+     "apparent": -11.7,
+     "wind": 0.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 56.3,
+     "aqi": 73
+    },
+    "2027-01-02T10:00": {
+     "temp": -6.8,
+     "apparent": -10.3,
+     "wind": 0.2,
+     "precip": 1,
+     "code": 0,
+     "pm25": 45.3,
+     "aqi": 77
+    },
+    "2027-01-02T11:00": {
+     "temp": -4.9,
+     "apparent": -8.9,
+     "wind": 1.0,
+     "precip": 3,
+     "code": 0,
+     "pm25": 27.7,
+     "aqi": 80
+    },
+    "2027-01-02T12:00": {
+     "temp": -3.4,
+     "apparent": -7.9,
+     "wind": 1.8,
+     "precip": 4,
+     "code": 1,
+     "pm25": 15.9,
+     "aqi": 81
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.6,
+     "apparent": -7.7,
+     "wind": 2.9,
+     "precip": 4,
+     "code": 1,
+     "pm25": 11.9,
+     "aqi": 82
+    },
+    "2027-01-02T14:00": {
+     "temp": -2.3,
+     "apparent": -7.9,
+     "wind": 4.2,
+     "precip": 4,
+     "code": 2,
+     "pm25": 9.6,
+     "aqi": 82
+    },
+    "2027-01-02T15:00": {
+     "temp": -2.4,
+     "apparent": -8.4,
+     "wind": 4.9,
+     "precip": 4,
+     "code": 2,
+     "pm25": 7.9,
+     "aqi": 83
+    },
+    "2027-01-02T16:00": {
+     "temp": -3.2,
+     "apparent": -9.1,
+     "wind": 4.8,
+     "precip": 3,
+     "code": 1,
+     "pm25": 6.4,
+     "aqi": 83
+    },
+    "2027-01-02T17:00": {
+     "temp": -4.5,
+     "apparent": -10.2,
+     "wind": 4.3,
+     "precip": 1,
+     "code": 1,
+     "pm25": 6.1,
+     "aqi": 83
+    },
+    "2027-01-02T18:00": {
+     "temp": -5.6,
+     "apparent": -11.0,
+     "wind": 3.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.4,
+     "aqi": 83
+    },
+    "2027-01-03T08:00": {
+     "temp": -10.8,
+     "apparent": -15.3,
+     "wind": 1.7,
+     "precip": 3,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -9.9,
+     "apparent": -14.7,
+     "wind": 2.3,
+     "precip": 4,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -8.0,
+     "apparent": -12.9,
+     "wind": 2.3,
+     "precip": 5,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -5.6,
+     "apparent": -10.2,
+     "wind": 1.8,
+     "precip": 6,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -3.6,
+     "apparent": -7.8,
+     "wind": 1.2,
+     "precip": 8,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -2.3,
+     "apparent": -6.4,
+     "wind": 1.3,
+     "precip": 11,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -1.3,
+     "apparent": -5.9,
+     "wind": 2.6,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -0.7,
+     "apparent": -5.5,
+     "wind": 3.5,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -0.5,
+     "apparent": -5.2,
+     "wind": 3.6,
+     "precip": 22,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -0.7,
+     "apparent": -5.1,
+     "wind": 3.3,
+     "precip": 27,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.8,
+     "apparent": -5.0,
+     "wind": 2.9,
+     "precip": 29,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -2.3,
+     "tmin": -9.4
+    },
+    "2027-01-03": {
+     "tmax": 0.5,
+     "tmin": -11.5
+    }
+   },
+   "status": "ok"
+  },
+  "에버랜드": {
+   "name": "에버랜드",
+   "lat": 37.29197,
+   "lon": 127.20262,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -7.3,
+     "apparent": -11.6,
+     "wind": 1.4,
+     "precip": 1,
+     "code": 0,
+     "pm25": 43.2,
+     "aqi": 65
+    },
+    "2027-01-02T09:00": {
+     "temp": -7.0,
+     "apparent": -11.3,
+     "wind": 1.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 44.2,
+     "aqi": 68
+    },
+    "2027-01-02T10:00": {
+     "temp": -5.7,
+     "apparent": -10.2,
+     "wind": 1.8,
+     "precip": 1,
+     "code": 0,
+     "pm25": 32.4,
+     "aqi": 70
+    },
+    "2027-01-02T11:00": {
+     "temp": -3.9,
+     "apparent": -8.7,
+     "wind": 2.5,
+     "precip": 3,
+     "code": 0,
+     "pm25": 21.5,
+     "aqi": 72
+    },
+    "2027-01-02T12:00": {
+     "temp": -2.6,
+     "apparent": -7.8,
+     "wind": 3.3,
+     "precip": 4,
+     "code": 0,
+     "pm25": 18.5,
+     "aqi": 73
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.0,
+     "apparent": -7.8,
+     "wind": 4.3,
+     "precip": 4,
+     "code": 0,
+     "pm25": 16.3,
+     "aqi": 74
+    },
+    "2027-01-02T14:00": {
+     "temp": -2.0,
+     "apparent": -8.3,
+     "wind": 5.5,
+     "precip": 4,
+     "code": 0,
+     "pm25": 12.6,
+     "aqi": 74
+    },
+    "2027-01-02T15:00": {
+     "temp": -2.3,
+     "apparent": -8.9,
+     "wind": 6.2,
+     "precip": 4,
+     "code": 0,
+     "pm25": 9.9,
+     "aqi": 75
+    },
+    "2027-01-02T16:00": {
+     "temp": -3.1,
+     "apparent": -9.5,
+     "wind": 5.8,
+     "precip": 3,
+     "code": 0,
+     "pm25": 8.8,
+     "aqi": 75
+    },
+    "2027-01-02T17:00": {
+     "temp": -4.2,
+     "apparent": -10.2,
+     "wind": 4.9,
+     "precip": 1,
+     "code": 0,
+     "pm25": 8.5,
+     "aqi": 75
+    },
+    "2027-01-02T18:00": {
+     "temp": -5.3,
+     "apparent": -10.9,
+     "wind": 4.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.9,
+     "aqi": 75
+    },
+    "2027-01-03T08:00": {
+     "temp": -10.0,
+     "apparent": -14.2,
+     "wind": 0.9,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -8.9,
+     "apparent": -13.2,
+     "wind": 1.0,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -6.6,
+     "apparent": -10.8,
+     "wind": 0.9,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -3.8,
+     "apparent": -7.8,
+     "wind": 0.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -1.6,
+     "apparent": -5.8,
+     "wind": 1.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -0.9,
+     "apparent": -5.4,
+     "wind": 2.0,
+     "precip": 2,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -1.0,
+     "apparent": -6.0,
+     "wind": 3.2,
+     "precip": 5,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -1.2,
+     "apparent": -6.5,
+     "wind": 4.0,
+     "precip": 10,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -1.4,
+     "apparent": -6.6,
+     "wind": 4.2,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -1.7,
+     "apparent": -6.7,
+     "wind": 4.0,
+     "precip": 26,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -2.0,
+     "apparent": -6.7,
+     "wind": 3.7,
+     "precip": 31,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -1.7,
+     "tmin": -9.0
+    },
+    "2027-01-03": {
+     "tmax": -0.6,
+     "tmin": -11.1
+    }
+   },
+   "status": "ok"
+  },
+  "캐리비안베이": {
+   "name": "캐리비안베이",
+   "lat": 37.29712,
+   "lon": 127.20068,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -7.5,
+     "apparent": -11.7,
+     "wind": 1.4,
+     "precip": 1,
+     "code": 0,
+     "pm25": 43.2,
+     "aqi": 65
+    },
+    "2027-01-02T09:00": {
+     "temp": -7.1,
+     "apparent": -11.4,
+     "wind": 1.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 44.2,
+     "aqi": 68
+    },
+    "2027-01-02T10:00": {
+     "temp": -5.8,
+     "apparent": -10.4,
+     "wind": 1.8,
+     "precip": 1,
+     "code": 0,
+     "pm25": 32.4,
+     "aqi": 70
+    },
+    "2027-01-02T11:00": {
+     "temp": -4.0,
+     "apparent": -8.9,
+     "wind": 2.5,
+     "precip": 3,
+     "code": 0,
+     "pm25": 21.5,
+     "aqi": 72
+    },
+    "2027-01-02T12:00": {
+     "temp": -2.7,
+     "apparent": -8.0,
+     "wind": 3.3,
+     "precip": 4,
+     "code": 0,
+     "pm25": 18.5,
+     "aqi": 73
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.2,
+     "apparent": -8.0,
+     "wind": 4.3,
+     "precip": 4,
+     "code": 0,
+     "pm25": 16.3,
+     "aqi": 74
+    },
+    "2027-01-02T14:00": {
+     "temp": -2.1,
+     "apparent": -8.5,
+     "wind": 5.5,
+     "precip": 4,
+     "code": 0,
+     "pm25": 12.6,
+     "aqi": 74
+    },
+    "2027-01-02T15:00": {
+     "temp": -2.4,
+     "apparent": -9.1,
+     "wind": 6.2,
+     "precip": 4,
+     "code": 0,
+     "pm25": 9.9,
+     "aqi": 75
+    },
+    "2027-01-02T16:00": {
+     "temp": -3.2,
+     "apparent": -9.7,
+     "wind": 5.8,
+     "precip": 3,
+     "code": 0,
+     "pm25": 8.8,
+     "aqi": 75
+    },
+    "2027-01-02T17:00": {
+     "temp": -4.4,
+     "apparent": -10.4,
+     "wind": 4.9,
+     "precip": 1,
+     "code": 0,
+     "pm25": 8.5,
+     "aqi": 75
+    },
+    "2027-01-02T18:00": {
+     "temp": -5.4,
+     "apparent": -11.1,
+     "wind": 4.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.9,
+     "aqi": 75
+    },
+    "2027-01-03T08:00": {
+     "temp": -10.2,
+     "apparent": -14.4,
+     "wind": 0.9,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -9.1,
+     "apparent": -13.3,
+     "wind": 1.0,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -6.8,
+     "apparent": -11.0,
+     "wind": 0.9,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -3.9,
+     "apparent": -8.0,
+     "wind": 0.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -1.8,
+     "apparent": -6.0,
+     "wind": 1.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -1.1,
+     "apparent": -5.6,
+     "wind": 2.0,
+     "precip": 2,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -1.1,
+     "apparent": -6.1,
+     "wind": 3.2,
+     "precip": 5,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -1.3,
+     "apparent": -6.6,
+     "wind": 4.0,
+     "precip": 10,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -1.5,
+     "apparent": -6.7,
+     "wind": 4.2,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -1.9,
+     "apparent": -6.9,
+     "wind": 4.0,
+     "precip": 26,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -2.1,
+     "apparent": -6.9,
+     "wind": 3.7,
+     "precip": 31,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -1.9,
+     "tmin": -9.1
+    },
+    "2027-01-03": {
+     "tmax": -0.8,
+     "tmin": -11.3
+    }
+   },
+   "status": "ok"
+  },
+  "롯데월드-어드벤처": {
+   "name": "롯데월드 어드벤처",
+   "lat": 37.51108,
+   "lon": 127.09819,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -7.4,
+     "apparent": -11.5,
+     "wind": 1.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 54.0,
+     "aqi": 70
+    },
+    "2027-01-02T09:00": {
+     "temp": -6.7,
+     "apparent": -10.9,
+     "wind": 1.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 54.5,
+     "aqi": 73
+    },
+    "2027-01-02T10:00": {
+     "temp": -5.5,
+     "apparent": -9.9,
+     "wind": 1.7,
+     "precip": 1,
+     "code": 0,
+     "pm25": 39.6,
+     "aqi": 77
+    },
+    "2027-01-02T11:00": {
+     "temp": -4.0,
+     "apparent": -8.6,
+     "wind": 2.1,
+     "precip": 1,
+     "code": 0,
+     "pm25": 27.8,
+     "aqi": 79
+    },
+    "2027-01-02T12:00": {
+     "temp": -2.8,
+     "apparent": -7.7,
+     "wind": 2.6,
+     "precip": 2,
+     "code": 0,
+     "pm25": 19.9,
+     "aqi": 81
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.1,
+     "apparent": -7.5,
+     "wind": 3.5,
+     "precip": 2,
+     "code": 0,
+     "pm25": 15.3,
+     "aqi": 81
+    },
+    "2027-01-02T14:00": {
+     "temp": -1.7,
+     "apparent": -7.5,
+     "wind": 4.4,
+     "precip": 2,
+     "code": 0,
+     "pm25": 12.0,
+     "aqi": 82
+    },
+    "2027-01-02T15:00": {
+     "temp": -1.7,
+     "apparent": -7.9,
+     "wind": 5.0,
+     "precip": 2,
+     "code": 0,
+     "pm25": 9.8,
+     "aqi": 82
+    },
+    "2027-01-02T16:00": {
+     "temp": -2.4,
+     "apparent": -8.5,
+     "wind": 5.0,
+     "precip": 1,
+     "code": 0,
+     "pm25": 8.3,
+     "aqi": 83
+    },
+    "2027-01-02T17:00": {
+     "temp": -3.4,
+     "apparent": -9.3,
+     "wind": 4.6,
+     "precip": 1,
+     "code": 0,
+     "pm25": 7.7,
+     "aqi": 83
+    },
+    "2027-01-02T18:00": {
+     "temp": -4.4,
+     "apparent": -10.1,
+     "wind": 4.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.2,
+     "aqi": 82
+    },
+    "2027-01-03T08:00": {
+     "temp": -9.5,
+     "apparent": -13.4,
+     "wind": 0.4,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -8.5,
+     "apparent": -12.6,
+     "wind": 0.8,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -6.5,
+     "apparent": -10.7,
+     "wind": 0.9,
+     "precip": 4,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -4.0,
+     "apparent": -8.1,
+     "wind": 0.9,
+     "precip": 7,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -2.0,
+     "apparent": -6.0,
+     "wind": 0.8,
+     "precip": 10,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -0.9,
+     "apparent": -5.1,
+     "wind": 1.4,
+     "precip": 11,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -0.2,
+     "apparent": -5.0,
+     "wind": 2.7,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 0.1,
+     "apparent": -5.0,
+     "wind": 3.8,
+     "precip": 14,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 0.1,
+     "apparent": -5.0,
+     "wind": 4.0,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -0.2,
+     "apparent": -5.1,
+     "wind": 4.0,
+     "precip": 24,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.4,
+     "apparent": -5.1,
+     "wind": 3.6,
+     "precip": 27,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -1.6,
+     "tmin": -8.5
+    },
+    "2027-01-03": {
+     "tmax": 0.6,
+     "tmin": -10.2
+    }
+   },
+   "status": "ok"
+  },
+  "강원도-양양": {
+   "name": "강원도 양양",
+   "lat": 38.0751,
+   "lon": 128.6191,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -5.4,
+     "apparent": -10.4,
+     "wind": 2.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.9,
+     "aqi": 31
+    },
+    "2027-01-02T09:00": {
+     "temp": -4.7,
+     "apparent": -9.7,
+     "wind": 2.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.4,
+     "aqi": 32
+    },
+    "2027-01-02T10:00": {
+     "temp": -3.7,
+     "apparent": -9.0,
+     "wind": 3.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.1,
+     "aqi": 32
+    },
+    "2027-01-02T11:00": {
+     "temp": -2.4,
+     "apparent": -8.4,
+     "wind": 4.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.3,
+     "aqi": 32
+    },
+    "2027-01-02T12:00": {
+     "temp": -1.4,
+     "apparent": -7.9,
+     "wind": 5.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.7,
+     "aqi": 33
+    },
+    "2027-01-02T13:00": {
+     "temp": -1.0,
+     "apparent": -7.8,
+     "wind": 6.1,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.2,
+     "aqi": 34
+    },
+    "2027-01-02T14:00": {
+     "temp": -0.7,
+     "apparent": -7.7,
+     "wind": 6.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.8,
+     "aqi": 35
+    },
+    "2027-01-02T15:00": {
+     "temp": -0.9,
+     "apparent": -8.0,
+     "wind": 6.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 10.4,
+     "aqi": 37
+    },
+    "2027-01-02T16:00": {
+     "temp": -1.5,
+     "apparent": -8.5,
+     "wind": 6.2,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.5,
+     "aqi": 38
+    },
+    "2027-01-02T17:00": {
+     "temp": -2.5,
+     "apparent": -9.2,
+     "wind": 5.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.9,
+     "aqi": 39
+    },
+    "2027-01-02T18:00": {
+     "temp": -3.5,
+     "apparent": -10.1,
+     "wind": 5.6,
+     "precip": 0,
+     "code": 0,
+     "pm25": 6.2,
+     "aqi": 40
+    },
+    "2027-01-03T08:00": {
+     "temp": -8.3,
+     "apparent": -14.8,
+     "wind": 5.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -7.3,
+     "apparent": -13.6,
+     "wind": 4.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -5.3,
+     "apparent": -11.2,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -2.6,
+     "apparent": -8.0,
+     "wind": 3.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -0.6,
+     "apparent": -5.5,
+     "wind": 2.2,
+     "precip": 0,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": 0.5,
+     "apparent": -4.0,
+     "wind": 1.6,
+     "precip": 1,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": 1.0,
+     "apparent": -3.2,
+     "wind": 1.4,
+     "precip": 2,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 1.2,
+     "apparent": -3.0,
+     "wind": 1.4,
+     "precip": 2,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 0.8,
+     "apparent": -3.1,
+     "wind": 1.2,
+     "precip": 1,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": 0.1,
+     "apparent": -3.8,
+     "wind": 1.1,
+     "precip": 0,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.5,
+     "apparent": -4.2,
+     "wind": 1.0,
+     "precip": 0,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -0.6,
+     "tmin": -8.2
+    },
+    "2027-01-03": {
+     "tmax": 1.5,
+     "tmin": -9.1
+    }
+   },
+   "status": "ok"
+  },
+  "곤지암리조트": {
+   "name": "곤지암리조트",
+   "lat": 37.33462,
+   "lon": 127.28748,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -8.6,
+     "apparent": -12.8,
+     "wind": 1.4,
+     "precip": 1,
+     "code": 0,
+     "pm25": 43.2,
+     "aqi": 65
+    },
+    "2027-01-02T09:00": {
+     "temp": -8.1,
+     "apparent": -12.4,
+     "wind": 1.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 44.2,
+     "aqi": 68
+    },
+    "2027-01-02T10:00": {
+     "temp": -6.7,
+     "apparent": -11.3,
+     "wind": 1.9,
+     "precip": 1,
+     "code": 0,
+     "pm25": 32.4,
+     "aqi": 70
+    },
+    "2027-01-02T11:00": {
+     "temp": -4.9,
+     "apparent": -9.9,
+     "wind": 2.7,
+     "precip": 3,
+     "code": 0,
+     "pm25": 21.5,
+     "aqi": 72
+    },
+    "2027-01-02T12:00": {
+     "temp": -3.5,
+     "apparent": -9.0,
+     "wind": 3.6,
+     "precip": 4,
+     "code": 0,
+     "pm25": 18.5,
+     "aqi": 73
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.9,
+     "apparent": -8.9,
+     "wind": 4.5,
+     "precip": 4,
+     "code": 0,
+     "pm25": 16.3,
+     "aqi": 74
+    },
+    "2027-01-02T14:00": {
+     "temp": -2.8,
+     "apparent": -9.2,
+     "wind": 5.5,
+     "precip": 4,
+     "code": 0,
+     "pm25": 12.6,
+     "aqi": 74
+    },
+    "2027-01-02T15:00": {
+     "temp": -3.0,
+     "apparent": -9.7,
+     "wind": 5.9,
+     "precip": 4,
+     "code": 0,
+     "pm25": 9.9,
+     "aqi": 75
+    },
+    "2027-01-02T16:00": {
+     "temp": -3.9,
+     "apparent": -10.3,
+     "wind": 5.6,
+     "precip": 3,
+     "code": 0,
+     "pm25": 8.8,
+     "aqi": 75
+    },
+    "2027-01-02T17:00": {
+     "temp": -5.1,
+     "apparent": -11.2,
+     "wind": 4.9,
+     "precip": 1,
+     "code": 0,
+     "pm25": 8.5,
+     "aqi": 75
+    },
+    "2027-01-02T18:00": {
+     "temp": -6.3,
+     "apparent": -12.1,
+     "wind": 4.3,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.9,
+     "aqi": 75
+    },
+    "2027-01-03T08:00": {
+     "temp": -11.3,
+     "apparent": -15.5,
+     "wind": 0.8,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -10.2,
+     "apparent": -14.5,
+     "wind": 0.9,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -7.8,
+     "apparent": -12.1,
+     "wind": 1.0,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -4.9,
+     "apparent": -9.0,
+     "wind": 0.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -2.6,
+     "apparent": -6.8,
+     "wind": 0.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -1.7,
+     "apparent": -6.2,
+     "wind": 1.7,
+     "precip": 2,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -1.6,
+     "apparent": -6.6,
+     "wind": 3.0,
+     "precip": 5,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -1.7,
+     "apparent": -7.1,
+     "wind": 4.0,
+     "precip": 10,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -2.1,
+     "apparent": -7.4,
+     "wind": 4.2,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -2.7,
+     "apparent": -7.8,
+     "wind": 4.0,
+     "precip": 26,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -3.1,
+     "apparent": -8.0,
+     "wind": 3.8,
+     "precip": 31,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -2.8,
+     "tmin": -10.2
+    },
+    "2027-01-03": {
+     "tmax": -0.9,
+     "tmin": -12.2
+    }
+   },
+   "status": "ok"
+  },
+  "하이원리조트": {
+   "name": "하이원리조트",
+   "lat": 37.2117,
+   "lon": 128.82125,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -11.0,
+     "apparent": -16.7,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 1,
+     "pm25": 9.6,
+     "aqi": 39
+    },
+    "2027-01-02T09:00": {
+     "temp": -10.8,
+     "apparent": -16.5,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 11.0,
+     "aqi": 40
+    },
+    "2027-01-02T10:00": {
+     "temp": -9.6,
+     "apparent": -15.8,
+     "wind": 4.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 10.0,
+     "aqi": 41
+    },
+    "2027-01-02T11:00": {
+     "temp": -7.9,
+     "apparent": -14.8,
+     "wind": 6.2,
+     "precip": 0,
+     "code": 1,
+     "pm25": 9.3,
+     "aqi": 41
+    },
+    "2027-01-02T12:00": {
+     "temp": -6.6,
+     "apparent": -14.0,
+     "wind": 7.2,
+     "precip": 0,
+     "code": 1,
+     "pm25": 10.8,
+     "aqi": 42
+    },
+    "2027-01-02T13:00": {
+     "temp": -6.1,
+     "apparent": -13.7,
+     "wind": 7.7,
+     "precip": 1,
+     "code": 1,
+     "pm25": 12.7,
+     "aqi": 43
+    },
+    "2027-01-02T14:00": {
+     "temp": -5.9,
+     "apparent": -13.6,
+     "wind": 7.7,
+     "precip": 3,
+     "code": 1,
+     "pm25": 12.8,
+     "aqi": 44
+    },
+    "2027-01-02T15:00": {
+     "temp": -6.2,
+     "apparent": -13.8,
+     "wind": 7.5,
+     "precip": 4,
+     "code": 0,
+     "pm25": 12.4,
+     "aqi": 46
+    },
+    "2027-01-02T16:00": {
+     "temp": -7.0,
+     "apparent": -14.3,
+     "wind": 7.2,
+     "precip": 5,
+     "code": 0,
+     "pm25": 11.4,
+     "aqi": 47
+    },
+    "2027-01-02T17:00": {
+     "temp": -8.1,
+     "apparent": -15.1,
+     "wind": 6.5,
+     "precip": 6,
+     "code": 0,
+     "pm25": 10.0,
+     "aqi": 48
+    },
+    "2027-01-02T18:00": {
+     "temp": -9.2,
+     "apparent": -16.0,
+     "wind": 6.1,
+     "precip": 6,
+     "code": 0,
+     "pm25": 9.1,
+     "aqi": 49
+    },
+    "2027-01-03T08:00": {
+     "temp": -14.3,
+     "apparent": -18.9,
+     "wind": 1.6,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -13.1,
+     "apparent": -17.8,
+     "wind": 1.6,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -11.2,
+     "apparent": -16.0,
+     "wind": 1.8,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -8.9,
+     "apparent": -14.0,
+     "wind": 2.4,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -7.0,
+     "apparent": -12.4,
+     "wind": 3.2,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -5.6,
+     "apparent": -11.4,
+     "wind": 4.2,
+     "precip": 2,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -4.5,
+     "apparent": -10.9,
+     "wind": 5.2,
+     "precip": 3,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": -4.1,
+     "apparent": -10.7,
+     "wind": 5.9,
+     "precip": 4,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": -4.7,
+     "apparent": -11.1,
+     "wind": 5.8,
+     "precip": 8,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -5.9,
+     "apparent": -12.0,
+     "wind": 5.3,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -6.8,
+     "apparent": -12.5,
+     "wind": 4.9,
+     "precip": 16,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -6.0,
+     "tmin": -13.6
+    },
+    "2027-01-03": {
+     "tmax": -3.9,
+     "tmin": -15.7
+    }
+   },
+   "status": "ok"
+  },
+  "한강-자전거길": {
+   "name": "한강 자전거길",
+   "lat": 37.58394,
+   "lon": 127.1638,
+   "hourly": {
+    "2027-01-02T08:00": {
+     "temp": -7.5,
+     "apparent": -11.1,
+     "wind": 0.5,
+     "precip": 1,
+     "code": 0,
+     "pm25": 54.0,
+     "aqi": 70
+    },
+    "2027-01-02T09:00": {
+     "temp": -6.8,
+     "apparent": -10.4,
+     "wind": 0.5,
+     "precip": 0,
+     "code": 0,
+     "pm25": 54.5,
+     "aqi": 73
+    },
+    "2027-01-02T10:00": {
+     "temp": -5.6,
+     "apparent": -9.5,
+     "wind": 0.9,
+     "precip": 1,
+     "code": 0,
+     "pm25": 39.6,
+     "aqi": 77
+    },
+    "2027-01-02T11:00": {
+     "temp": -4.0,
+     "apparent": -8.4,
+     "wind": 1.6,
+     "precip": 1,
+     "code": 0,
+     "pm25": 27.8,
+     "aqi": 79
+    },
+    "2027-01-02T12:00": {
+     "temp": -2.8,
+     "apparent": -7.6,
+     "wind": 2.4,
+     "precip": 2,
+     "code": 0,
+     "pm25": 19.9,
+     "aqi": 81
+    },
+    "2027-01-02T13:00": {
+     "temp": -2.1,
+     "apparent": -7.4,
+     "wind": 3.3,
+     "precip": 2,
+     "code": 0,
+     "pm25": 15.3,
+     "aqi": 81
+    },
+    "2027-01-02T14:00": {
+     "temp": -1.7,
+     "apparent": -7.4,
+     "wind": 4.3,
+     "precip": 1,
+     "code": 0,
+     "pm25": 12.0,
+     "aqi": 82
+    },
+    "2027-01-02T15:00": {
+     "temp": -1.7,
+     "apparent": -7.8,
+     "wind": 4.9,
+     "precip": 0,
+     "code": 0,
+     "pm25": 9.8,
+     "aqi": 82
+    },
+    "2027-01-02T16:00": {
+     "temp": -2.4,
+     "apparent": -8.4,
+     "wind": 4.8,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.3,
+     "aqi": 83
+    },
+    "2027-01-02T17:00": {
+     "temp": -3.5,
+     "apparent": -9.3,
+     "wind": 4.4,
+     "precip": 0,
+     "code": 0,
+     "pm25": 7.7,
+     "aqi": 83
+    },
+    "2027-01-02T18:00": {
+     "temp": -4.5,
+     "apparent": -10.1,
+     "wind": 4.0,
+     "precip": 0,
+     "code": 0,
+     "pm25": 8.2,
+     "aqi": 82
+    },
+    "2027-01-03T08:00": {
+     "temp": -9.7,
+     "apparent": -13.8,
+     "wind": 0.8,
+     "precip": 1,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T09:00": {
+     "temp": -8.8,
+     "apparent": -13.0,
+     "wind": 1.3,
+     "precip": 2,
+     "code": 0,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T10:00": {
+     "temp": -6.9,
+     "apparent": -11.1,
+     "wind": 1.2,
+     "precip": 2,
+     "code": 1,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T11:00": {
+     "temp": -4.4,
+     "apparent": -8.5,
+     "wind": 0.7,
+     "precip": 3,
+     "code": 2,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T12:00": {
+     "temp": -2.4,
+     "apparent": -6.4,
+     "wind": 0.7,
+     "precip": 4,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T13:00": {
+     "temp": -1.1,
+     "apparent": -5.4,
+     "wind": 1.6,
+     "precip": 6,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T14:00": {
+     "temp": -0.2,
+     "apparent": -5.0,
+     "wind": 2.9,
+     "precip": 9,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T15:00": {
+     "temp": 0.3,
+     "apparent": -4.7,
+     "wind": 3.7,
+     "precip": 12,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T16:00": {
+     "temp": 0.1,
+     "apparent": -4.7,
+     "wind": 3.6,
+     "precip": 15,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T17:00": {
+     "temp": -0.4,
+     "apparent": -4.9,
+     "wind": 3.3,
+     "precip": 17,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    },
+    "2027-01-03T18:00": {
+     "temp": -0.8,
+     "apparent": -5.1,
+     "wind": 3.0,
+     "precip": 18,
+     "code": 3,
+     "pm25": null,
+     "aqi": null
+    }
+   },
+   "daily": {
+    "2027-01-02": {
+     "tmax": -1.7,
+     "tmin": -8.4
+    },
+    "2027-01-03": {
+     "tmax": 0.4,
+     "tmin": -10.4
+    }
+   },
+   "status": "ok"
+  }
+ },
+ "errors": []
+}

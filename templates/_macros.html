@@ -1,0 +1,101 @@
+{# ── 공용 조각 ────────────────────────────────────────────────────────── #}
+
+{% macro controls(days, mode='home', active_day=0, root='./') %}
+<div class="controls" role="group" aria-label="날짜·시간·동반 고르기">
+  <div class="ctrl">
+    <span class="ctrl-lbl" id="lbl-day">날짜</span>
+    <div class="seg" role="group" aria-labelledby="lbl-day" id="seg-day">
+      {% if mode == 'home' %}
+        {% for d in days %}
+        <button type="button" class="tap segbtn{% if loop.index0 == active_day %} on{% endif %}" data-day="{{ loop.index0 }}" aria-pressed="{{ 'true' if loop.index0 == active_day else 'false' }}">{{ d.dow }} {{ d.md }}</button>
+        {% endfor %}
+      {% else %}
+        {% for d in days %}
+        <a class="tap segbtn{% if loop.index0 == active_day %} on{% endif %}" href="{{ root }}d/{{ d.date }}/"{% if loop.index0 == active_day %} aria-current="page"{% endif %}>{{ d.dow }} {{ d.md }}</a>
+        {% endfor %}
+        <a class="tap segbtn segbtn-more" href="{{ root }}">주말 전체</a>
+      {% endif %}
+    </div>
+  </div>
+  <div class="ctrl">
+    <span class="ctrl-lbl" id="lbl-hour">시간</span>
+    <div class="seg" role="group" aria-labelledby="lbl-hour" id="seg-hour">
+      {% for h in slots %}
+      <button type="button" class="tap segbtn{% if loop.index0 == default_slot %} on{% endif %}" data-hour="{{ h }}" aria-pressed="{{ 'true' if loop.index0 == default_slot else 'false' }}">{{ h }}시</button>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="ctrl">
+    <span class="ctrl-lbl" id="lbl-who">동반</span>
+    <div class="seg" role="group" aria-labelledby="lbl-who" id="seg-who">
+      {% for c in companions %}
+      <button type="button" class="tap segbtn{% if loop.index0 == default_who %} on{% endif %}" data-who="{{ c.key }}" aria-pressed="{{ 'true' if loop.index0 == default_who else 'false' }}">{{ c.label }}</button>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endmacro %}
+
+
+{% macro mgauge(dot_pct, thr_pct, label) %}
+<div class="mgauge" role="img" aria-label="{{ label }}">
+  <span class="mg-zone" style="width: {{ thr_pct }}%"></span>
+  <span class="mg-thr" style="left: {{ thr_pct }}%"></span>
+  {% if dot_pct is not none %}<span class="mg-dot" style="left: {{ dot_pct }}%"></span>{% endif %}
+</div>
+{% endmacro %}
+
+
+{% macro row_actions(r, root) %}
+<div class="acts">
+  <button type="button" class="savebtn" data-save="{{ r.slug }}" aria-pressed="false" title="{{ r.name }}을(를) ‘내가 정한 곳’에 저장">저장</button>
+  <a class="act act-ics" href="{{ root }}{{ r.url[1:] }}weather.ics" download data-ics="{{ r.slug }}" title="{{ r.name }} 일정을 지금 설정(날짜·시간·동반)대로 캘린더에 저장 (.ics)">.ics 저장</a>
+  <a class="act" href="https://map.kakao.com/link/search/{{ r.name | urlencode }}" target="_blank" rel="noopener" title="{{ r.name }} 카카오맵에서 찾기">카카오맵</a>
+  <a class="act" href="https://map.naver.com/p/search/{{ r.name | urlencode }}" target="_blank" rel="noopener" title="{{ r.name }} 네이버지도에서 찾기">네이버지도</a>
+</div>
+{% endmacro %}
+
+
+{% macro ledger_row(r, root, snap) %}
+<tr class="lrow {{ r.group }}" data-slug="{{ r.slug }}" data-group="{{ r.group }}">
+  <td class="c-rank" data-label="순위">
+    <a class="ranklink" href="{{ root }}c/{{ r.cat }}/">{{ r.rank_txt }}</a>
+    <a class="gsrc" href="{{ r.gUrl }}" rel="noopener">GenRank.com · {{ snap.week_start }} 주 측정</a>
+  </td>
+  <td class="c-name" data-label="장소">
+    <a class="pname tap" href="{{ root }}{{ r.url[1:] }}">{{ r.name }}</a>
+  </td>
+  <td class="c-gauge" data-label="체감 눈금">
+    {{ mgauge(r.dot_pct, r.thr_pct, r.name ~ ' 체감 ' ~ r.temp_txt ~ ', ' ~ r.thr_label) }}
+  </td>
+  <td class="c-temp" data-label="체감"><span class="n">{{ r.temp_txt }}</span></td>
+  <td class="c-wind" data-label="바람"><span class="n">{{ r.wind_txt }}</span></td>
+  <td class="c-precip" data-label="강수"><span class="n">{{ r.precip_txt }}</span></td>
+  <td class="c-pm" data-label="미세먼지"><span class="n">{{ r.pm_txt }}</span></td>
+  <td class="c-verdict" data-label="판정">
+    <span class="badge {{ r.group }}">{{ r.label }}</span>
+    <span class="why">{{ r.reasons | join(' · ') if r.reasons else ('기준 안' if r.ok is true else '') }}</span>
+  </td>
+  <td class="c-act" data-label="저장·길찾기">{{ row_actions(r, root) }}</td>
+</tr>
+{% endmacro %}
+
+
+{% macro hero_gauge(rows, days, day_index, thr_pct, thr_label, judged_total, hour) %}
+<figure class="herofig">
+  <div class="gauge" id="heroGauge">
+    <div class="g-track">
+      <div class="g-cold" id="gCold" style="width: {{ thr_pct }}%"></div>
+      <div class="g-thr" id="gThr" style="left: {{ thr_pct }}%"></div>
+      {% for r in rows if r.dot_pct is not none %}
+      <span class="g-dot lane{{ loop.index0 % 3 }} {{ r.group }}" data-lane="{{ loop.index0 % 3 }}" data-slug="{{ r.slug }}" style="left: {{ r.dot_pct }}%"></span>
+      {% endfor %}
+    </div>
+    <div class="g-ticks" aria-hidden="true">
+      <span style="left:0%">−20</span><span style="left:20%">−10</span><span style="left:40%">0</span><span style="left:60%">10</span><span style="left:80%">20</span><span style="left:100%">30℃</span>
+    </div>
+    <div class="g-thrlabel" id="gThrLabel" style="left: {{ thr_pct }}%">{{ thr_label }}</div>
+  </div>
+  <figcaption>이번 주말 <span id="gcap-when">{{ days[day_index].md }} {{ days[day_index].dow }} {{ hour }}시</span>, 판정한 {{ judged_total }}곳의 체감온도(±1시간 최저). 빨간 선 왼쪽이 기준 밖입니다.</figcaption>
+</figure>
+{% endmacro %}

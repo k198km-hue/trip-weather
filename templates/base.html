@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ page_description }}">
+{% if noindex %}<meta name="robots" content="noindex">{% endif %}
+{% if verify_google %}<meta name="google-site-verification" content="{{ verify_google }}">{% endif %}
+{% if verify_naver %}<meta name="naver-site-verification" content="{{ verify_naver }}">{% endif %}
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="{{ site_name }}">
+<meta property="og:title" content="{{ page_title }}">
+<meta property="og:description" content="{{ page_description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ site_url }}/{{ og_image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page_title }}">
+<meta name="twitter:description" content="{{ page_description }}">
+<meta name="twitter:image" content="{{ site_url }}/{{ og_image }}">
+<link rel="icon" href="{{ root }}static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="{{ root }}static/style.css">
+</head>
+<body class="{% block bodyclass %}page{% endblock %}" data-root="{{ root }}">
+<a class="skip" href="#main">본문으로</a>
+<header class="masthead">
+  <a class="brand tap" href="{{ root }}">여행 전 날씨 확인하세요</a>
+  <nav class="topnav" aria-label="주요 메뉴">
+    <a class="tap" href="{{ root }}">이번 주말</a>
+    <a class="tap" href="{{ root }}indoor/">실내 대안</a>
+    <a class="tap" href="{{ root }}about/">기준과 한계</a>
+  </nav>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<footer class="sitefoot">
+  <div class="foot-inner">
+    <p class="foot-src">출처: Open-Meteo.com · GenRank.com · © OpenStreetMap contributors</p>
+    <p class="foot-src2">날씨 <a href="https://open-meteo.com/" rel="noopener">Open-Meteo.com (CC BY 4.0)</a> · 장소 순위 <a href="https://www.genrank.com/" rel="noopener">GenRank.com</a> · 좌표 © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors (ODbL)</a></p>
+    <p class="foot-note">GenRank.com 순위는 {{ snap.week_start }} 주 측정 기준 인기 순위이며 품질·판매 순위가 아닙니다. 판정 기준은 이 서비스가 정한 자체 기준이고 건강 지침이 아닙니다.</p>
+    <p class="foot-note">GenRank.com 자료 {{ snap.week_start }} 주 측정 ({{ snap.week_label }} 에디션) · 예보 {{ fetched_txt }} 갱신 · 페이지 생성 {{ built_at }}</p>
+    <nav class="footnav" aria-label="안내">
+      <a class="tap" href="{{ root }}about/">기준과 한계</a>
+      <a class="tap" href="{{ root }}about/#sources">데이터 출처</a>
+      <a class="tap" href="{{ root }}about/#updates">갱신 때</a>
+      <a class="tap" href="{{ root }}indoor/">실내 대안</a>
+    </nav>
+  </div>
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

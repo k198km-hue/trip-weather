@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block bodyclass %}page-404{% endblock %}
+{% block content %}
+<section class="notfound">
+  <p class="kicker">404 · 찾는 페이지가 없습니다</p>
+  <h1>여기에는 아무것도 없습니다</h1>
+  <p class="lede">주소가 바뀌었거나 잘못 적혔습니다. 이번 주말 여행지·나들이 날씨 판정으로 돌아가세요.</p>
+  <p class="srcrow">
+    <a class="tap btn-primary" href="{{ root }}">이번 주말 판정 보기 →</a>
+    <a class="tap btn-ghost" href="{{ root }}indoor/">실내 대안</a>
+    <a class="tap btn-ghost" href="{{ root }}about/">기준과 한계</a>
+  </p>
+  <p class="foot-note">출처: Open-Meteo.com · GenRank.com · © OpenStreetMap contributors</p>
+</section>
+{% endblock %}

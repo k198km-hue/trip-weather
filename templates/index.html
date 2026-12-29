@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+{% from "_macros.html" import ledger_row, controls, hero_gauge, row_actions with context %}
+{% block bodyclass %}page-home{% endblock %}
+{% block content %}
+<div class="picked" id="picked" hidden></div>
+{% if stale %}
+<p class="stale" role="status">예보 기준 시각({{ fetched_txt }})이 지났습니다. 다음 갱신(매일 05:30 KST)을 기다리는 중이며, 아래 판정은 그 시각 예보 기준입니다.</p>
+{% endif %}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="kicker">이번 주말 나들이 날씨 · GenRank.com {{ snap.week_start }} 주 기준</p>
+    <h1>{{ site_name }}</h1>
+    <p class="lede">이번 주말 여행지·나들이 명소 {{ judged_total }}곳, 실제 체감온도·강수확률·미세먼지로 <strong>'가도 좋음 / 겨울엔 무리'</strong>를 1초 만에 확인하세요.</p>
+    <a class="finding-card" id="summary-card" href="{{ root }}about/#criteria">
+      <span class="fc-k">이번 주말 한눈에 — 판정 {{ judged_total }}곳 <span class="fc-go">기준 보기 →</span></span>
+      <span class="fc-nums">
+        <span class="fc-n"><b id="sum-pass">{{ counts_default.pass }}</b><i>가도 좋음</i></span>
+        <span class="fc-op" aria-hidden="true">·</span>
+        <span class="fc-n"><b id="sum-fail">{{ counts_default.fail }}</b><i>겨울엔 무리</i></span>
+        <span class="fc-op" aria-hidden="true">·</span>
+        <span class="fc-n"><b>{{ judged_total }}</b><i>여행지·명소</i></span>
+      </span>
+    </a>
+  </div>
+  {{ hero_gauge(rows, days, default_day, rows[0].thr_pct if rows else 36, rows[0].thr_label if rows else '', judged_total, slots[default_slot]) }}
+</section>
+
+<section class="revisit" id="revisit" aria-label="저장 목록과 주말 재확인 알림">
+  <div class="rv-col">
+    <h2 class="rv-h">내가 정한 곳 <span class="rv-count" id="saved-count">0</span></h2>
+    <ul class="saved-list" id="saved-list"></ul>
+    <p class="rv-note" id="saved-empty">아직 저장한 곳이 없습니다 — 아래 [저장]을 누르면 이 기기에 남습니다.</p>
+    <button type="button" class="linkbtn" id="saved-clear" hidden>저장 목록 전부 비우기</button>
+    <p class="rv-status" id="saved-status" role="status" aria-live="polite"></p>
+  </div>
+  <div class="rv-col">
+    <h2 class="rv-h">매주 금요일 재확인</h2>
+    <div class="rv-actions">
+      <a class="tap btn-ghost" id="link-weekly-ics" href="{{ root }}weekly-friday.ics" download>매주 금요일 반복 .ics</a>
+      <button type="button" class="tap btn-ghost" id="btn-notify">브라우저 알림 켜기</button>
+    </div>
+    <p class="rv-status" id="notify-status" role="status" aria-live="polite"></p>
+    <p class="rv-note rv-small">.ics는 매주 금 18:00 반복 일정 · 브라우저 알림은 금 15시 이후 방문 시</p>
+  </div>
+</section>
+
+<section class="board" id="board" aria-label="이번 주말 판정">
+  {{ controls(days, 'home', default_day, root) }}
+  <div class="resulthead">
+    <p class="counts" aria-live="polite">
+      <span class="c-pass">가도 좋음 <b id="cnt-pass">{{ counts_default.pass }}</b></span>
+      <span class="c-sep">·</span>
+      <span class="c-fail">겨울엔 무리 <b id="cnt-fail">{{ counts_default.fail }}</b></span>
+      <span class="c-unk" id="cnt-unk-wrap"{% if not counts_default.unknown %} hidden{% endif %}> · 확인 못 함 <b id="cnt-unk">{{ counts_default.unknown }}</b></span>
+    </p>
+    <p class="criteria"><span id="criteria-line">{{ criteria_default }}</span>. 자체 기준, 건강 지침 아님 · <a href="{{ root }}about/#criteria">기준표</a></p>
+  </div>
+
+  <div class="livecheck" id="livecheck">
+    <button type="button" class="tap btn-ghost" id="btn-live">이번 주말 예보 지금 다시 확인</button>
+    <span class="live-hint" id="live-hint">Open-Meteo에서 {{ judged_total }}곳 예보를 브라우저로 다시 받아 판정을 갱신합니다.</span>
+    <div class="live-status" id="live-status" role="status" aria-live="polite" hidden>
+      <span class="spinner" id="live-spinner" aria-hidden="true"></span><span id="live-status-text">예보를 다시 받는 중…</span>
+    </div>
+    <div class="live-error" id="live-error" role="alert" hidden>
+      <p id="live-error-text">날씨 예보를 다시 받지 못했습니다. 아래 판정은 {{ fetched_txt }} 예보 기준입니다.</p>
+      <button type="button" class="tap btn-primary" id="btn-live-retry">다시 시도</button>
+    </div>
+  </div>
+
+  <section class="audit" id="top3" aria-labelledby="top3-h">
+    <div class="audit-head">
+      <h2 class="audit-h" id="top3-h">이번 주말 가도 좋은 곳 TOP 3</h2>
+      <p class="audit-lede" id="top3-lede">가도 좋음 판정을 받은 곳 가운데 체감온도가 가장 높은 3곳입니다.</p>
+    </div>
+    <ol class="audit-list" id="top3-list">
+      {% for a in top3 %}
+      <li class="audit-item" data-slug="{{ a.slug }}">
+        <p class="au-score"><span class="au-gap">{{ a.temp_txt }}</span><span class="au-gapk">체감온도</span></p>
+        <div class="au-main">
+          <a class="au-name tap" href="{{ root }}{{ a.url[1:] }}">{{ a.name }}</a>
+          <p class="au-ai">{{ a.rank_txt }} · GenRank.com {{ snap.week_start }} 주 측정</p>
+          <p class="au-real">{{ days[default_day].md }} {{ days[default_day].dow }} {{ slots[default_slot] }}시 · {{ companions[default_who].label }} — 체감 {{ a.temp_txt }} · 강수 {{ a.precip_txt }} · 미세먼지 {{ a.pm_txt }}</p>
+        </div>
+        {{ row_actions(a, root) }}
+      </li>
+      {% else %}
+      <li class="audit-none">이 설정에서는 가도 좋아요인 곳이 없습니다. 다른 날짜·시간·동반을 골라 보세요.</li>
+      {% endfor %}
+    </ol>
+    <p class="audit-note">가도 좋음은 체감·바람·강수·미세먼지가 기준 안에 든 곳입니다. 기준표는 <a href="{{ root }}about/#criteria">기준과 한계</a>에 있습니다.</p>
+  </section>
+
+  {% if rows %}
+  <table class="ledger" id="ledger">
+    <caption class="sr-only">이번 주말 여행지·나들이 판정 목록. 기본값: {{ days[default_day].label }} {{ slots[default_slot] }}시, 아이와</caption>
+    <colgroup><col class="col-rank"><col class="col-name"><col class="col-gauge"><col class="col-n"><col class="col-n"><col class="col-n"><col class="col-pm"><col class="col-verdict"><col class="col-act"></colgroup>
+    <thead>
+      <tr>
+        <th scope="col">순위 · 측정</th>
+        <th scope="col">장소</th>
+        <th scope="col">체감 눈금</th>
+        <th scope="col">체감</th>
+        <th scope="col">바람</th>
+        <th scope="col">강수</th>
+        <th scope="col">미세먼지</th>
+        <th scope="col">판정</th>
+        <th scope="col">저장 · 길찾기</th>
+      </tr>
+    </thead>
+    <tbody id="ledger-body">
+      {% for r in rows %}
+      {{ ledger_row(r, root, snap) }}
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="empty">이번 주 판정할 야외 장소가 없습니다. 예보가 들어오면 다시 보여 드립니다.</p>
+  {% endif %}
+  <p class="tablenote">체감·바람·강수·미세먼지는 그 시각 전후 1시간(±1시간) 창의 최솟값/최댓값입니다. 미세먼지가 ‘확인 못 함’이면 그 항목은 판정에서 뺍니다. 순위 옆 ‘GenRank.com · {{ snap.week_start }} 주 측정’을 누르면 GenRank.com의 해당 장소 페이지가 열립니다. [.ics 저장]은 지금 고른 날짜·시간·동반 그대로 캘린더 일정 파일을 내려받습니다.</p>
+</section>
+
+{% include "_search.html" %}
+
+<section class="strip" aria-label="이어 보기">
+  <a class="strip-link" href="{{ root }}indoor/"><span class="strip-k">비·추위·미세먼지가 나쁜 날</span><span class="strip-t">실내 대안 보기 →</span></a>
+  <a class="strip-link" href="{{ root }}about/"><span class="strip-k">이 판정은 어떻게 나왔나</span><span class="strip-t">기준과 한계 →</span></a>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>window.__TRIPWEATHER__ = {{ data_json | safe }};</script>
+<script src="{{ root }}static/app.js" defer></script>
+{% endblock %}

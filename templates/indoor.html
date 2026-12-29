@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block bodyclass %}page-indoor{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="위치">
+  <a href="{{ root }}">이번 주말</a><span> / </span><span aria-current="page">실내 대안</span>
+</nav>
+<header class="cat-head">
+  <p class="kicker">실내 대안 · GenRank.com {{ snap.week_start }} 주 측정</p>
+  <h1>실내 대안</h1>
+  <p class="lede">비가 오거나 너무 춥거나 미세먼지가 나쁜 날, 대신 갈 수 있는 실내 장소입니다. GenRank.com {{ snap.week_start }} 주 측정 인기 순위에서 골랐습니다. 실내 장소는 날씨 판정을 하지 않습니다.</p>
+</header>
+
+{% for item in indoor_cats %}
+<section class="indoor-cat">
+  <h2 class="h2"><a href="{{ root }}c/{{ item.cat.key }}/">{{ item.cat.name }}</a> <span class="h2-sub">{{ item.cat.why }}</span></h2>
+  <table class="ledger compact">
+    <caption class="sr-only">{{ item.cat.name }} 상위 {{ item.members | length }}곳</caption>
+    <thead><tr><th scope="col">순위</th><th scope="col">장소</th><th scope="col">점수</th><th scope="col">지난주</th><th scope="col">GenRank.com</th></tr></thead>
+    <tbody>
+      {% for m in item.members %}
+      <tr class="lrow plain">
+        <td class="c-rank" data-label="순위">{{ m.rank }}위</td>
+        <td class="c-name" data-label="장소"><a class="pname tap" href="{{ m.gUrl }}" rel="noopener" target="_blank">{{ m.name }}</a></td>
+        <td class="c-score" data-label="점수"><span class="n">{{ '%.1f' | format(m.score) if m.score is not none else '—' }}</span></td>
+        <td class="c-prev" data-label="지난주">{{ m.previous_rank ~ '위' if m.previous_rank else '—' }}</td>
+        <td class="c-src" data-label="GenRank"><a class="gsrc" href="{{ m.gUrl }}" rel="noopener" target="_blank">GenRank.com · {{ snap.week_start }} 주 측정</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endfor %}
+
+{% if indoor_sites %}
+<section class="indoor-cat">
+  <h2 class="h2">엔터테인먼트 시설 가운데 실내 시설 <span class="h2-sub">야외 판정에서 뺀 곳</span></h2>
+  <table class="ledger compact">
+    <caption class="sr-only">실내 시설</caption>
+    <thead><tr><th scope="col">순위</th><th scope="col">장소</th><th scope="col">점수</th><th scope="col">GenRank.com</th></tr></thead>
+    <tbody>
+      {% for p in indoor_sites %}
+      {% set r = p.ranks[0] %}
+      <tr class="lrow plain">
+        <td class="c-rank" data-label="순위">{{ r.rank }}위</td>
+        <td class="c-name" data-label="장소"><a class="pname tap" href="{{ p.genrank_url }}" rel="noopener" target="_blank">{{ p.name }}</a></td>
+        <td class="c-score" data-label="점수"><span class="n">{{ '%.1f' | format(r.score) if r.score is not none else '—' }}</span></td>
+        <td class="c-src" data-label="GenRank"><a class="gsrc" href="{{ p.genrank_url }}" rel="noopener" target="_blank">GenRank.com · {{ snap.week_start }} 주 측정</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <p class="note">이름에 ‘아쿠아리움’이 들어간 곳은 실내 시설이라 야외 날씨 판정에서 뺐습니다(엔터테인먼트 시설 카테고리 순위는 그대로 보여 줍니다).</p>
+</section>
+{% endif %}
+
+<p class="note wrap">GenRank.com 순위는 참고용 인기 순위이며 품질·판매 순위가 아닙니다. 운영 시간·휴관일은 반영하지 않았으니 방문 전에 확인하세요.</p>
+<p class="backlink"><a class="tap" href="{{ root }}">← 이번 주말 판정 전체 보기</a></p>
+{% endblock %}

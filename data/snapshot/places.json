@@ -1,0 +1,1054 @@
+[
+ {
+  "slug": "설악산",
+  "id": "2ee93fb2-3f8d-43f4-8c45-ad7a2f8c345c",
+  "name": "설악산",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-mountains",
+    "rank": 1,
+    "score": 176.1631,
+    "previous_rank": 1
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%A4%EC%95%85%EC%82%B0",
+  "category": "places-travel-mountains",
+  "rank": 1,
+  "score": 176.1631,
+  "previous_rank": 1
+ },
+ {
+  "slug": "아차산",
+  "id": "fc2f45e1-798d-40e0-9be5-d238921017ae",
+  "name": "아차산",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-mountains",
+    "rank": 2,
+    "score": 139.5509,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%B0%A8%EC%82%B0",
+  "category": "places-travel-mountains",
+  "rank": 2,
+  "score": 139.5509,
+  "previous_rank": 2
+ },
+ {
+  "slug": "북한산",
+  "id": "27150239-4fa9-4c1c-a078-3fa3b6048f1b",
+  "name": "북한산",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-mountains",
+    "rank": 3,
+    "score": 121.0889,
+    "previous_rank": 4
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B6%81%ED%95%9C%EC%82%B0",
+  "category": "places-travel-mountains",
+  "rank": 3,
+  "score": 121.0889,
+  "previous_rank": 4
+ },
+ {
+  "slug": "덕유산",
+  "id": "3a31c0df-211e-4d2c-8415-dcdd08e37afb",
+  "name": "덕유산",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-mountains",
+    "rank": 4,
+    "score": 105.8253,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8D%95%EC%9C%A0%EC%82%B0",
+  "category": "places-travel-mountains",
+  "rank": 4,
+  "score": 105.8253,
+  "previous_rank": 3
+ },
+ {
+  "slug": "한라산",
+  "id": "43d27af0-762b-4705-a0b5-559467f8c01d",
+  "name": "한라산",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-mountains",
+    "rank": 5,
+    "score": 87.7907,
+    "previous_rank": 5
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%95%9C%EB%9D%BC%EC%82%B0",
+  "category": "places-travel-mountains",
+  "rank": 5,
+  "score": 87.7907,
+  "previous_rank": 5
+ },
+ {
+  "slug": "옐로스톤-국립공원",
+  "id": "a2aca7a8-9cea-4107-a455-2c296c9ea9f7",
+  "name": "옐로스톤 국립공원",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-parks",
+    "rank": 1,
+    "score": 136.865,
+    "previous_rank": 1
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%98%90%EB%A1%9C%EC%8A%A4%ED%86%A4-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+  "category": "places-travel-parks",
+  "rank": 1,
+  "score": 136.865,
+  "previous_rank": 1
+ },
+ {
+  "slug": "설악산-국립공원",
+  "id": "4f01fc6b-e707-43b7-9269-bdc22f858827",
+  "name": "설악산 국립공원",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-parks",
+    "rank": 2,
+    "score": 90.8771,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%A4%EC%95%85%EC%82%B0-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+  "category": "places-travel-parks",
+  "rank": 2,
+  "score": 90.8771,
+  "previous_rank": 2
+ },
+ {
+  "slug": "지리산",
+  "id": "bbaac6e1-7881-4f80-9f2c-331036eefe53",
+  "name": "지리산",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-parks",
+    "rank": 3,
+    "score": 87.4538,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A7%80%EB%A6%AC%EC%82%B0",
+  "category": "places-travel-parks",
+  "rank": 3,
+  "score": 87.4538,
+  "previous_rank": 3
+ },
+ {
+  "slug": "밴프-국립공원",
+  "id": "dd91869f-4dd2-4ce4-811a-4768dcd26bef",
+  "name": "밴프 국립공원",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-parks",
+    "rank": 4,
+    "score": 63.6827,
+    "previous_rank": 4
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B0%B4%ED%94%84-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+  "category": "places-travel-parks",
+  "rank": 4,
+  "score": 63.6827,
+  "previous_rank": 4
+ },
+ {
+  "slug": "세렝게티-국립공원",
+  "id": "9c0a1f12-2dc3-4e20-a543-565ad3c2a4cb",
+  "name": "세렝게티 국립공원",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-parks",
+    "rank": 5,
+    "score": 59.7476,
+    "previous_rank": 5
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%B8%EB%A0%9D%EA%B2%8C%ED%8B%B0-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+  "category": "places-travel-parks",
+  "rank": 5,
+  "score": 59.7476,
+  "previous_rank": 5
+ },
+ {
+  "slug": "강릉-경포대해수욕장",
+  "id": "ee3943c6-c851-4433-957b-b01a5ff98748",
+  "name": "강릉 경포대해수욕장",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-beaches",
+    "rank": 1,
+    "score": 84.0106,
+    "previous_rank": 1
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B0%95%EB%A6%89-%EA%B2%BD%ED%8F%AC%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+  "category": "places-travel-beaches",
+  "rank": 1,
+  "score": 84.0106,
+  "previous_rank": 1
+ },
+ {
+  "slug": "제주-협재해수욕장",
+  "id": "fa3eb4d7-1552-4c99-89d8-112d3ef04356",
+  "name": "제주 협재해수욕장",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-beaches",
+    "rank": 2,
+    "score": 83.9308,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A0%9C%EC%A3%BC-%ED%98%91%EC%9E%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+  "category": "places-travel-beaches",
+  "rank": 2,
+  "score": 83.9308,
+  "previous_rank": 2
+ },
+ {
+  "slug": "제주-함덕해수욕장",
+  "id": "daef7f1d-43ea-4cef-a589-9a76ff81bfcd",
+  "name": "제주 함덕해수욕장",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-beaches",
+    "rank": 3,
+    "score": 64.8353,
+    "previous_rank": 7
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A0%9C%EC%A3%BC-%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+  "category": "places-travel-beaches",
+  "rank": 3,
+  "score": 64.8353,
+  "previous_rank": 7
+ },
+ {
+  "slug": "isla-pasion",
+  "id": "ce917992-d519-464d-8028-09a3acab72f7",
+  "name": "Isla Pasion",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-beaches",
+    "rank": 4,
+    "score": 62.25,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/isla-pasion",
+  "category": "places-travel-beaches",
+  "rank": 4,
+  "score": 62.25,
+  "previous_rank": 3
+ },
+ {
+  "slug": "부산-해운대해수욕장",
+  "id": "5340a79a-c5a4-4cdd-a40a-a876842ae622",
+  "name": "부산 해운대해수욕장",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-beaches",
+    "rank": 5,
+    "score": 61.8291,
+    "previous_rank": 6
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B6%80%EC%82%B0-%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+  "category": "places-travel-beaches",
+  "rank": 5,
+  "score": 61.8291,
+  "previous_rank": 6
+ },
+ {
+  "slug": "n서울타워",
+  "id": "aba69857-9d44-4e00-bfaf-ca7798e63a50",
+  "name": "N서울타워",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-attractions",
+    "rank": 1,
+    "score": 116.1471,
+    "previous_rank": 1
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/n%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
+  "category": "places-travel-attractions",
+  "rank": 1,
+  "score": 116.1471,
+  "previous_rank": 1
+ },
+ {
+  "slug": "서울숲",
+  "id": "a5e414a0-816d-4e39-b451-09bb9d773aca",
+  "name": "서울숲",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-attractions",
+    "rank": 2,
+    "score": 78.4099,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EC%88%B2",
+  "category": "places-travel-attractions",
+  "rank": 2,
+  "score": 78.4099,
+  "previous_rank": 3
+ },
+ {
+  "slug": "국립중앙박물관",
+  "id": "eeed9687-8dec-4691-80a3-43decf81d1bc",
+  "name": "국립중앙박물관",
+  "kind": "indoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-cultural",
+    "rank": 1,
+    "score": 204.5363,
+    "previous_rank": 1
+   },
+   {
+    "category": "places-travel-attractions",
+    "rank": 3,
+    "score": 76.6234,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80",
+  "category": "places-cultural",
+  "rank": 1,
+  "score": 204.5363,
+  "previous_rank": 1
+ },
+ {
+  "slug": "에펠탑",
+  "id": "0c666fbf-7513-459f-9c8e-e3af68121eb8",
+  "name": "에펠탑",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-attractions",
+    "rank": 4,
+    "score": 74.5278,
+    "previous_rank": 5
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%97%90%ED%8E%A0%ED%83%91",
+  "category": "places-travel-attractions",
+  "rank": 4,
+  "score": 74.5278,
+  "previous_rank": 5
+ },
+ {
+  "slug": "서울식물원",
+  "id": "3257cef7-f0f6-4822-ae03-37c3318ad9b7",
+  "name": "서울식물원",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-attractions",
+    "rank": 5,
+    "score": 73.3051,
+    "previous_rank": 4
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EC%8B%9D%EB%AC%BC%EC%9B%90",
+  "category": "places-travel-attractions",
+  "rank": 5,
+  "score": 73.3051,
+  "previous_rank": 4
+ },
+ {
+  "slug": "제주-화산섬과-용암동굴",
+  "id": "4e1f29d4-36f8-4618-af7b-26564d26cf36",
+  "name": "제주 화산섬과 용암동굴",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-unesco",
+    "rank": 1,
+    "score": 112.059,
+    "previous_rank": 1
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A0%9C%EC%A3%BC-%ED%99%94%EC%82%B0%EC%84%AC%EA%B3%BC-%EC%9A%A9%EC%95%94%EB%8F%99%EA%B5%B4",
+  "category": "places-travel-unesco",
+  "rank": 1,
+  "score": 112.059,
+  "previous_rank": 1
+ },
+ {
+  "slug": "경주-역사유적지구",
+  "id": "2a5b8c5e-85df-4a82-9260-09b82e940307",
+  "name": "경주 역사유적지구",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-unesco",
+    "rank": 2,
+    "score": 98.8424,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B2%BD%EC%A3%BC-%EC%97%AD%EC%82%AC%EC%9C%A0%EC%A0%81%EC%A7%80%EA%B5%AC",
+  "category": "places-travel-unesco",
+  "rank": 2,
+  "score": 98.8424,
+  "previous_rank": 2
+ },
+ {
+  "slug": "창덕궁",
+  "id": "4a83ff6c-8b5b-4d8b-a32c-4c2da665d4bc",
+  "name": "창덕궁",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-unesco",
+    "rank": 3,
+    "score": 77.9102,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%B0%BD%EB%8D%95%EA%B6%81",
+  "category": "places-travel-unesco",
+  "rank": 3,
+  "score": 77.9102,
+  "previous_rank": 3
+ },
+ {
+  "slug": "마추픽추",
+  "id": "a591c595-7512-4883-8510-6223ad8e149d",
+  "name": "마추픽추",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-unesco",
+    "rank": 4,
+    "score": 76.8662,
+    "previous_rank": 4
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A7%88%EC%B6%94%ED%94%BD%EC%B6%94",
+  "category": "places-travel-unesco",
+  "rank": 4,
+  "score": 76.8662,
+  "previous_rank": 4
+ },
+ {
+  "slug": "수원화성",
+  "id": "89ca9295-39b0-4c97-8518-18ae0c0324a9",
+  "name": "수원화성",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-unesco",
+    "rank": 5,
+    "score": 69.2598,
+    "previous_rank": 5
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%88%98%EC%9B%90%ED%99%94%EC%84%B1",
+  "category": "places-travel-unesco",
+  "rank": 5,
+  "score": 69.2598,
+  "previous_rank": 5
+ },
+ {
+  "slug": "제주",
+  "id": "3ac3ce7a-c3e8-4344-9567-30ee1b39bea9",
+  "name": "제주",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-islands",
+    "rank": 1,
+    "score": 124.4579,
+    "previous_rank": 1
+   },
+   {
+    "category": "places-sports",
+    "rank": 1,
+    "score": 68.9916,
+    "previous_rank": 1
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A0%9C%EC%A3%BC",
+  "category": "places-travel-islands",
+  "rank": 1,
+  "score": 124.4579,
+  "previous_rank": 1
+ },
+ {
+  "slug": "몰디브",
+  "id": "2c28397e-59c3-42c6-8e00-15149aa9da03",
+  "name": "몰디브",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-islands",
+    "rank": 2,
+    "score": 115.0341,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%AA%B0%EB%94%94%EB%B8%8C",
+  "category": "places-travel-islands",
+  "rank": 2,
+  "score": 115.0341,
+  "previous_rank": 2
+ },
+ {
+  "slug": "울릉도",
+  "id": "4af23cb0-a853-4a50-b299-4e7ff6eca430",
+  "name": "울릉도",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-islands",
+    "rank": 3,
+    "score": 98.4066,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9A%B8%EB%A6%89%EB%8F%84",
+  "category": "places-travel-islands",
+  "rank": 3,
+  "score": 98.4066,
+  "previous_rank": 3
+ },
+ {
+  "slug": "발리",
+  "id": "ce481751-64a5-47df-9d8e-755af6909f35",
+  "name": "발리",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-islands",
+    "rank": 4,
+    "score": 74.4851,
+    "previous_rank": 5
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B0%9C%EB%A6%AC",
+  "category": "places-travel-islands",
+  "rank": 4,
+  "score": 74.4851,
+  "previous_rank": 5
+ },
+ {
+  "slug": "우도",
+  "id": "97ed5722-ea2e-4e76-9c69-6008c40ea758",
+  "name": "우도",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-travel-islands",
+    "rank": 5,
+    "score": 65.0626,
+    "previous_rank": 4
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9A%B0%EB%8F%84",
+  "category": "places-travel-islands",
+  "rank": 5,
+  "score": 65.0626,
+  "previous_rank": 4
+ },
+ {
+  "slug": "연곡해변-솔향기캠핑장",
+  "id": "0d9223b4-fa98-499e-96fa-084ccac0cdbc",
+  "name": "연곡해변 솔향기캠핑장",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-campsites",
+    "rank": 1,
+    "score": 64.3394,
+    "previous_rank": 1
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%97%B0%EA%B3%A1%ED%95%B4%EB%B3%80-%EC%86%94%ED%96%A5%EA%B8%B0%EC%BA%A0%ED%95%91%EC%9E%A5",
+  "category": "places-campsites",
+  "rank": 1,
+  "score": 64.3394,
+  "previous_rank": 1
+ },
+ {
+  "slug": "변산반도-고사포-야영장",
+  "id": "e5721bef-5202-429f-83c2-59b072b183e0",
+  "name": "변산반도 고사포 야영장",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-campsites",
+    "rank": 2,
+    "score": 55.5045,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B3%80%EC%82%B0%EB%B0%98%EB%8F%84-%EA%B3%A0%EC%82%AC%ED%8F%AC-%EC%95%BC%EC%98%81%EC%9E%A5",
+  "category": "places-campsites",
+  "rank": 2,
+  "score": 55.5045,
+  "previous_rank": 2
+ },
+ {
+  "slug": "자라섬-캠핑장",
+  "id": "2855726e-2ae8-4566-beef-7b90beec0323",
+  "name": "자라섬 캠핑장",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-campsites",
+    "rank": 3,
+    "score": 48.834,
+    "previous_rank": 4
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9E%90%EB%9D%BC%EC%84%AC-%EC%BA%A0%ED%95%91%EC%9E%A5",
+  "category": "places-campsites",
+  "rank": 3,
+  "score": 48.834,
+  "previous_rank": 4
+ },
+ {
+  "slug": "망상오토캠핑리조트",
+  "id": "2c282930-ee27-4831-be1f-6f893132e71f",
+  "name": "망상오토캠핑리조트",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-campsites",
+    "rank": 4,
+    "score": 45.4221,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A7%9D%EC%83%81%EC%98%A4%ED%86%A0%EC%BA%A0%ED%95%91%EB%A6%AC%EC%A1%B0%ED%8A%B8",
+  "category": "places-campsites",
+  "rank": 4,
+  "score": 45.4221,
+  "previous_rank": 3
+ },
+ {
+  "slug": "노을캠핑장",
+  "id": "395b07c6-a915-4150-bdc9-4e515a2a8470",
+  "name": "노을캠핑장",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-campsites",
+    "rank": 5,
+    "score": 40.2663,
+    "previous_rank": 6
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%85%B8%EC%9D%84%EC%BA%A0%ED%95%91%EC%9E%A5",
+  "category": "places-campsites",
+  "rank": 5,
+  "score": 40.2663,
+  "previous_rank": 6
+ },
+ {
+  "slug": "에버랜드",
+  "id": "9029e567-f6ed-4d2d-9d3b-827c7c4f85d4",
+  "name": "에버랜드",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-entertainment",
+    "rank": 1,
+    "score": 109.0783,
+    "previous_rank": 1
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C",
+  "category": "places-entertainment",
+  "rank": 1,
+  "score": 109.0783,
+  "previous_rank": 1
+ },
+ {
+  "slug": "캐리비안베이",
+  "id": "0510d5c0-f78c-4e21-b5a2-9a38ec0299b2",
+  "name": "캐리비안베이",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-entertainment",
+    "rank": 2,
+    "score": 95.4316,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BA%90%EB%A6%AC%EB%B9%84%EC%95%88%EB%B2%A0%EC%9D%B4",
+  "category": "places-entertainment",
+  "rank": 2,
+  "score": 95.4316,
+  "previous_rank": 2
+ },
+ {
+  "slug": "코엑스-아쿠아리움",
+  "id": "87e1558f-192b-459b-bce9-d8d45dd73de4",
+  "name": "코엑스 아쿠아리움",
+  "kind": "outdoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-entertainment",
+    "rank": 3,
+    "score": 80.8593,
+    "previous_rank": 5
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EC%97%91%EC%8A%A4-%EC%95%84%EC%BF%A0%EC%95%84%EB%A6%AC%EC%9B%80",
+  "category": "places-entertainment",
+  "rank": 3,
+  "score": 80.8593,
+  "previous_rank": 5
+ },
+ {
+  "slug": "롯데월드-어드벤처",
+  "id": "03042b6b-adf2-4364-8359-21a7c2bc387d",
+  "name": "롯데월드 어드벤처",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-entertainment",
+    "rank": 4,
+    "score": 74.6287,
+    "previous_rank": 6
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C-%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98",
+  "category": "places-entertainment",
+  "rank": 4,
+  "score": 74.6287,
+  "previous_rank": 6
+ },
+ {
+  "slug": "롯데월드-아쿠아리움",
+  "id": "dcffb5f9-d226-425b-83c8-0a88fc78d647",
+  "name": "롯데월드 아쿠아리움",
+  "kind": "outdoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-entertainment",
+    "rank": 5,
+    "score": 72.443,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C-%EC%95%84%EC%BF%A0%EC%95%84%EB%A6%AC%EC%9B%80",
+  "category": "places-entertainment",
+  "rank": 5,
+  "score": 72.443,
+  "previous_rank": 3
+ },
+ {
+  "slug": "강원도-양양",
+  "id": "59b9bddd-5307-4287-973c-2103209584dc",
+  "name": "강원도 양양",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-sports",
+    "rank": 2,
+    "score": 59.6624,
+    "previous_rank": 7
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B0%95%EC%9B%90%EB%8F%84-%EC%96%91%EC%96%91",
+  "category": "places-sports",
+  "rank": 2,
+  "score": 59.6624,
+  "previous_rank": 7
+ },
+ {
+  "slug": "곤지암리조트",
+  "id": "fcece6cf-3149-4b59-859d-6d82e5e1a0db",
+  "name": "곤지암리조트",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-sports",
+    "rank": 3,
+    "score": 53.2334,
+    "previous_rank": 4
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B3%A4%EC%A7%80%EC%95%94%EB%A6%AC%EC%A1%B0%ED%8A%B8",
+  "category": "places-sports",
+  "rank": 3,
+  "score": 53.2334,
+  "previous_rank": 4
+ },
+ {
+  "slug": "하이원리조트",
+  "id": "bcf81941-8eda-475a-a017-4deeded8a466",
+  "name": "하이원리조트",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-sports",
+    "rank": 4,
+    "score": 52.9056,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%95%98%EC%9D%B4%EC%9B%90%EB%A6%AC%EC%A1%B0%ED%8A%B8",
+  "category": "places-sports",
+  "rank": 4,
+  "score": 52.9056,
+  "previous_rank": 3
+ },
+ {
+  "slug": "한강-자전거길",
+  "id": "d4442fcb-54be-4ebc-81d0-8fc21100a7a6",
+  "name": "한강 자전거길",
+  "kind": "outdoor",
+  "indoor_site": false,
+  "ranks": [
+   {
+    "category": "places-sports",
+    "rank": 5,
+    "score": 52.5539,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%95%9C%EA%B0%95-%EC%9E%90%EC%A0%84%EA%B1%B0%EA%B8%B8",
+  "category": "places-sports",
+  "rank": 5,
+  "score": 52.5539,
+  "previous_rank": 2
+ },
+ {
+  "slug": "루브르-박물관",
+  "id": "e544de3f-c834-4fc6-a140-97ff6cf73236",
+  "name": "루브르 박물관",
+  "kind": "indoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-cultural",
+    "rank": 2,
+    "score": 102.247,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A3%A8%EB%B8%8C%EB%A5%B4-%EB%B0%95%EB%AC%BC%EA%B4%80",
+  "category": "places-cultural",
+  "rank": 2,
+  "score": 102.247,
+  "previous_rank": 2
+ },
+ {
+  "slug": "국립현대미술관-서울",
+  "id": "8b2eb074-c88f-4b4b-963e-38ff49564d9e",
+  "name": "국립현대미술관 서울",
+  "kind": "indoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-cultural",
+    "rank": 3,
+    "score": 95.218,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EB%A6%BD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80-%EC%84%9C%EC%9A%B8",
+  "category": "places-cultural",
+  "rank": 3,
+  "score": 95.218,
+  "previous_rank": 3
+ },
+ {
+  "slug": "스플라스-리솜",
+  "id": "ad0a2bc5-da74-43c7-bbf1-7bddd1f325ec",
+  "name": "스플라스 리솜",
+  "kind": "indoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-bathhouses",
+    "rank": 1,
+    "score": 154.0541,
+    "previous_rank": null
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%ED%94%8C%EB%9D%BC%EC%8A%A4-%EB%A6%AC%EC%86%9C",
+  "category": "places-bathhouses",
+  "rank": 1,
+  "score": 154.0541,
+  "previous_rank": null
+ },
+ {
+  "slug": "아산-파라다이스-스파-도고",
+  "id": "96ebb0f0-548f-44e9-846c-e40e243bd238",
+  "name": "아산 파라다이스 스파 도고",
+  "kind": "indoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-bathhouses",
+    "rank": 2,
+    "score": 122.8975,
+    "previous_rank": null
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%82%B0-%ED%8C%8C%EB%9D%BC%EB%8B%A4%EC%9D%B4%EC%8A%A4-%EC%8A%A4%ED%8C%8C-%EB%8F%84%EA%B3%A0",
+  "category": "places-bathhouses",
+  "rank": 2,
+  "score": 122.8975,
+  "previous_rank": null
+ },
+ {
+  "slug": "덕구온천",
+  "id": "00440173-5c63-4216-b076-f5574e37d130",
+  "name": "덕구온천",
+  "kind": "indoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-bathhouses",
+    "rank": 3,
+    "score": 115.4393,
+    "previous_rank": null
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8D%95%EA%B5%AC%EC%98%A8%EC%B2%9C",
+  "category": "places-bathhouses",
+  "rank": 3,
+  "score": 115.4393,
+  "previous_rank": null
+ },
+ {
+  "slug": "컴포즈커피",
+  "id": "2c441e63-29f9-4098-ad0e-30a228c02e07",
+  "name": "컴포즈커피",
+  "kind": "indoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-cafes",
+    "rank": 1,
+    "score": 196.1698,
+    "previous_rank": 1
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC",
+  "category": "places-cafes",
+  "rank": 1,
+  "score": 196.1698,
+  "previous_rank": 1
+ },
+ {
+  "slug": "투썸",
+  "id": "8c70ec1f-7452-4020-bce1-5a6d659dd5f2",
+  "name": "투썸",
+  "kind": "indoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-cafes",
+    "rank": 2,
+    "score": 169.8136,
+    "previous_rank": 2
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%88%AC%EC%8D%B8",
+  "category": "places-cafes",
+  "rank": 2,
+  "score": 169.8136,
+  "previous_rank": 2
+ },
+ {
+  "slug": "메가커피",
+  "id": "b557293f-367b-434c-88a3-cf06f963bd3d",
+  "name": "메가커피",
+  "kind": "indoor",
+  "indoor_site": true,
+  "ranks": [
+   {
+    "category": "places-cafes",
+    "rank": 3,
+    "score": 145.1052,
+    "previous_rank": 3
+   }
+  ],
+  "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC",
+  "category": "places-cafes",
+  "rank": 3,
+  "score": 145.1052,
+  "previous_rank": 3
+ }
+]

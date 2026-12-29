@@ -1,0 +1,16 @@
+# 로컬 전용
+.env
+.env.*
+*.log
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# 빌드 결과물(CI가 만들어 Pages로 배포)
+dist/
+
+# 작업용 임시 파일
+scratch/
+browser/
+scratch_qa.json
